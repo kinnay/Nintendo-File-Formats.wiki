@@ -170,5 +170,6 @@ This block contains one entry for each kind of sprite in the area. This allows t
 | 0xC | 2 | Delay |
 | 0xE | 2 | Unknown |
 | 0x10 | 1 | Unknown |
-| 0x10 | 1 | Unknown |
-| 0x10 | 1 | Unknown |
+| 0x11 | 1 | Unknown |
+| 0x12 | 1 | Unknown |
+| 0x13 | 1 | Unknown |
