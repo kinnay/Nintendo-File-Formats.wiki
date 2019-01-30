@@ -22,7 +22,7 @@ This file contains 15 block headers followed by the blocks themselves:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 8 | Initial activated events |
-| 0x8 | 2 | Flags |
+| 0x8 | 2 | Flags:<br>0x1: Wrap across edges |
 | 0xA | 2 | Time limit |
 | 0xC | 4 | Unknown |
 | 0x10 | 1 | Start entrance |
