@@ -76,6 +76,9 @@
 | 0x14D | 1 * 10 | Inventory items |
 | 0x157 | 0x6D | [Ambush data](#ambush-data) |
 | 0x1C4 | 0x38 | [Secret island statistics](#secret-island-statistics) |
+| 0x1FC | 1 | Caught nabbit flags |
+| 0x1FD | 3 | Padding |
+| 0x200 | 4 | CRC32 |
 
 ### World map location
 | Offset | Size | Description |
@@ -120,3 +123,126 @@
 | 0x2C | 4 | 1-Ups earned at goal |
 | 0x30 | 4 | Fireworks at goal |
 | 0x34 | 4 | 3-Up moons collected |
+
+## Challenge Data
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Bool indicating if this struct contains valid values |
+| 0x1 | 1 * 5 | Medal for each category |
+| 0x6 | 1 | Unknown |
+| 0x7 | 1 | Unknown |
+| 0x8 | 0x6C * 80 | [Challenges](#challenge-info) |
+| 0x21C8 | 0x1440 | Unknown |
+| 0x3608 | 4 | CRC32 |
+
+### Challenge Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Completion state |
+| 0x1 | 1 | Player this challenge was completed with |
+| 0x2 | 2 | Unknown |
+| 0x4 | 0x60 | [FFLStoreData](https://github.com/Kinnay/NintendoClients/blob/master/nintendo/miis.py) if this challenge was completed with a mii |
+| 0x64 | 4 | Highscore |
+| 0x68 | 4 | CRC32 of replay file |
+
+## Boost Rush Data
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Unknown |
+| 0x1 | 1 | Unknown |
+| 0x2 | 1 | Unknown |
+| 0x3 | 1 | Unknown |
+| 0x4 | 4 * 32 | Highscore in 1/100 seconds |
+| 0x84 | 1 * 32 | Unknown |
+| 0xA4 | 4 | CRC32 |
+
+## Coin Edit Data
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 0x984 * 10 | [Coin edit levels](#coin-edit-stage) |
+| 0x5F28 | 12 | Unlocked levels |
+| 0x5F34 | 4 | CRC32 |
+
+### Coin Edit Stage
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 * 300 | [Coins](#coin-edit-coin) |
+| 0x960 | 12 * 3 | [Star coins](#coin-edit-star-coin) |
+
+### Coin Edit Coin
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Area number |
+| 0x1 | 1 | Zone number |
+| 0x2 | 1 | Bool indicating if this entry is valid |
+| 0x3 | 1 | Unknown |
+| 0x4 | 2 | X position |
+| 0x6 | 2 | Y position |
+
+### Coin Edit Star Coin
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Area number |
+| 0x1 | 1 | Zone number |
+| 0x2 | 1 | Unknown |
+| 0x3 | 1 | Unknown |
+| 0x4 | 4 | X position (float) |
+| 0x8 | 4 | Y position (float) |
+
+## Telemetry Stats
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Seconds played |
+| 0x4 | 4 | Seconds spent in story mode |
+| 0x8 | 4 | Levels played |
+| 0xC | 4 | Levels played alone |
+| 0x10 | 4 | Levels played with two players |
+| 0x14 | 4 | Levels played with three players |
+| 0x18 | 4 | Levels played with four players |
+| 0x1C | 4 | Unknown |
+| 0x20 | 4 | Nabbits chased |
+| 0x24 | 4 | Super guides seen |
+| 0x28 | 4 | Boost rush games played |
+| 0x2C | 4 | Boost rush games played alone |
+| 0x30 | 4 | Boost rush games played with two players |
+| 0x34 | 4 | Boost rush games played with three players |
+| 0x38 | 4 | Boost rush games played with four players |
+| 0x3C | 4 | Unknown |
+| 0x40 | 4 | Unknown |
+| 0x44 | 4 | Coin battles played |
+| 0x48 | 4 | Coin battles played alone |
+| 0x4C | 4 | Coin battles played with two players |
+| 0x50 | 4 | Coin battles played with three players |
+| 0x54 | 4 | Coin battles played with four players |
+| 0x58 | 4 | Unknown |
+| 0x5C | 4 | Unknown |
+| 0x60 | 4 | Edited coin battle levels played |
+| 0x64 | 4 | Challenges played |
+| 0x68 | 4 | Unknown |
+| 0x6C | 4 | Challenge replays watched |
+| 0x70 | 4 | Boost mode challenges played |
+| 0x74 | 4 | NSLU levels played |
+| 0x78 | 4 | Unknown |
+| 0x7C | 4 | Unknown |
+| 0x80 | 4 | Powerups used |
+| 0x84 | 1 | Unknown |
+| 0x85 | 1 | Unknown |
+| 0x86 | 1 | Unknown |
+| 0x87 | 1 | Unknown |
+| 0x88 | 1 | Unknown |
+| 0x89 | 1 | Unknown |
+| 0x8A | 1 | Gold medals earned |
+| 0x8B | 1 | Silver medals earned |
+| 0x8C | 1 | Bronze medals earned |
+| 0x8D | 1 | Boost mode challenges completed |
+| 0x8E | 1 | Unknown |
+| 0x8F | 1 | Unknown |
+| 0x90 | 4 | CRC32 |
+
+## Mii Data
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Number of entries |
+| 0x1 | 10 * 62 | Up to 62 FFLCreateID entries |
+| 0x26D | 3 | Padding |
+| 0x270 | 4 | CRC32 |
