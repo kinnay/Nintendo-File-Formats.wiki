@@ -25,7 +25,8 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0x4 | 4 | Events activated when zone is entered (32-63) |
 | 0x8 | 2 | Flags<br>`0x1`: Wrap across edges |
 | 0xA | 2 | Time limit |
-| 0xC | 4 | Unknown |
+| 0xC | 1 | Unknown |
+| 0xC | 1 | Unknown |
 | 0x10 | 1 | Start entrance |
 | 0x11 | 1 | Unknown |
 | 0x12 | 1 | Unknown |
