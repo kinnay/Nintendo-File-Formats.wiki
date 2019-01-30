@@ -26,7 +26,9 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0x8 | 2 | Flags<br>`0x1`: Wrap across edges |
 | 0xA | 2 | Time limit |
 | 0xC | 1 | Unknown |
-| 0xC | 1 | Unknown |
+| 0xD | 1 | Unknown |
+| 0xE | 1 | Unknown |
+| 0xF | 1 | Unknown |
 | 0x10 | 1 | Start entrance |
 | 0x11 | 1 | Unknown |
 | 0x12 | 1 | Unknown |
@@ -51,7 +53,9 @@ This file contains 15 block headers followed by the blocks themselves:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Background id |
-| 0x2 | 6 | Unknown |
+| 0x2 | 2 | X offset |
+| 0x4 | 2 | Y offset |
+| 0x6 | 2 | Unknown |
 | 0x8 | 16 | Background name |
 | 0x18 | 1 | Unknown |
 | 0x19 | 1 | Unknown |
@@ -73,12 +77,15 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0xB | 1 | Type |
 | 0xC | 1 | Unknown |
 | 0xD | 1 | Zone id |
-| 0xE | 2 | Unknown |
+| 0xE | 1 | Unknown |
+| 0xF | 1 | Unknown |
 | 0x10 | 2 | Flags |
-| 0x12 | 2 | Unknown |
+| 0x12 | 1 | Unknown |
+| 0x13 | 1 | Unknown |
 | 0x14 | 1 | Path id |
 | 0x15 | 1 | Path node index |
-| 0x16 | 2 | Unknown |
+| 0x16 | 1 | Unknown |
+| 0x17 | 1 | Unknown |
 
 ### Block 8: Sprites
 | Offset | Size | Description |
@@ -86,9 +93,9 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0x0 | 2 | Sprite id |
 | 0x2 | 2 | X position |
 | 0x4 | 2 | Y position |
-| 0x6 | 1 | Event id 1 |
-| 0x7 | 1 | Event id 2 |
-| 0x8 | 8 | Actor settings |
+| 0x6 | 2 | Event ids |
+| 0x8 | 4 | Actor settings |
+| 0xC | 4 | Actor settings |
 | 0x10 | 1 | Zone id |
 | 0x11 | 1 | Layer id |
 | 0x12 | 1 | Link id (sometimes used to link sprites with other sprites) |
@@ -127,8 +134,7 @@ This block contains one entry for each kind of sprite in the area. This allows t
 | 0x17 | 1 | Unknown |
 | 0x18 | 1 | Unknown |
 | 0x19 | 1 | Unknown |
-| 0x1A | 1 | Unknown |
-| 0x1B | 1 | Unknown |
+| 0x1A | 2 | Unknown |
 
 ### Block 11: Locations
 | Offset | Size | Description |
@@ -163,4 +169,6 @@ This block contains one entry for each kind of sprite in the area. This allows t
 | 0x8 | 4 | Acceleration (float) |
 | 0xC | 2 | Delay |
 | 0xE | 2 | Unknown |
-| 0x10 | 4 | Unknown |
+| 0x10 | 1 | Unknown |
+| 0x10 | 1 | Unknown |
+| 0x10 | 1 | Unknown |
