@@ -1,0 +1,89 @@
+AAMP files are used by the "agl" library, a private first-party library for render buffers, shaders, and other graphics-related things. An AAMP contains parameters for various graphical effects.
+
+| File structure |
+| --- |
+| [AAMP Header](#aamp-header) |
+| [AAMP Body](#aamp-body) |
+
+## AAMP Header
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Magic number ("AAMP") |
+| 0x4 | 4 | Unknown, always 0x01000000 |
+| 0x8 | 4 | Endianness, always 0x01000000 (little endian) |
+| 0xC | 4 | Filesize |
+| 0x10 | 4 | Version |
+| 0x14 | 4 | Length of null-terminated effect name |
+| 0x18 | | Null-terminated effect name |
+
+### Effect Names
+| Name | Description |
+| --- | --- |
+| aglenv | Environment |
+| agllmap | Light map |
+| agldof | Depth of field |
+| aglfila | AA filter |
+| aglblm | Bloom |
+| aglccr | Color correction |
+| aglcube | Cube map |
+| aglatex | Auto exposure |
+| aglflr | Flare filter |
+| aglmf | Multi filter |
+| aglsdw | Depth shadow |
+| aglshpp | Shadow pre pass |
+| aglofx | Occluded effect |
+
+## AAMP Body
+The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list.
+
+### Parameter List
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size (including child lists and objects) |
+| 0x4 | 4 | Name hash |
+| 0x8 | 4 | Number of child lists |
+| 0xC | 4 | Number of parameter objects |
+| 0x10 | | Child lists |
+| | | Parameter objects |
+
+### Parameter Object
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size (including entries) |
+| 0x4 | 4 | Number of entries |
+| 0x8 | 4 | Name hash |
+| 0xC | 4 | Group name hash |
+| 0x10 | | Entries |
+
+### Parameter Entry
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size |
+| 0x4 | 4 | Type |
+| 0x8 | 4 | Name hash |
+| 0xC | | Data |
+
+#### Parameter Types
+| ID | Size | Name | Native type |
+| --- | --- | --- | --- |
+| 0 | 1 | bool | bool |
+| 1 | 4 | f32 | float |
+| 2 | 4 | int | int |
+| 3 | 8 | vec2 | sead::Vector2&lt;float&gt; |
+| 4 | 12 | vec3 | sead::Vector3&lt;float&gt; |
+| 5 | 16 | vec4 | sead::Vector4&lt;float&gt; |
+| 6 | 16 | color | sead::Color4f |
+| 7 | 32 | string32 | sead::FixedSafeString&lt;32&gt; |
+| 8 | 64 | string64 | sead::FixedSafeString&lt;64&gt; |
+| 9 | 128 | curve1 | |
+| 10 | 256 | curve2 | |
+| 11 | 384 | curve3 | |
+| 12 | 512 | curve4 | |
+| 13 | | buffer_int | |
+| 14 | | buffer_float | |
+| 15 | 256 | string256 | sead::FixedSafeString&lt;256&gt; |
+| 16 | 16 | quat | sead::Quat&lt;float&gt; |
+| 17 | 4 | u32 | unsigned int |
+| 18 | | buffer_u32 |
+| 19 | | buffer_binary |
+| 20 | 8 | stringRef | sead::SafeStringBase<char> |
