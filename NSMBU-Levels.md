@@ -21,7 +21,8 @@ This file contains 15 block headers followed by the blocks themselves:
 ### Block 2: Area settings
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | Initial activated events |
+| 0x0 | 4 | Events activated when area is entered (0-31) |
+| 0x4 | 4 | Events activated when zone is entered (32-63) |
 | 0x8 | 2 | Flags<br>`0x1`: Wrap across edges |
 | 0xA | 2 | Time limit |
 | 0xC | 4 | Unknown |
