@@ -63,7 +63,8 @@ This file contains 15 block headers followed by the blocks themselves:
 | --- | --- | --- |
 | 0x0 | 2 | X position |
 | 0x2 | 2 | Y position |
-| 0x4 | 4 | Unknown |
+| 0x4 | 2 | Camera offset x |
+| 0x6 | 2 | Camera offset y |
 | 0x8 | 1 | Entrance id |
 | 0x9 | 1 | Destination area |
 | 0xA | 1 | Destination entrance |
