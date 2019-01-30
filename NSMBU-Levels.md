@@ -1,0 +1,163 @@
+NSMBU levels are Yaz0 compressed SARC archives. They contain another SARC archive with the same name as the outer archive, and optionally some actor and tileset files. If an actor file isn't found in the level archive it is loaded from the 'actor' folder. Tileset files are loaded from the 'unit' folder if they aren't found in the level archive.
+
+The internal SARC archive contains a 'course' folder with a `course[X].bin` file for each area and a `course[X]_bgdatL[Y].bin` file for each tile layer.
+
+## Area File
+This file contains 15 block headers followed by the blocks themselves:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Offset (relative to start of file) |
+| 0x4 | 4 | Size |
+
+### Block 1: Tileset names
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 32 | Pa0 tileset |
+| 0x20 | 32 | Pa1 tileset |
+| 0x40 | 32 | Pa2 tileset |
+| 0x60 | 32 | Pa3 tileset |
+
+### Block 2: Area settings
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 | Initial activated events |
+| 0x8 | 2 | Flags |
+| 0xA | 2 | Time limit |
+| 0xC | 4 | Unknown |
+| 0x10 | 1 | Start entrance |
+| 0x11 | 1 | Unknown |
+| 0x12 | 1 | Unknown |
+| 0x13 | 1 | Start entrance for coin battle and boost rush mode |
+| 0x14 | 2 | Checkpoint time 1 |
+| 0x16 | 2 | Checkpoint time 2 |
+
+### Block 3: Zone boundaries
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Y upper bound |
+| 0x4 | 4 | Y lower bound |
+| 0x8 | 4 | Y upper bound 2 |
+| 0xC | 4 | Y lower bound 2 |
+| 0x10 | 2 | Zone bound id |
+| 0x12 | 2 | Unknown |
+| 0x14 | 8 | Unknown |
+
+### Block 4: Unknown
+
+### Block 5: Background settings
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Background id |
+| 0x2 | 6 | Unknown |
+| 0x8 | 16 | Background name |
+| 0x18 | 1 | Unknown |
+| 0x19 | 1 | Unknown |
+| 0x1A | 1 | Unknown |
+| 0x1B | 1 | Unknown |
+
+### Block 6: Unknown
+
+### Block 7: Entrances
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | X position |
+| 0x2 | 2 | Y position |
+| 0x4 | 4 | Unknown |
+| 0x8 | 1 | Entrance id |
+| 0x9 | 1 | Destination area |
+| 0xA | 1 | Destination entrance |
+| 0xB | 1 | Type |
+| 0xC | 1 | Unknown |
+| 0xD | 1 | Zone id |
+| 0xE | 2 | Unknown |
+| 0x10 | 2 | Flags |
+| 0x12 | 2 | Unknown |
+| 0x14 | 1 | Path id |
+| 0x15 | 1 | Path node index |
+| 0x16 | 2 | Unknown |
+
+### Block 8: Sprites
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Sprite id |
+| 0x2 | 2 | X position |
+| 0x4 | 2 | Y position |
+| 0x6 | 1 | Event id 1 |
+| 0x7 | 1 | Event id 2 |
+| 0x8 | 8 | Actor settings |
+| 0x10 | 1 | Zone id |
+| 0x11 | 1 | Layer id |
+| 0x12 | 1 | Link id (sometimes used to link sprites with other sprites) |
+| 0x13 | 1 | Movement id |
+| 0x14 | 1 | Specifies the initial state of some sprites (swoopers and podoboos use this field for example) |
+| 0x15 | 3 | Padding |
+
+### Block 9: Loaded sprites
+This block contains one entry for each kind of sprite in the area. This allows the game to preload their actor files.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Sprite id |
+| 0x2 | 2 | Padding |
+
+### Block 10: Zone settings
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | X position |
+| 0x2 | 2 | Y position |
+| 0x4 | 2 | Width |
+| 0x6 | 2 | Height |
+| 0x8 | 2 | Theme |
+| 0xA | 2 | Unknown |
+| 0xC | 1 | Zone id |
+| 0xD | 1 | Zone bound id |
+| 0xE | 1 | Unknown |
+| 0xF | 1 | Zoom |
+| 0x10 | 1 | Unknown |
+| 0x11 | 1 | Visibility |
+| 0x12 | 1 | Background id |
+| 0x13 | 1 | Unknown |
+| 0x14 | 1 | Unknown |
+| 0x15 | 1 | Unknown |
+| 0x16 | 1 | Music id |
+| 0x17 | 1 | Unknown |
+| 0x18 | 1 | Unknown |
+| 0x19 | 1 | Unknown |
+| 0x1A | 1 | Unknown |
+| 0x1B | 1 | Unknown |
+
+### Block 11: Locations
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | X position |
+| 0x2 | 2 | Y position |
+| 0x4 | 2 | Width |
+| 0x6 | 2 | Height |
+| 0x8 | 1 | Location id |
+| 0x9 | 3 | Padding |
+
+### Block 12: Unknown
+
+### Block 13: Unknown
+
+### Block 14: Paths
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Path id |
+| 0x1 | 1 | Unknown |
+| 0x2 | 2 | Start node index |
+| 0x4 | 2 | Number of nodes |
+| 0x6 | 2 | Unknown |
+| 0x8 | 4 | Unknown |
+
+### Block 15: Path nodes
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | X position |
+| 0x2 | 2 | Y position |
+| 0x4 | 4 | Speed (float) |
+| 0x8 | 4 | Acceleration (float) |
+| 0xC | 2 | Delay |
+| 0xE | 2 | Unknown |
+| 0x10 | 4 | Unknown |
