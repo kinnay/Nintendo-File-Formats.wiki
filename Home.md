@@ -1,1 +1,3 @@
-Welcome to the Wii-U-File-Formats wiki!
+# NSMBU
+* [Level files](NSMBU-Levels)
+* [Save Data (rp_savedata.dat)](NSMBU-Save-Data)
