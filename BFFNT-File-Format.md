@@ -28,9 +28,9 @@ Contains general information about the font.
 | 0x11 | 1 | Unknown |
 | 0x12 | 1 | Unknown |
 | 0x13 | 1 | Character code |
-| 0x14 | 4 | TGLP section offset |
-| 0x18 | 4 | CWDH section offset |
-| 0x1C | 4 | CMAP section offset |
+| 0x14 | 4 | Offset to texture section |
+| 0x18 | 4 | Offset to width section |
+| 0x1C | 4 | Offset to code map section |
 
 ## Code Map Section
 Assigns symbols to a range of character codes.
@@ -59,6 +59,7 @@ If a symbol index is 0xFFFF it indicates an invalid character.
 | 0x0 | 2 | Symbol index of first character code |
 | 0x2 | 2 | Symbol index of second character code |
 | ... | ... | ... |
+| | 2 | Symbol index of last character code |
 
 ### Code Map Type 2
 The first and last character code in the section header are ignored.
@@ -71,3 +72,27 @@ The first and last character code in the section header are ignored.
 | 0x6 | 2 | Character code 2 |
 | 0x8 | 2 | Symbol index 2 |
 | ... | ... | ... |
+
+## Texture Section
+A font may consist of multiple texture sheets. The texture data of each sheet is stored directly after each other. Every cell contains a single glyph texture.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Identifier ("TGLP") |
+| 0x4 | 4 | Section size |
+| 0x8 | 1 | Cell width |
+| 0x9 | 1 | Cell height |
+| 0xA | 1 | Number of sheets |
+| 0xB | 1 | Unknown |
+| 0xC | 4 | Sheet size |
+| 0x10 | 2 | Baseline position |
+| 0x12 | 2 | Texture format |
+| 0x14 | 2 | Cells per row |
+| 0x16 | 2 | Cells per column |
+| 0x18 | 2 | Texture width |
+| 0x1A | 2 | Texture height |
+| 0x1C | 4 | Texture data offset |
+
+| Texture Format | GX2SurfaceFormat |
+| 0 | GX2_SURFACE_FORMAT_UNORM_R8_G8_B8_A8 |
+| 12 | GX2_SURFACE_FORMAT_UNORM_BC4 |
