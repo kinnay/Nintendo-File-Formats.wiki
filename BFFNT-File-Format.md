@@ -94,5 +94,6 @@ A font may consist of multiple texture sheets. The texture data of each sheet is
 | 0x1C | 4 | Texture data offset |
 
 | Texture Format | GX2SurfaceFormat |
+| --- | --- |
 | 0 | GX2_SURFACE_FORMAT_UNORM_R8_G8_B8_A8 |
 | 12 | GX2_SURFACE_FORMAT_UNORM_BC4 |
