@@ -6,6 +6,8 @@
 | [CObjectTag](#cobjecttag) |
 | [CFormDescriptor](#cformdescriptor) |
 | [CChunkDescriptor](#cchunkdescriptor) |
+| [CVector3f](#cvector3f) |
+| [CAABox](#caabox) |
 | [rstl::vector](#rstlvector) |
 | [rstl::string](#rstlstring) |
 
@@ -51,6 +53,19 @@
 | Uint64 | Data size |
 | Uint64 | Unknown |
 | Uint64 | Data offset |
+
+## CVector3f
+| Type | Description |
+| --- | --- |
+| float | x |
+| float | y |
+| float | z |
+
+## CAABox
+| Type | Description |
+| --- | --- |
+| [CVector3f](#cvector3f) | field_0 |
+| [CVector3f](#cvector3f) | field_C |
 
 ## rstl::vector
 | Type | Description |
