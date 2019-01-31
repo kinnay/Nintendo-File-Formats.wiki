@@ -53,7 +53,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | [CChunkDescriptor] | HEAD chunk ([NModelFormat::SModelHeader](#nmodelformatsmodelheader) |
 | [CChunkDescriptor] | MTRL chunk (Material data) |
-| [CChunkDescriptor] | MESH chunk ([rstl::vector]&lt;[CRenderMesh](#crendermesh) &gt;) |
+| [CChunkDescriptor] | MESH chunk ([rstl::vector]&lt;[CRenderMesh](#crendermesh)&gt;) |
 | [CChunkDescriptor] | VBUF chunk ([rstl::vector]&lt;[CGraphicsVertexBufferToken](#cgraphicsvertexbuffertoken)&gt;) |
 | [CChunkDescriptor] | IBUF chunk ([rstl::vector]&lt;[CGraphicsIndexBufferToken](#cgraphicsindexbuffertoken)&gt;) |
 | [CChunkDescriptor] | GPU chunk. This chunk contains the actual vertex and index buffers. |
