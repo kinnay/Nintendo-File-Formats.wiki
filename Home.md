@@ -1,5 +1,6 @@
 ## Common
 * [AAMP files (graphics parameters)](AAMP-File-Format)
+* [BFFNT files (fonts)](BFFNT-File-Format)
 * [SARC files (archives)](http://mk8.tockdom.com/wiki/SARC_(File_Format))
 * [SHARCFB files (binary shader archives)](SHARCFB-File-Format)
 * [SZS files (yaz0 compression)](SZS-File-Format)
