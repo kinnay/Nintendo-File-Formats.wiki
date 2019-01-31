@@ -46,6 +46,7 @@ Some file types have a metadata file. These are stored in this chunk with the sa
 
 ### STRG Chunk
 This chunk contains filenames. Most files in the archive are reference by object id and don't have a filename however.
+
 | Type | Description |
 | --- | --- |
 | [rstl::vector]&lt;[IResourceCollection::CNameTagEntry](#iresourcecollectioncnametagentry)&gt; | 
