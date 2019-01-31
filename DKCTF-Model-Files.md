@@ -51,12 +51,46 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ## Model Chunks
 | Type | Description |
 | --- | --- |
-| [CChunkDescriptor] | HEAD chunk |
-| [CChunkDescriptor] | MTRL chunk |
-| [CChunkDescriptor] | MESH chunk |
-| [CChunkDescriptor] | VBUF chunk |
-| [CChunkDescriptor] | IBUF chunk |
-| [CChunkDescriptor] | GPU chunk |
+| [CChunkDescriptor] | HEAD chunk ([NModelFormat::SModelHeader](#nmodelformatsmodelheader) |
+| [CChunkDescriptor] | MTRL chunk (Material data) |
+| [CChunkDescriptor] | MESH chunk ([rstl::vector]&lt;[CRenderMesh](#crendermesh) &gt;) |
+| [CChunkDescriptor] | VBUF chunk ([rstl::vector]&lt;[CGraphicsVertexBufferToken](#cgraphicsvertexbuffertoken)&gt;) |
+| [CChunkDescriptor] | IBUF chunk ([rstl::vector]&lt;[CGraphicsIndexBufferToken](#cgraphicsindexbuffertoken)&gt;) |
+| [CChunkDescriptor] | GPU chunk. This chunk contains the actual vertex and index buffers. |
+
+### CRenderMesh
+| Type | Description |
+| --- | --- |
+| Uint32 | field_0 |
+| Uint16 | field_4 |
+| Uint8 | field_6 |
+| Uint8 | field_7 |
+| Uint32 | field_8 |
+| Uint32 | field_C |
+| Uint16 | field_10 |
+| Uint8 | field_12 |
+| Uint8 | field_13 |
+| Uint8 | Flags |
+
+### CGraphicsVertexBufferToken
+| Type | Description |
+| --- | --- |
+| Uint32 | Unknown |
+| [rstl::vector]&lt;[SVertexDataComponent](#svertexdatacomponent)&gt; | Components |
+
+#### SVertexDataComponent
+| Type | Description |
+| --- | --- |
+| Uint32 | field_0 |
+| Uint32 | field_4 |
+| Uint32 | stride |
+| Uint32 | format |
+| Uint32 | field_10 |
+
+### CGraphicsIndexBufferToken
+| Type | Description |
+| --- | --- |
+| Uint32 | Index buffer type |
 
 ## NModelFormat::SMetaData
 | Type | Description |
@@ -77,7 +111,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | Uint32 | field_0 |
-| Uint32 | field_0 |
+| Uint32 | field_4 |
+| Uint32 | field_8 |
+| Uint32 | field_C |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
