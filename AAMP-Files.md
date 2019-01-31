@@ -10,7 +10,7 @@ AAMP files are used by the "agl" library, a private first-party library for rend
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("AAMP") |
 | 0x4 | 4 | Unknown, always 0x01000000 |
-| 0x8 | 4 | Endianness, always 0x01000000 (little endian) |
+| 0x8 | 4 | Endianness, 0x01000000 indicates little endian |
 | 0xC | 4 | Filesize |
 | 0x10 | 4 | Version |
 | 0x14 | 4 | Length of null-terminated effect name |
