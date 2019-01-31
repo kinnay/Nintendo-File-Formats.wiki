@@ -54,8 +54,9 @@ This section contains named shader programs that reference shaders from the shad
 | 0x10 | | Shader variation section |
 | | | Variation symbol section |
 | | | Shader symbol section (uniform vars) |
-| | | Shader symbol section (uniform vars) |
-| | | Shader symbol section (uniform vars) |
+| | | Shader symbol section (uniform blocks) |
+| | | Shader symbol section (Sampler vars) |
+| | | Shader symbol section (Attrib vars) |
 
 ### Shader Variation Section
 A single shader program may have different variations. Variations are defined by a set of macros, each of which can be set to a predefined set of values. Every possible combination of macro values has its own shader binaries, so the number of shader binaries in a program grows exponentially with its number of variation macros. This is why some sharcfb files are much bigger than others.
@@ -63,7 +64,7 @@ A single shader program may have different variations. Variations are defined by
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Size of this section |
-| 0x4 | 4 | Number of shader variations |
+| 0x4 | 4 | Number of variation macros |
 | 0x8 | | Variations macros |
 
 The following algorithm can be used to find the shader binary index of a specific variation:
@@ -119,7 +120,12 @@ Now load the vertex shader from `variation_index`, the pixel shader from `variat
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Size (or offset to next shader symbol) |
-| 0x4 | 4 | Length of variable name |
-| 0x8 | 4 | Length of symbol name |
-| 0xC | 4 | Size of default value |
-| 0x10 | 4 | 
+| 0x4 | 4 | Shader variable size |
+| 0x8 | 4 | Length of variable name |
+| 0xC | 4 | Length of symbol name |
+| 0x10 | 4 | Size of default value |
+| 0x14 | 4 | Number of shader variations |
+| 0x18 | | Variable name (null-terminated) |
+| | | Symbol name (null-terminated) |
+| | | Default value |
+| | | For each shader variation, a bool (one byte) indicating whether this variable is used by that variation |
