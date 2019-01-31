@@ -53,7 +53,9 @@ This section contains named shader programs that reference shaders from the shad
 | 0xC | 4 | Index of first shader binary (`base_index`) |
 | 0x10 | | Shader variation section |
 | | | Variation symbol section |
-| | | Shader symbol section |
+| | | Shader symbol section (uniform vars) |
+| | | Shader symbol section (uniform vars) |
+| | | Shader symbol section (uniform vars) |
 
 ### Shader Variation Section
 A single shader program may have different variations. Variations are defined by a set of macros, each of which can be set to a predefined set of values. Every possible combination of macro values has its own shader binaries, so the number of shader binaries in a program grows exponentially with its number of variation macros. This is why some sharcfb files are much bigger than others.
@@ -87,3 +89,37 @@ Now load the vertex shader from `variation_index`, the pixel shader from `variat
 | 0xC | 4 | Unknown (always 1?) |
 | 0x10 | | Null-terminated name string |
 | | | List of possible values. These are null-terminated strings stored directly after each other (without padding) |
+
+### Variation Symbol Section
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size of this section |
+| 0x4 | 4 | Number of variation symbols |
+| 0x8 | | Variation symbols |
+
+#### Variation Symbol
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size (or offset to next variation symbol) |
+| 0x4 | 4 | Length of variation macro name |
+| 0x8 | 4 | Length of default value |
+| 0xC | 4 | Length of symbol name |
+| 0x10 | | Variation macro name (null-terminated) |
+| | | Default value string (null-terminated) |
+| | | Symbol name string (null-terminated) |
+
+### Shader Symbol Section
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size of this section |
+| 0x4 | 4 | Number of shader symbols |
+| 0x8 | | Shader symbols |
+
+#### Shader Symbol
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Size (or offset to next shader symbol) |
+| 0x4 | 4 | Length of variable name |
+| 0x8 | 4 | Length of symbol name |
+| 0xC | 4 | Size of default value |
+| 0x10 | 4 | 
