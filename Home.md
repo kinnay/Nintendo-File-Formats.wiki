@@ -14,3 +14,4 @@
 * [CMDL files (models)](DKCTF-Model-Files)
 * [SMDL files (skinned models)](DKCTF-Model-Files)
 * [WMDL files (world models)](DKCTF-Model-Files)
+* [TXTR files (textures)](TXTR-File-Format)
