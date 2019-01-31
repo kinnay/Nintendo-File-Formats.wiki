@@ -103,7 +103,7 @@ If a glyph index is 0xFFFF it indicates an invalid character.
 | 0x0 | 2 | Glyph index of first character code |
 | 0x2 | 2 | Glyph index of second character code |
 | ... | ... | ... |
-| | 2 | Glyph index of last character code |
+| ... | 2 | Glyph index of last character code |
 
 ### Code Map Type 2
 The first and last character code in the section header are ignored.
