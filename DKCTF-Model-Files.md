@@ -30,7 +30,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | Uint8 | Unknown |
-| [RenderOctree](#renderoctree) | Render octree |
+| [CRenderOctree](#crenderoctree) | Render octree |
 | [rstl::vector]&lt;[CAABox]&gt; | AA box list |
 | [rstl::vector]&lt;float&gt; | Unknown |
 
