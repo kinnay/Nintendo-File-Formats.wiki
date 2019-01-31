@@ -1,3 +1,14 @@
+| Table of Contents |
+| --- |
+| [CFourCC](#cfourcc) |
+| [CGuid](#cguid) |
+| [CObjectId](#cobjectid) |
+| [CObjectTag](#cobjecttag) |
+| [CFormDescriptor](#cformdescriptor) |
+| [CChunkDescriptor](#cchunkdescriptor) |
+| [rstl::vector](#rstlvector) |
+| [rstl::string](#rstlstring) |
+
 ## CFourCC
 | Type | Description |
 | --- | --- |
