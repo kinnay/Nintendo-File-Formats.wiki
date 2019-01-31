@@ -8,3 +8,6 @@
 ## NSMBU
 * [Level files](NSMBU-Levels)
 * [Save Data (rp_savedata.dat)](NSMBU-Save-Data)
+
+## DKC:TF
+* [PAK files (archives)](PAK-File-Format)
