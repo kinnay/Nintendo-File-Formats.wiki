@@ -49,7 +49,7 @@ Assigns symbols to a range of character codes.
 ### Code Map Type 0
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 2 | `base_index`. The first character code is mapped to `base_index. The second is mapped to `base_index + 1`, and so on. |
+| 0x0 | 2 | `base_index`. The first character code is mapped to `base_index`. The second is mapped to `base_index + 1`, and so on. |
 
 ### Code Map Type 1
 If a symbol index is 0xFFFF it indicates an invalid character.
