@@ -58,6 +58,16 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | [CChunkDescriptor] | IBUF chunk ([rstl::vector]&lt;[CGraphicsIndexBufferToken](#cgraphicsindexbuffertoken)&gt;) |
 | [CChunkDescriptor] | GPU chunk. This chunk contains the actual vertex and index buffers. |
 
+### NModelFormat::SModelHeader
+| Type | Description |
+| --- | --- |
+| Uint32 | field_0 |
+| Uint32 | field_4 |
+| Uint32 | field_8 |
+| Uint32 | field_C |
+| [CAABox] | AA box |
+| [List]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
+
 ### CRenderMesh
 | Type | Description |
 | --- | --- |
@@ -115,6 +125,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_8 |
 | Uint32 | field_C |
 
+[List]: DKCTF-Types#list
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CAABox]: DKCTF-Types#caabox
