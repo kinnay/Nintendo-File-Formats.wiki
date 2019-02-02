@@ -51,7 +51,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ## Model Chunks
 | Type | Description |
 | --- | --- |
-| [CChunkDescriptor] | HEAD chunk ([NModelFormat::SModelHeader](#nmodelformatsmodelheader) |
+| [CChunkDescriptor] | HEAD chunk ([NModelFormat::SModelHeader](#nmodelformatsmodelheader)) |
 | [CChunkDescriptor] | MTRL chunk (Material data) |
 | [CChunkDescriptor] | MESH chunk ([rstl::vector]&lt;[CRenderMesh](#crendermesh)&gt;) |
 | [CChunkDescriptor] | VBUF chunk ([rstl::vector]&lt;[CGraphicsVertexBufferToken](#cgraphicsvertexbuffertoken)&gt;) |
