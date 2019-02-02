@@ -68,7 +68,12 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | [CAABox] | AA box |
 | [rstl::vector]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
 
-#### CModelDataSource ([type map])
+#### CModelDataSource
+| Type | Description |
+| --- | --- |
+| Uint32 | Type |
+| | Object |
+
 | ID | Type |
 | --- | --- |
 | 0 | CModelAnimUvDataSource |
@@ -133,7 +138,6 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_8 |
 | Uint32 | field_C |
 
-[type map]: DKCTF-Types#type-map
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CAABox]: DKCTF-Types#caabox
