@@ -109,7 +109,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ### CRenderMesh
 | Type | Description |
 | --- | --- |
-| Uint32 | Primitive mode |
+| Uint32 | [Primitive mode](#primitive-mode) |
 | Uint16 | Material cache index |
 | Uint8 | Vertex buffer index |
 | Uint8 | Index buffer index |
@@ -119,6 +119,19 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint8 | field_12 |
 | Uint8 | field_13 |
 | Uint8 | Flags |
+
+#### Primitive Mode
+| EPrimitive | GX2PrimitiveMode |
+| --- | --- |
+| 0 | GX2_PRIMITIVE_MODE_POINTS |
+| 1 | GX2_PRIMITIVE_MODE_LINES |
+| 2 | GX2_PRIMITIVE_MODE_LINE_STRIP |
+| 3 | GX2_PRIMITIVE_MODE_TRIANGLES |
+| 4 | GX2_PRIMITIVE_MODE_TRIANGLE_STRIP |
+| 5 | 10 |
+| 6 | 11 |
+| 7 | 12 |
+| 8 | 13 |
 
 ### CGraphicsVertexBufferToken
 | Type | Description |
