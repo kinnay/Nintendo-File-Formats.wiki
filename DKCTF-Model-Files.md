@@ -62,10 +62,10 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | Uint32 | Number of opaque meshes |
-| Uint32 | field_4 |
-| Uint32 | field_8 |
-| Uint32 | field_C |
+| Uint32 | Number of 1-pass trans meshes |
+| Uint32 | Number of 2-pass trans meshes |
 | Uint32 | Number of 1-bit meshes |
+| Uint32 | Number of additive meshes |
 | [CAABox] | AA box |
 | [rstl::vector]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
 
