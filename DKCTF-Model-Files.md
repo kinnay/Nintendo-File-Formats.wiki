@@ -86,7 +86,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | [rstl::string] | Name |
-| [CObjectId] | Object id |
+| [CObjectId] | MTRL file id |
 | [CFourCC] | Type |
 | Uint32 | Flags |
 | [rstl::vector]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
