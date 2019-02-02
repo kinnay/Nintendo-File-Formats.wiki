@@ -66,7 +66,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_8 |
 | Uint32 | field_C |
 | [CAABox] | AA box |
-| [List]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
+| [rstl::vector]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
 
 ### CRenderMesh
 | Type | Description |
@@ -125,7 +125,6 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_8 |
 | Uint32 | field_C |
 
-[List]: DKCTF-Types#list
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CAABox]: DKCTF-Types#caabox
