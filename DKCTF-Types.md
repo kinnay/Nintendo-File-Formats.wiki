@@ -51,7 +51,7 @@
 | --- | --- |
 | [CFourCC](#cfourcc) | Chunk type |
 | Uint64 | Data size |
-| Uint64 | Unknown |
+| Uint32 | Unknown |
 | Uint64 | Data offset |
 
 ## CVector3f
