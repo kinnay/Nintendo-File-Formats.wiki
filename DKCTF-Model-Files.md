@@ -68,6 +68,14 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | [CAABox] | AA box |
 | [rstl::vector]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
 
+#### CModelDataSource ([type map])
+| ID | Type |
+| --- | --- |
+| 0 | CModelAnimUvDataSource |
+| 1 | CWindModelDataSource |
+| 2 | CCausticModelDataSource |
+| 3 | CFurModelDataSource |
+
 ### CRenderMesh
 | Type | Description |
 | --- | --- |
@@ -125,6 +133,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_8 |
 | Uint32 | field_C |
 
+[type map]: DKCTF-Types#type-map
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CAABox]: DKCTF-Types#caabox
