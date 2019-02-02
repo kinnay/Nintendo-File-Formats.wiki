@@ -146,8 +146,8 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_0 |
 | Uint32 | field_4 |
 | [rstl::vector]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | field_8 |
-| [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | field_14 |
-| [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | field_20 |
+| [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Vertex buffers |
+| [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Index buffers |
 
 ### NModelFormat::SReadBufferInfo
 | Type | Description |
@@ -158,9 +158,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ### NModelFormat::SBufferInfo
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
-| Uint32 | field_4 |
-| Uint32 | field_8 |
+| Uint32 | Read buffer index |
+| Uint32 | Offset |
+| Uint32 | Size |
 | Uint32 | field_C |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
