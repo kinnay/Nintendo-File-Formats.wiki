@@ -143,7 +143,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ## NModelFormat::SMetaData
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
+| Uint32 | Unknown (always 4?) |
 | Uint32 | Size of model file without GPU chunk |
 | [rstl::vector]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | Buffer info |
 | [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Vertex buffers |
