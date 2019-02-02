@@ -52,7 +52,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | [CChunkDescriptor] | HEAD chunk ([NModelFormat::SModelHeader](#nmodelformatsmodelheader)) |
-| [CChunkDescriptor] | MTRL chunk (Material data) |
+| [CChunkDescriptor] | MTRL chunk ([rstl::vector]&lt;[CMaterialCache::SData](#cmaterialcachesdata)) |
 | [CChunkDescriptor] | MESH chunk ([rstl::vector]&lt;[CRenderMesh](#crendermesh)&gt;) |
 | [CChunkDescriptor] | VBUF chunk ([rstl::vector]&lt;[CGraphicsVertexBufferToken](#cgraphicsvertexbuffertoken)&gt;) |
 | [CChunkDescriptor] | IBUF chunk ([rstl::vector]&lt;[CGraphicsIndexBufferToken](#cgraphicsindexbuffertoken)&gt;) |
@@ -81,6 +81,30 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 1 | CWindModelDataSource |
 | 2 | CCausticModelDataSource |
 | 3 | CFurModelDataSource |
+
+### CMaterialCache::SData
+| Type | Description |
+| --- | --- |
+| [rstl::string] | Name |
+| [CObjectId] | Object id |
+| [CFourCC] | Type |
+| Uint32 | Flags |
+| [rstl::vector]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
+
+#### CMaterialData
+| Type | Description |
+| --- | --- |
+| [CFourCC] | Data id |
+| Uint32 | Type |
+| | Data |
+
+| ID | Type |
+| --- | --- |
+| 0 | CMaterialTextureTokenData |
+| 1 | CMaterialColorData |
+| 2 | CMaterialScalarData |
+| 4 | CLayeredTextureData |
+| 5 | CMaterialInt4Data |
 
 ### CRenderMesh
 | Type | Description |
@@ -143,4 +167,6 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CAABox]: DKCTF-Types#caabox
 [CFourCC]: DKCTF-Types#cfourcc
+[CObjectId]: DKCTF-Types#cobjectid
 [rstl::vector]: DKCTF-Types#rstlvector
+[rstl::string]: DKCTF-Types#rstlstring
