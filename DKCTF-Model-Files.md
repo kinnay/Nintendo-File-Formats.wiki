@@ -109,12 +109,12 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ### CRenderMesh
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
-| Uint16 | field_4 |
-| Uint8 | field_6 |
-| Uint8 | field_7 |
-| Uint32 | field_8 |
-| Uint32 | field_C |
+| Uint32 | Primitive mode |
+| Uint16 | Material cache index |
+| Uint8 | Vertex buffer index |
+| Uint8 | Index buffer index |
+| Uint32 | Index buffer offset |
+| Uint32 | Count |
 | Uint16 | field_10 |
 | Uint8 | field_12 |
 | Uint8 | field_13 |
