@@ -35,8 +35,16 @@ The data in this form is zlib compressed.
 | Uint32 | Unknown. Only present if `flags & 1`. |
 | [rstl::vector]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. Only present if `flags & 1`. |
 | [rstl::vector]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. Only present if `flags & 1`. |
-| [rstl::vector]&lt;CShaderPart&gt; | Shader parts |
+| [rstl::vector]&lt;[CShaderPart](#cshaderpart)&gt; | Shader parts |
 | [rstl::vector]&lt;NMaterialArchive::SMaterialImportDesc&gt; | Material imports |
+
+### CShaderPart
+| Type | Description |
+| --- | --- |
+| Bool | State |
+| [rstl::string] | Name |
+| Uint32 | Data size |
+| | Data |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
@@ -51,3 +59,4 @@ The data in this form is zlib compressed.
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CFourCC]: DKCTF-Types#cfourcc
 [rstl::vector]: DKCTF-Types#rstlvector
+[rstl::string]: DKCTF-Types#rstlstring
