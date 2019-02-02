@@ -61,10 +61,11 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ### NModelFormat::SModelHeader
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
+| Uint32 | Number of opaque meshes |
 | Uint32 | field_4 |
 | Uint32 | field_8 |
 | Uint32 | field_C |
+| Uint32 | Number of 1-bit meshes |
 | [CAABox] | AA box |
 | [rstl::vector]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
 
