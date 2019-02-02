@@ -160,8 +160,8 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | Uint32 | Read buffer index |
 | Uint32 | Offset |
-| Uint32 | Size |
-| Uint32 | field_C |
+| Uint32 | Compressed size |
+| Uint32 | Decompressed size |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
