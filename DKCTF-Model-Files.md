@@ -145,7 +145,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | Uint32 | field_0 |
 | Uint32 | field_4 |
-| [rstl::vector]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | field_8 |
+| [rstl::vector]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | Buffer info |
 | [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Vertex buffers |
 | [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Index buffers |
 
