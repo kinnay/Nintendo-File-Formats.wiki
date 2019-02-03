@@ -81,7 +81,7 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0xF | 1 | Unknown |
 | 0x10 | 2 | Flags |
 | 0x12 | 1 | Unknown |
-| 0x13 | 1 | Unknown |
+| 0x13 | 1 | Coin edit entrance order |
 | 0x14 | 1 | Path id |
 | 0x15 | 1 | Path node index |
 | 0x16 | 1 | Unknown |
