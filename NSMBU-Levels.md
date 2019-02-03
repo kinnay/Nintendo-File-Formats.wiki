@@ -84,8 +84,25 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0x13 | 1 | Coin edit entrance order |
 | 0x14 | 1 | Path id |
 | 0x15 | 1 | Path node index |
-| 0x16 | 1 | Unknown |
+| 0x16 | 1 | Transition type |
 | 0x17 | 1 | Unknown |
+
+#### Transition Type
+The screen fades out with the transition mode of the source entrance, and fades in with the transition mode of the destination entrance.
+
+| Transition Mode | Description |
+| --- | --- |
+| 0 | Default |
+| 1 | Fade |
+| 2 | Mario face |
+| 3 | Circle towards center |
+| 4 | Bowser face |
+| 5 | Circle towards entrance |
+| 6 | Waves (always down) |
+| 7 | Waves (down on fadeout, up on fadein) |
+| 8 | Waves (up on fadeout, down on fadein) |
+| 9 | Mushroom |
+| 11 | No transition |
 
 ### Block 8: Sprites
 | Offset | Size | Description |
