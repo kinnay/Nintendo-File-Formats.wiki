@@ -143,9 +143,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | Uint32 | field_0 |
-| Uint32 | field_4 |
-| Uint32 | stride |
-| Uint32 | format |
+| Uint32 | Offset |
+| Uint32 | Stride |
+| Uint32 | Format |
 | Uint32 | field_10 |
 
 ### CGraphicsIndexBufferToken
