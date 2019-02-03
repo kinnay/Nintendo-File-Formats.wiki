@@ -75,11 +75,11 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0x9 | 1 | Destination area |
 | 0xA | 1 | Destination entrance |
 | 0xB | 1 | Type |
-| 0xC | 1 | Unknown |
+| 0xC | 1 | Players that spawn at this entrance (one bit for each player) |
 | 0xD | 1 | Zone id |
 | 0xE | 1 | Unknown |
-| 0xF | 1 | Unknown |
-| 0x10 | 2 | Flags |
+| 0xF | 1 | Distance between players (0, 1 or 2) |
+| 0x10 | 2 | Flags<br>`0x1`: Face left |
 | 0x12 | 1 | Unknown |
 | 0x13 | 1 | Coin edit entrance order |
 | 0x14 | 1 | Path id |
