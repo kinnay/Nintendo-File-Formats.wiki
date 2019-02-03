@@ -77,15 +77,15 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0xB | 1 | Type |
 | 0xC | 1 | Players that spawn at this entrance (one bit for each player) |
 | 0xD | 1 | Zone id |
-| 0xE | 1 | Unknown |
+| 0xE | 1 | Padding |
 | 0xF | 1 | Distance between players (0, 1 or 2) |
-| 0x10 | 2 | Flags<br>`0x1`: Face left |
+| 0x10 | 2 | Flags<br>`0x1`: Face left<br>`0x8`: Enterable |
 | 0x12 | 1 | Baby yoshi entrance |
 | 0x13 | 1 | Coin edit entrance order |
 | 0x14 | 1 | Path id |
 | 0x15 | 1 | Path node index |
 | 0x16 | 1 | Transition type |
-| 0x17 | 1 | Unknown |
+| 0x17 | 1 | Padding |
 
 #### Transition Type
 The screen fades out with the transition mode of the source entrance, and fades in with the transition mode of the destination entrance.
