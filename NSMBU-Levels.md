@@ -80,7 +80,7 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0xE | 1 | Unknown |
 | 0xF | 1 | Distance between players (0, 1 or 2) |
 | 0x10 | 2 | Flags<br>`0x1`: Face left |
-| 0x12 | 1 | Unknown |
+| 0x12 | 1 | Baby yoshi entrance |
 | 0x13 | 1 | Coin edit entrance order |
 | 0x14 | 1 | Path id |
 | 0x15 | 1 | Path node index |
