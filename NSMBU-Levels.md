@@ -79,7 +79,7 @@ This file contains 15 block headers followed by the blocks themselves:
 | 0xD | 1 | Zone id |
 | 0xE | 1 | Padding |
 | 0xF | 1 | Distance between players (0, 1 or 2) |
-| 0x10 | 2 | Flags<br>`0x1`: Face left<br>`0x8`: Enterable |
+| 0x10 | 2 | Flags<br>`0x1`: Face left<br>`0x8`: Non-enterable |
 | 0x12 | 1 | Baby yoshi entrance |
 | 0x13 | 1 | Coin edit entrance order |
 | 0x14 | 1 | Path id |
