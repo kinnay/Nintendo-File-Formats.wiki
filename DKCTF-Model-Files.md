@@ -177,7 +177,13 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ### CGraphicsIndexBufferToken
 | Type | Description |
 | --- | --- |
-| Uint32 | Index buffer type |
+| Uint32 | Index type |
+
+| Value | GX2IndexType |
+| --- | --- |
+| 0 | GX2_INDEX_TYPE_U16 |
+| 1 | GX2_INDEX_TYPE_U16 |
+| 2 | GX2_INDEX_TYPE_U32 |
 
 ## NModelFormat::SMetaData
 | Type | Description |
