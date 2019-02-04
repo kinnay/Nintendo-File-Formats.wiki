@@ -27,4 +27,14 @@ This file contains an instance of the following struct for each tile object:
 | 0x0 | 2 | Offset into tile description file |
 | 0x2 | 1 | Width |
 | 0x3 | 1 | Height |
-| 0x4 | 2 | Unknown |
+| 0x4 | 2 | Randomization: 0xXY |
+
+### Randomization
+| X | Description |
+| --- | --- |
+| 0 | No restrictions |
+| 1 | Tile may not be the same as left or right neighbour |
+| 2 | Tile may not be the same as upper or lower neighbour |
+| 3 | Tile may not be the same as any neighbour tile |
+
+Y controls the number of tiles that are chosen from randomly.
