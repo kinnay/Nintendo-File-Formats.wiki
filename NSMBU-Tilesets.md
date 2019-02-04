@@ -37,4 +37,4 @@ This file contains an instance of the following struct for each tile object:
 | 2 | Tile may not be the same as upper or lower neighbour |
 | 3 | Tile may not be the same as any neighbour tile |
 
-Y controls the number of tiles that are chosen from randomly.
+Y specifies the number of tiles that are chosen from randomly.
