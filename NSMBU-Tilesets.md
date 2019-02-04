@@ -8,6 +8,17 @@ NSMBU tilesets are SARC archives. Self-contained tileset files in the unit folde
 | BG_unt/%.bin | Tile information |
 | BG_unt/%_hd.bin | [Tile groups](#tile-group-file) |
 
+Pa0 tileset files also contain the following animation textures:
+
+| Filename |
+| --- |
+| belt_conveyor_anime.gtx |
+| block_anime.gtx |
+| block_anime_L.gtx |
+| hatena_anime.gtx |
+| hatena_anime_L.gtx |
+| tuka_coin_anime.gtx |
+
 ## Tile Group File
 This file contains an instance of the following struct for each tile object:
 
