@@ -206,6 +206,36 @@ This file contains an instance of the following struct for each block of tiles:
 | 0x4 | 2 | Y position |
 | 0x6 | 2 | Width |
 | 0x8 | 2 | Height |
-| 0xA | 1 | Extra data |
+| 0xA | 1 | Type override |
 | 0xB | 1 | Padding |
 | 0xC | 4 | Padding |
+
+### Type override
+When this value is non-zero, the tile is transformed to one of the following tiles, regardless of its real type.
+
+| Value | Tile type |
+| --- | --- |
+| 0 | 0x430 |
+| 1 | 0x830 |
+| 2 | 0xC30 |
+| 3 | 0x1030 |
+| 4 | 0x1430 |
+| 5 | 0x1830 |
+| 6 | 0x1C30 |
+| 7 | 0x2030 |
+| 8 | 0x2430 |
+| 9 | 0x2830 |
+| 10 | 0x2C30 |
+| 11 | 0x3430 |
+| 12 | 0x31 |
+| 13 | 0x431 |
+| 14 | 0x831 |
+| 15 | 0xC31 |
+| 16 | 0x1031 |
+| 17 | 0x1431 |
+| 18 | 0x1831 |
+| 19 | 0x1C31 |
+| 20 | 0x2031 |
+| 21 | 0x2431 |
+| 22 | 0x2831 |
+| 23 | 0x2C31 |
