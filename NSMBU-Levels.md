@@ -197,7 +197,7 @@ This block contains one entry for each kind of sprite in the area. This allows t
 | 0x13 | 1 | Unknown |
 
 ## Layer File
-The layer file contains the following struct for each set of tiles:
+This file contains an instance the following struct for each block of tiles:
 
 | Offset | Size | Description |
 | --- | --- | --- |
