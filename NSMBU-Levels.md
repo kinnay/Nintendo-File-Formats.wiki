@@ -201,7 +201,7 @@ The layer file contains the following struct for each set of tiles:
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 2 | Type: 0xXYYY. X is the tileset id, Y is the tile id. 0x7FFF is ignored, 0xFFFF marks the end of the file |
+| 0x0 | 2 | Type: 0xXYYY. X is the tileset id, Y is the [tile group index](NSMBU-Tilesets#tile-group-file). 0x7FFF is ignored, 0xFFFF marks the end of the file |
 | 0x2 | 2 | X position |
 | 0x4 | 2 | Y position |
 | 0x6 | 2 | Width |
