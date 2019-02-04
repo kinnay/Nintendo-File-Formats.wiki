@@ -2,6 +2,11 @@ NSMBU levels are Yaz0 compressed SARC archives. They contain another SARC archiv
 
 The internal SARC archive contains a 'course' folder with a `course[X].bin` file for each area and a `course[X]_bgdatL[Y].bin` file for each tile layer.
 
+| Table of Contents |
+| --- |
+| [Area File](#area-file) |
+| [Layer File](#layer-file) |
+
 ## Area File
 This file contains 15 block headers followed by the blocks themselves:
 
@@ -190,3 +195,17 @@ This block contains one entry for each kind of sprite in the area. This allows t
 | 0x11 | 1 | Unknown |
 | 0x12 | 1 | Unknown |
 | 0x13 | 1 | Unknown |
+
+## Layer File
+The layer file contains the following struct for each set of tiles:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Type: 0xXYYY. X is the tileset id, Y is the tile id. 0x7FFF is ignored, 0xFFFF marks the end of the file |
+| 0x2 | 2 | X position |
+| 0x4 | 2 | Y position |
+| 0x6 | 2 | Width |
+| 0x8 | 2 | Height |
+| 0xA | 1 | Extra data |
+| 0xB | 1 | Padding |
+| 0xC | 4 | Padding |
