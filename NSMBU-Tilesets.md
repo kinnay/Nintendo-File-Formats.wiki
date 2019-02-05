@@ -31,7 +31,7 @@ This file describes the collision behavior of the tile. It contains one instance
 | A | Terrain type |
 | B | Collision subtype |
 | C | [Collision type](#collision-type) |
-| `.` | Padding |
+| `.` | Unknown or padding |
 
 ### Collision Type
 | Value | Description |
