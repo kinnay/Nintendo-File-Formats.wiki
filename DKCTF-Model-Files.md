@@ -145,8 +145,53 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_0 |
 | Uint32 | Offset |
 | Uint32 | Stride |
-| Uint32 | Format |
-| Uint32 | Component type |
+| Uint32 | [Format](#attribute-format) |
+| Uint32 | [Type](#component-type) |
+
+#### Attribute Format
+| Value | GX2AttribFormat |
+| --- | --- |
+| 0 | GX2_ATTRIB_FORMAT_UNORM_8 |
+| 1 | GX2_ATTRIB_FORMAT_UINT_8 |
+| 2 | GX2_ATTRIB_FORMAT_SNORM_8 |
+| 3 | GX2_ATTRIB_FORMAT_SINT_8 |
+| 4 | 0x2 |
+| 5 | 0x102 |
+| 6 | 0x202 |
+| 7 | 0x302 |
+| 8 | 0x803 |
+| 9 | GX2_ATTRIB_FORMAT_UNORM_8_8 |
+| 10 | GX2_ATTRIB_FORMAT_UINT_8_8 |
+| 11 | GX2_ATTRIB_FORMAT_SNORM_8_8 |
+| 12 | GX2_ATTRIB_FORMAT_SINT_8_8 |
+| 13 | 0x105 |
+| 14 | 0x305 |
+| 15 | GX2_ATTRIB_FORMAT_FLOAT_32 |
+| 16 | 0x7 |
+| 17 | 0x107 |
+| 18 | 0x207 |
+| 19 | 0x307 |
+| 20 | 0x808 |
+| 21 | GX2_ATTRIB_FORMAT_UNORM_8_8_8_8 |
+| 22 | GX2_ATTRIB_FORMAT_UINT_8_8_8_8 |
+| 23 | GX2_ATTRIB_FORMAT_SNORM_8_8_8_8 |
+| 24 | GX2_ATTRIB_FORMAT_SINT_8_8_8_8 |
+| 25 | 0xB |
+| 26 | 0x10B |
+| 27 | 0x10C |
+| 28 | 0x30C |
+| 29 | GX2_ATTRIB_FORMAT_FLOAT_32_32 |
+| 30 | 0xE |
+| 31 | 0x10E |
+| 32 | 0x20E |
+| 33 | 0x30E |
+| 34 | 0x80F |
+| 35 | 0x110 |
+| 36 | 0x310 |
+| 37 | GX2_ATTRIB_FORMAT_FLOAT_32_32_32 |
+| 38 | 0x112 |
+| 39 | 0x312 |
+| 40 | GX2_ATTRIB_FORMAT_FLOAT_32_32_32_32 |
 
 #### Component Type
 | EVertexComponent | Name |
