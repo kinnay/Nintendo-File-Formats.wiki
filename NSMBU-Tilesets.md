@@ -19,12 +19,15 @@ Pa0 tileset files also contain the following animation textures:
 | hatena_anime_L.gtx |
 | tuka_coin_anime.gtx |
 
+## Tile Object Layout File
+This file describes which tiles belong to a tile object and its repetition patterns.
+
 ## Tile Object File
 This file contains an instance of the following struct for each tile object:
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 2 | Offset into tile object description file |
+| 0x0 | 2 | Offset into [tile object layout file](#tile-object-layout-file) |
 | 0x2 | 1 | Width |
 | 0x3 | 1 | Height |
 | 0x4 | 2 | Randomization: 0xXY |
