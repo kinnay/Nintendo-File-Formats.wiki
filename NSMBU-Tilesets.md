@@ -28,8 +28,8 @@ This file describes the collision behavior of the tile. It contains one instance
 
 | Field | Description |
 | --- | --- |
-| A | Unknown |
-| B | Terrain type |
+| A | Terrain type |
+| B | Collision subtype |
 | C | [Collision type](#collision-type) |
 
 ### Collision Type
