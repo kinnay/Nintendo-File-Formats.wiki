@@ -29,14 +29,15 @@ This file describes the collision behavior of the tile. It contains one instance
 | Field | Description |
 | --- | --- |
 | A | Terrain type |
-| B | Collision subtype |
+| B | Collision parameter |
 | C | [Collision type](#collision-type) |
 | `.` | Unknown or padding |
 
 ### Collision Type
 | Value | Description |
 | --- | --- |
-| 14 | Rock wall |
+| 1 | Rails |
+| 14 | Climbable rock wall |
 
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
