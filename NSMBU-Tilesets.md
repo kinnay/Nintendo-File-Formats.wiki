@@ -26,6 +26,12 @@ This file describes the collision behavior of the tile. It contains one instance
 | --- | --- | --- |
 | 0x0 | 8 | 0x???????A??BBCCCC |
 
+| Field | Description |
+| --- | --- |
+| A | Unknown |
+| B | Terrain type |
+| C | Unknown |
+
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
 
