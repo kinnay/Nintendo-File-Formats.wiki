@@ -24,13 +24,14 @@ This file describes the collision behavior of the tile. It contains one instance
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | 0x???????A??BBCCCC |
+| 0x0 | 8 | 0x.......A..BBCCCC |
 
 | Field | Description |
 | --- | --- |
 | A | Terrain type |
 | B | Collision subtype |
 | C | [Collision type](#collision-type) |
+| . | Padding |
 
 ### Collision Type
 | Value | Description |
