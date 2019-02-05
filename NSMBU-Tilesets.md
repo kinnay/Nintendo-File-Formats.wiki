@@ -24,7 +24,7 @@ This file describes the collision behavior of the tile. It contains one instance
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | Unknown |
+| 0x0 | 8 | 0x???????A??BBCCCC |
 
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
