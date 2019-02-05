@@ -30,7 +30,12 @@ This file describes the collision behavior of the tile. It contains one instance
 | --- | --- |
 | A | Unknown |
 | B | Terrain type |
-| C | Unknown |
+| C | [Collision type](#collision-type) |
+
+### Collision Type
+| Value | Description |
+| --- | --- |
+| 14 | Rock wall |
 
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
