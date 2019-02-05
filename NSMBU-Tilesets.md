@@ -2,10 +2,10 @@ NSMBU tilesets are SARC archives. Self-contained tileset files in the unit folde
 
 | Filename | Description |
 | --- | --- |
-| BG_chk/d_bgchk_%.bin | Collision/behavior data |
+| BG_chk/d_bgchk_%.bin | [Collision behavior data](#tile-collision-file) |
 | BG_tex/%.gtx | Texture |
 | BG_tex/%_nml.gtx | Normal map |
-| BG_unt/%.bin | Tile object layout |
+| BG_unt/%.bin | [Tile object layout](#tile-object-layout) |
 | BG_unt/%_hd.bin | [Tile objects](#tile-object-file) |
 
 Pa0 tileset files also contain the following animation textures:
@@ -18,6 +18,13 @@ Pa0 tileset files also contain the following animation textures:
 | hatena_anime.gtx |
 | hatena_anime_L.gtx |
 | tuka_coin_anime.gtx |
+
+## Tile Collision File
+This file describes the collision behavior of the tile. It contains one instance of the following struct for every tile:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 | Unknown |
 
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
