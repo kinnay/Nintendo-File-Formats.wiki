@@ -37,7 +37,11 @@ This file describes the collision behavior of the tile. It contains one instance
 | Value | Description |
 | --- | --- |
 | 1 | Rails |
+| 2 | Dash coin |
+| 3 | Coin |
+| 6 | Brick block |
 | 14 | Climbable |
+| 16 | Pipe |
 | 20 | Hanging ledge / climbable wall |
 
 #### Collision Parameters (Rails)
