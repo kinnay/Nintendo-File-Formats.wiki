@@ -42,8 +42,39 @@ This file describes the collision behavior of the tile. It contains one instance
 #### Collision Parameters (Rails)
 | Value | Description |
 | --- | --- |
+| 0 | Upslope |
+| 1 | Downslope |
+| 2 | Top-left corner |
+| 3 | Bottom-right corner |
 | 4 | Horizontal |
 | 5 | Vertical |
+| 6 | Blank |
+| 7 | Gentle upslope 1 |
+| 8 | Gentle upslope 2 |
+| 9 | Gentle downslope 1 |
+| 10 | Gentle downslope 2 |
+| 11 | Steep upslope 1 |
+| 12 | Steep upslope 2 |
+| 13 | Steep downslope 1 |
+| 14 | Steep downslope 2 |
+| 15 | 1x1 circle |
+| 16 | 2x2 circle 1 |
+| 17 | 2x2 circle 2 |
+| 18 | 2x2 circle 3 |
+| 19 | 2x2 circle 4 |
+| 20 | 4x4 circle 1 |
+| 21 | 4x4 circle 2 |
+| 22 | 4x4 circle 3 |
+| 23 | 4x4 circle 4 |
+| 24 | 4x4 circle 5 |
+| 25 | 4x4 circle 6 |
+| 26 | 4x4 circle 7 |
+| 27 | 4x4 circle 8 |
+| 28 | 4x4 circle 9 |
+| 29 | 4x4 circle 10 |
+| 30 | 4x4 circle 11 |
+| 31 | 4x4 circle 12 |
+| 32 | End stop |
 
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
