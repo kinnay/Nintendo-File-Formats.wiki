@@ -29,7 +29,7 @@ This file describes the collision behavior of the tile. It contains one instance
 | Field | Description |
 | --- | --- |
 | A | Terrain type |
-| B | Collision parameter |
+| B | [Collision parameter](#collision-parameters) |
 | C | [Collision type](#collision-type) |
 | `.` | Unknown or padding |
 
@@ -38,6 +38,13 @@ This file describes the collision behavior of the tile. It contains one instance
 | --- | --- |
 | 1 | Rails |
 | 14 | Climbable rock wall |
+
+### Collision Parameters
+#### Rails
+| Value | Description |
+| --- | --- |
+| 4 | Horizontal |
+| 5 | Vertical |
 
 ## Tile Object Layout File
 This file describes which tiles belong to a tile object and its repetition patterns.
