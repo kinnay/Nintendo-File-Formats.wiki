@@ -37,7 +37,8 @@ This file describes the collision behavior of the tile. It contains one instance
 | Value | Description |
 | --- | --- |
 | 1 | Rails |
-| 14 | Climbable rock wall |
+| 14 | Climbable |
+| 20 | Hanging ledge / climbable wall |
 
 #### Collision Parameters (Rails)
 | Value | Description |
