@@ -39,8 +39,7 @@ This file describes the collision behavior of the tile. It contains one instance
 | 1 | Rails |
 | 14 | Climbable rock wall |
 
-### Collision Parameters
-#### Rails
+#### Collision Parameters (Rails)
 | Value | Description |
 | --- | --- |
 | 4 | Horizontal |
