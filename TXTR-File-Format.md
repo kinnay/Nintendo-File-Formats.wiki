@@ -34,8 +34,8 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | Uint32 | Alloc category |
 | Uint32 | Uncompressed size |
 | Uint32 | field_C |
-| Uint32 | Data offset |
-| Uint32 | Data size |
+| Uint32 | Compressed data offset |
+| Uint32 | Compressed data size |
 | [rstl::vector]&lt;[NTextureFormat::SCompressedBufferInfo](#ntextureformatscompressedbufferinfo)&gt; | Buffer info |
 
 ### NTextureFormat::SCompressedBufferInfo
