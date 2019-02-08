@@ -22,10 +22,10 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | Uint32 | Swizzle |
 | [rstl::vector]&lt;Uint32&gt; | Mipmap offsets |
 | Uint32 | field_28 |
-| Uint8 | field_2C |
-| Uint8 | field_30 |
-| Uint8 | field_34 |
-| Uint8 | field_38 |
+| Uint8 | Filter mode |
+| Uint8 | Texture wrap 1 |
+| Uint8 | Texture wrap 2 |
+| Uint8 | Texture wrap 3 |
 
 ## NTextureFormat::SMetaData
 | Type | Description |
