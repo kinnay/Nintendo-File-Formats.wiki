@@ -32,7 +32,7 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | --- | --- |
 | Uint32 | field_0 |
 | Uint32 | Alloc category |
-| Uint32 | Uncompressed size |
+| Uint32 | Filesize |
 | Uint32 | field_C |
 | Uint32 | Compressed data offset |
 | Uint32 | Compressed data size |
@@ -41,9 +41,9 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 ### NTextureFormat::SCompressedBufferInfo
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
-| Uint32 | field_4 |
-| Uint32 | field_8 |
+| Uint32 | Decompressed size |
+| Uint32 | Compressed size |
+| Uint32 | Offset |
 
 [rstl::vector]: DKCTF-Types#rstlvector
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
