@@ -99,7 +99,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 #### CMaterialData
 | Type | Description |
 | --- | --- |
-| [CFourCC] | Data id |
+| [CFourCC] | [Data id](#material-data-id) |
 | Uint32 | Type |
 | | Data |
 
@@ -110,6 +110,11 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 2 | [CMaterialScalarData](#cmaterialscalardata) |
 | 4 | CLayeredTextureData |
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
+
+#### Material Data ID
+| Type | Description |
+| --- | --- |
+| SPCC | Specular color |
 
 #### CMaterialTextureTokenData
 | Type | Description |
