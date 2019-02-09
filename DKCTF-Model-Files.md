@@ -112,30 +112,30 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
 
 #### Material Data ID
-| Type | Data id | Description |
+| Type | Data id | Uniform name |
 | --- | --- | --- |
 | `GBUF` | 0 | |
-| `DIFT` | 1 | |
-| `ICAN` | 2 | |
-| `NMAP` | 3 | |
-| `REFL` | 4 | |
-| `REFS` | 5 | |
-| `REFV` | 6 | |
+| `DIFT` | 1 | uc_diffuseMap |
+| `ICAN` | 2 | uc_incanMap |
+| `NMAP` | 3 | uc_normalMap |
+| `REFL` | 4 | uc_reflectionCubeMap |
+| `REFS` | 5 | uc_reflectionSphereMap |
+| `REFV` | 6 | uc_reflectivityMap |
 | `SHRT` | 7 | |
-| `SPCT` | 8 | |
+| `SPCT` | 8 | uc_specularMap |
 | `LIBD` | 9 | |
-| `LIBS` | 10 | |
-| `BLND` | 11 | |
+| `LIBS` | 10 | uc_lightBufferSpecular |
+| `BLND` | 11 | uc_vertexBlenderMask |
 | `FOGR` | 12 | |
-| `INDI` | 13 | |
+| `INDI` | 13 | uc_diffuseIndirectionMap |
 | `SPCF` | 14 | |
 | `FURT` | 15 | |
 | `FURL` | 16 | |
 | `FURF` | 17 | |
-| `ALPH` | 18 | |
-| `DIFC` | 19 | |
+| `ALPH` | 18 | uc_alphaTestParams |
+| `DIFC` | 19 | uc_diffuseColor |
 | `SHRC` | 20 | |
-| `SPCC` | 21 | Specular color |
+| `SPCC` | 21 | uc_specularColor |
 | `ANFP` | 22 | |
 | `ICNC` | 23 | |
 | `ICMC` | 24 | |
@@ -144,8 +144,8 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `CHC2` | 27 | |
 | `AUVI` | 28 | |
 | `ALPH` | 29 | |
-| `SPCP` | 30 | |
-| `INDS` | 31 | |
+| `SPCP` | 30 | uc_specularPower |
+| `INDS` | 31 | uc_diffuseIndirectionScale |
 | `LCNT` | 32 | |
 | `RFMN` | 33 | |
 | `RFMX` | 34 | |
@@ -175,9 +175,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `FURC` | 58 | |
 | `INST` | 59 | |
 | `DIFL` | 60 | |
-| `SPCL` | 61 | |
+| `SPCL` | 61 | uc_specularMap |
 | `ICNL` | 62 | |
-| `NRML` | 63 | |
+| `NRML` | 63 | uc_normalMap |
 
 #### CMaterialTextureTokenData
 | Type | Description |
