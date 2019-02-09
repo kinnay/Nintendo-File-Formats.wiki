@@ -7,6 +7,8 @@
 | [CFormDescriptor](#cformdescriptor) |
 | [CChunkDescriptor](#cchunkdescriptor) |
 | [CVector3f](#cvector3f) |
+| [CVector4i](#cvector4i) |
+| [CColor4f](#ccolor4f) |
 | [CAABox](#caabox) |
 | [rstl::vector](#rstlvector) |
 | [rstl::string](#rstlstring) |
@@ -60,6 +62,22 @@
 | float | x |
 | float | y |
 | float | z |
+
+## CVector4i
+| Type | Description |
+| --- | --- |
+| Int32 | x |
+| Int32 | y |
+| Int32 | z |
+| Int32 | w |
+
+## CColor4f
+| Type | Description |
+| --- | --- |
+| float | red |
+| float | green |
+| float | blue |
+| float | alpha |
 
 ## CAABox
 | Type | Description |
