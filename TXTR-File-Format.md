@@ -32,7 +32,7 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | --- | --- |
 | Uint32 | field_0 |
 | Uint32 | Alloc category |
-| Uint32 | Filesize |
+| Uint32 | Filesize without GPU chunk |
 | Uint32 | field_C |
 | Uint32 | Compressed data offset |
 | Uint32 | Compressed data size |
