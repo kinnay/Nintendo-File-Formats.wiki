@@ -112,72 +112,72 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
 
 #### Material Data ID
-| Type | Data id | Uniform name |
-| --- | --- | --- |
-| `GBUF` | 0 | |
-| `DIFT` | 1 | uc_diffuseMap |
-| `ICAN` | 2 | uc_incanMap |
-| `NMAP` | 3 | uc_normalMap |
-| `REFL` | 4 | uc_reflectionCubeMap |
-| `REFS` | 5 | uc_reflectionSphereMap |
-| `REFV` | 6 | uc_reflectivityMap |
-| `SHRT` | 7 | |
-| `SPCT` | 8 | uc_specularMap |
-| `LIBD` | 9 | uc_lightBufferDiffuse |
-| `LIBS` | 10 | uc_lightBufferSpecular |
-| `BLND` | 11 | uc_vertexBlenderMask |
-| `FOGR` | 12 | |
-| `INDI` | 13 | uc_diffuseIndirectionMap |
-| `SPCF` | 14 | |
-| `FURT` | 15 | |
-| `FURL` | 16 | |
-| `FURF` | 17 | |
-| `ALPH` | 18 | uc_alphaTestParams |
-| `DIFC` | 19 | uc_diffuseColor |
-| `SHRC` | 20 | |
-| `SPCC` | 21 | uc_specularColor |
-| `ANFP` | 22 | |
-| `ICNC` | 23 | |
-| `ICMC` | 24 | |
-| `CHC0` | 25 | |
-| `CHC1` | 26 | |
-| `CHC2` | 27 | |
-| `AUVI` | 28 | |
-| `ALPH` | 29 | |
-| `SPCP` | 30 | uc_specularPower |
-| `INDS` | 31 | uc_diffuseIndirectionScale |
-| `LCNT` | 32 | |
-| `RFMN` | 33 | |
-| `RFMX` | 34 | |
-| `RBRT` | 35 | |
-| `NMHT` | 36 | |
-| `FRDN` | 37 | |
-| `FRTH` | 38 | |
-| `FROC` | 39 | |
-| `FROS` | 40 | |
-| `FRFS` | 41 | |
-| `DRAG` | 42 | |
-| `SCOF` | 43 | |
-| `CONH` | 44 | |
-| `CONE` | 45 | |
-| `FRBP` | 46 | |
-| `SHDD` | 47 | |
-| `SKIN` | 48 | |
-| `DIMD` | 49 | |
-| `PDTA` | 50 | |
-| `LIT ` | 51 | |
-| `AUXF` | 52 | |
-| `WIND` | 53 | |
-| `WATR` | 54 | |
-| `DFXS` | 55 | |
-| `DFXN` | 56 | |
-| `CAUS` | 57 | |
-| `FURC` | 58 | |
-| `INST` | 59 | |
-| `DIFL` | 60 | |
-| `SPCL` | 61 | uc_specularMap |
-| `ICNL` | 62 | |
-| `NRML` | 63 | uc_normalMap |
+| Type | ID | Type | Uniform or class name |
+| --- | --- | --- | --- |
+| `GBUF` | 0 | | |
+| `DIFT` | 1 | Texture | uc_diffuseMap<br>uc_diffuseMapTexCoordIndex |
+| `ICAN` | 2 | Texture | uc_incanMap<br>uc_incanMapTexCoordIndex |
+| `NMAP` | 3 | Texture | uc_normalMap<br>uc_normalMapTexCoordIndex |
+| `REFL` | 4 | Texture | uc_reflectionCubeMap |
+| `REFS` | 5 | Texture | uc_reflectionSphereMap |
+| `REFV` | 6 | Texture | uc_reflectivityMap<br>uc_reflectivityMapTexCoordIndex |
+| `SHRT` | 7 | | |
+| `SPCT` | 8 | Texture | uc_specularMap<br>uc_specularMapTexCoordIndex |
+| `LIBD` | 9 | Texture | uc_lightBufferDiffuse |
+| `LIBS` | 10 | Texture | uc_lightBufferSpecular |
+| `BLND` | 11 | Texture | uc_vertexBlenderMask<br>uc_vertexBlenderMaskTexCoordIndex |
+| `FOGR` | 12 | | |
+| `INDI` | 13 | Texture | uc_diffuseIndirectionMap<br>uc_diffuseIndirectionMapTexCoordIndex |
+| `SPCF` | 14 | | |
+| `FURT` | 15 | | |
+| `FURL` | 16 | | |
+| `FURF` | 17 | | |
+| `ALPH` | 18 | Color | uc_alphaTestParams |
+| `DIFC` | 19 | Color | uc_diffuseColor |
+| `SHRC` | 20 | Color | CShaderModule_DirectionalIrradianceMap |
+| `SPCC` | 21 | Color | uc_specularColor |
+| `ANFP` | 22 | | |
+| `ICNC` | 23 | Color | CShaderModule_Incan |
+| `ICMC` | 24 | Color | CShaderModule_Incan |
+| `CHC0` | 25 | | |
+| `CHC1` | 26 | | |
+| `CHC2` | 27 | | |
+| `AUVI` | 28 | Int4 | CShaderModule_AnimatedUvTransforms |
+| `ALPH` | 29 | | |
+| `SPCP` | 30 | Scalar | uc_specularPower |
+| `INDS` | 31 | Scalar | uc_diffuseIndirectionScale |
+| `LCNT` | 32 | | |
+| `RFMN` | 33 | | |
+| `RFMX` | 34 | | |
+| `RBRT` | 35 | | |
+| `NMHT` | 36 | | |
+| `FRDN` | 37 | | |
+| `FRTH` | 38 | | |
+| `FROC` | 39 | | |
+| `FROS` | 40 | | |
+| `FRFS` | 41 | | |
+| `DRAG` | 42 | | |
+| `SCOF` | 43 | | |
+| `CONH` | 44 | | |
+| `CONE` | 45 | | |
+| `FRBP` | 46 | | |
+| `SHDD` | 47 | | |
+| `SKIN` | 48 | Complex | CShaderModule_Skinned |
+| `DIMD` | 49 | Complex | CShaderModule_DirectionalIrradianceMap |
+| `PDTA` | 50 | | |
+| `LIT ` | 51 | Complex | CShaderModule_Lit<br>CShaderModule_OverflowLights |
+| `AUXF` | 52 | Complex | CShaderModule_AnimatedUvTransforms |
+| `WIND` | 53 | Complex | CShaderModule_WindAnimationData |
+| `WATR` | 54 | | |
+| `DFXS` | 55 | Complex | CShaderModule_DepthFX |
+| `DFXN` | 56 | Complex | CShaderModule_DepthFX |
+| `CAUS` | 57 | Complex | CShaderModule_CausticData |
+| `FURC` | 58 | | |
+| `INST` | 59 | | |
+| `DIFL` | 60 | Complex | uc_diffuseMap |
+| `SPCL` | 61 | Complex | uc_specularMap |
+| `ICNL` | 62 | | |
+| `NRML` | 63 | Complex | uc_normalMap |
 
 #### CMaterialTextureTokenData
 | Type | Description |
