@@ -161,7 +161,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `CONH` | 44 | | |
 | `CONE` | 45 | | |
 | `FRBP` | 46 | | |
-| `SHDD` | 47 | | |
+| `SHDD` | 47 | Complex | CShaderModule_SpotShadowMap |
 | `SKIN` | 48 | Complex | CShaderModule_Skinned |
 | `DIMD` | 49 | Complex | CShaderModule_DirectionalIrradianceMap |
 | `PDTA` | 50 | | |
