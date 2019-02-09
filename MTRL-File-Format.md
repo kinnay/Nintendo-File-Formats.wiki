@@ -53,6 +53,23 @@ The data in this form is zlib compressed.
 | Uint16 | field_4 |
 | [rstl::vector]&lt;NMaterialArchive::SShaderImportDesc&gt; | Shader import descs |
 
+### NMaterialArchive::SShaderImportDesc
+| Type | Description |
+| --- | --- |
+| Uint64 | field_0 |
+| Uint32 | field_8 |
+| Uint32 | field_C |
+| Uint32 | field_10 |
+| Uint32 | field_14 |
+| [CShaderDefines](#cshaderdefines) | Shader defines |
+| [rstl::vector]&lt;Uint8&gt; | Uniform data |
+
+#### CShaderDefines
+| Type | Description |
+| --- | --- |
+| [rstl::vector]&lt;[rstl::string]&gt; | Strings |
+| Uint32 | field_14 |
+
 ## NMaterialFormat::SMetaData
 | Type | Description |
 | --- | --- |
