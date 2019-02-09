@@ -87,9 +87,14 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | [rstl::string] | Name |
 | [CObjectId] | Material file id |
-| [CFourCC] | Type |
+| [CFourCC] | [Material type](#material-type) |
 | Uint32 | Flags |
 | [rstl::vector]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
+
+#### Material Type
+| Type | Description |
+| --- | --- |
+| PHNG | Phong |
 
 #### CMaterialData
 | Type | Description |
