@@ -123,7 +123,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `REFV` | 6 | uc_reflectivityMap |
 | `SHRT` | 7 | |
 | `SPCT` | 8 | uc_specularMap |
-| `LIBD` | 9 | |
+| `LIBD` | 9 | uc_lightBufferDiffuse |
 | `LIBS` | 10 | uc_lightBufferSpecular |
 | `BLND` | 11 | uc_vertexBlenderMask |
 | `FOGR` | 12 | |
