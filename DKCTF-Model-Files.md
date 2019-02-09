@@ -100,11 +100,41 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 
 | ID | Type |
 | --- | --- |
-| 0 | CMaterialTextureTokenData |
-| 1 | CMaterialColorData |
-| 2 | CMaterialScalarData |
+| 0 | [CMaterialTextureTokenData](#cmaterialtexturetokendata) |
+| 1 | [CMaterialColorData](#cmaterialcolordata) |
+| 2 | [CMaterialScalarData](#cmaterialscalardata) |
 | 4 | CLayeredTextureData |
-| 5 | CMaterialInt4Data |
+| 5 | [CMaterialInt4Data](#cmaterialint4data) |
+
+#### CMaterialTextureTokenData
+| Type | Description |
+| --- | --- |
+| [CObjectId] | File id |
+| [STextureUsageInfo](#stextureusageinfo) | Usage info |
+
+#### STextureUsageInfo
+| Type | Description |
+| --- | --- |
+| Uint32 | field_0 |
+| Uint32 | field_4 |
+| Uint32 | field_8 |
+| Uint32 | field_C |
+| Uint32 | field_10 |
+
+#### CMaterialColorData
+| Type | Description |
+| --- | --- |
+| [CColor4f] | Value |
+
+#### CMaterialScalarData
+| Type | Description |
+| --- | --- |
+| Float | Value |
+
+#### CMaterialInt4Data
+| Type | Description |
+| --- | --- |
+| [CVector4i] | Value |
 
 ### CRenderMesh
 | Type | Description |
@@ -258,5 +288,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 [CAABox]: DKCTF-Types#caabox
 [CFourCC]: DKCTF-Types#cfourcc
 [CObjectId]: DKCTF-Types#cobjectid
+[CVector4i]: DKCTF-Types#cvector4i
+[CColor4f]: DKCTF-Types#ccolor4f
 [rstl::vector]: DKCTF-Types#rstlvector
 [rstl::string]: DKCTF-Types#rstlstring
