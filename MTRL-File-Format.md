@@ -8,7 +8,7 @@ The data in this form is zlib compressed.
 
 | Type | Description |
 | --- | --- |
-| [CChunkDescriptor] | EXPT chunk ([NMaterialFormat::SMaterialIdentifier](#nmaterialformatsmaterialidentifier) |
+| [CChunkDescriptor] | EXPT chunk ([NMaterialFormat::SMaterialIdentifier](#nmaterialformatsmaterialidentifier)) |
 | [CFormDescriptor] | [MTRL form](#mtrl-form) |
 
 ## NMaterialFormat::SMaterialIdentifier
@@ -36,7 +36,7 @@ The data in this form is zlib compressed.
 | [rstl::vector]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. Only present if `flags & 1`. |
 | [rstl::vector]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. Only present if `flags & 1`. |
 | [rstl::vector]&lt;[CShaderPart](#cshaderpart)&gt; | Shader parts |
-| [rstl::vector]&lt;NMaterialArchive::SMaterialImportDesc&gt; | Material imports |
+| [rstl::vector]&lt;[NMaterialArchive::SMaterialImportDesc](#nmaterialarchivesmaterialimportdesc)&gt; | Material import descs |
 
 ### CShaderPart
 | Type | Description |
@@ -45,6 +45,13 @@ The data in this form is zlib compressed.
 | [rstl::string] | Name |
 | Uint32 | Data size |
 | | Data |
+
+### NMaterialArchive::SMaterialImportDesc
+| Type | Description |
+| --- | --- |
+| [CFourCC] | Type |
+| Uint16 | field_4 |
+| [rstl::vector]&lt;NMaterialArchive::SShaderImportDesc&gt; | Shader import descs |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
