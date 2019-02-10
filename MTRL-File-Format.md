@@ -57,9 +57,9 @@ The data in this form is zlib compressed.
 | Type | Description |
 | --- | --- |
 | Uint64 | field_0 |
-| Uint32 | field_8 |
-| Uint32 | field_C |
-| Uint32 | field_10 |
+| Uint32 | Shader part index 1 |
+| Uint32 | Shader part index 2 |
+| Uint32 | Shader part index 3 |
 | Uint32 | field_14 |
 | [CShaderDefines](#cshaderdefines) | Shader defines |
 | [rstl::vector]&lt;Uint8&gt; | Uniform data |
