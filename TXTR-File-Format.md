@@ -20,7 +20,7 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | Uint32 | Depth |
 | Uint32 | Tile mode |
 | Uint32 | Swizzle |
-| [rstl::vector]&lt;Uint32&gt; | Mipmap offsets |
+| [rstl::vector]&lt;Uint32&gt; | Mipmap sizes |
 | Uint32 | field_28 |
 | Uint8 | Filter mode |
 | Uint8 | Texture wrap 1 |
