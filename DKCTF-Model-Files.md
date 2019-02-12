@@ -126,7 +126,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `LIBD` | 9 | Texture | uc_lightBufferDiffuse |
 | `LIBS` | 10 | Texture | uc_lightBufferSpecular |
 | `BLND` | 11 | Texture | uc_vertexBlenderMask<br>uc_vertexBlenderMaskTexCoordIndex |
-| `FOGR` | 12 | | |
+| `FOGR` | 12 | Texture | uc_fogDepthDensityRamp |
 | `INDI` | 13 | Texture | uc_diffuseIndirectionMap<br>uc_diffuseIndirectionMapTexCoordIndex |
 | `SPCF` | 14 | | |
 | `FURT` | 15 | | |
@@ -134,16 +134,16 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `FURF` | 17 | | |
 | `ALPH` | 18 | Color | uc_alphaTestParams |
 | `DIFC` | 19 | Color | uc_diffuseColor |
-| `SHRC` | 20 | Color | CShaderModule_DirectionalIrradianceMap |
+| `SHRC` | 20 | Color | uc_directionalIrradianceMapAmbientColor |
 | `SPCC` | 21 | Color | uc_specularColor |
 | `ANFP` | 22 | | |
-| `ICNC` | 23 | Color | CShaderModule_Incan |
-| `ICMC` | 24 | Color | CShaderModule_Incan |
+| `ICNC` | 23 | Color | uc_incanColor |
+| `ICMC` | 24 | Color | uc_incanUnmaskedColor |
 | `CHC0` | 25 | | |
 | `CHC1` | 26 | | |
 | `CHC2` | 27 | | |
-| `AUVI` | 28 | Int4 | CShaderModule_AnimatedUvTransforms |
-| `ALPH` | 29 | | |
+| `AUVI` | 28 | Int4 | uc_animatedUVIndices |
+| `ALPH` | 29 | | uc_fogInvRange |
 | `SPCP` | 30 | Scalar | uc_specularPower |
 | `INDS` | 31 | Scalar | uc_diffuseIndirectionScale |
 | `LCNT` | 32 | | |
@@ -162,12 +162,12 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `CONE` | 45 | | |
 | `FRBP` | 46 | | |
 | `SHDD` | 47 | Complex | CShaderModule_SpotShadowMap |
-| `SKIN` | 48 | Complex | CShaderModule_Skinned |
-| `DIMD` | 49 | Complex | CShaderModule_DirectionalIrradianceMap |
+| `SKIN` | 48 | Complex | uc_bone[0] |
+| `DIMD` | 49 | Complex | uc_directionalIrradianceColorModulation |
 | `PDTA` | 50 | | |
-| `LIT ` | 51 | Complex | CShaderModule_Lit<br>CShaderModule_OverflowLights |
-| `AUXF` | 52 | Complex | CShaderModule_AnimatedUvTransforms |
-| `WIND` | 53 | Complex | CShaderModule_WindAnimationData |
+| `LIT ` | 51 | Complex | uc_light[0].diffuseColor |
+| `AUXF` | 52 | Complex | uc_animatedUVTransforms |
+| `WIND` | 53 | Complex | uc_proceduralMotionVector |
 | `WATR` | 54 | | |
 | `DFXS` | 55 | Complex | CShaderModule_DepthFX |
 | `DFXN` | 56 | Complex | CShaderModule_DepthFX |
