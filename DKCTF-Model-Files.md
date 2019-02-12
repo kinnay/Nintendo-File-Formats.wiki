@@ -143,7 +143,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `CHC1` | 26 | Int | |
 | `CHC2` | 27 | Int | |
 | `AUVI` | 28 | Int4 | uc_animatedUVIndices |
-| `ALPH` | 29 | | uc_fogInvRange |
+| `ALPH` | 29 | Scalar | uc_fogInvRange |
 | `SPCP` | 30 | Scalar | uc_specularPower |
 | `INDS` | 31 | Scalar | uc_diffuseIndirectionScale |
 | `LCNT` | 32 | Scalar| |
