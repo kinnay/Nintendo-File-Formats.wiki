@@ -114,69 +114,69 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 #### Material Data ID
 | Type | ID | Type | Uniform or class name |
 | --- | --- | --- | --- |
-| `GBUF` | 0 | | |
+| `GBUF` | 0 | Texture | |
 | `DIFT` | 1 | Texture | uc_diffuseMap<br>uc_diffuseMapTexCoordIndex |
 | `ICAN` | 2 | Texture | uc_incanMap<br>uc_incanMapTexCoordIndex |
 | `NMAP` | 3 | Texture | uc_normalMap<br>uc_normalMapTexCoordIndex |
 | `REFL` | 4 | Texture | uc_reflectionCubeMap |
 | `REFS` | 5 | Texture | uc_reflectionSphereMap |
 | `REFV` | 6 | Texture | uc_reflectivityMap<br>uc_reflectivityMapTexCoordIndex |
-| `SHRT` | 7 | | |
+| `SHRT` | 7 | Texture | |
 | `SPCT` | 8 | Texture | uc_specularMap<br>uc_specularMapTexCoordIndex |
 | `LIBD` | 9 | Texture | uc_lightBufferDiffuse |
 | `LIBS` | 10 | Texture | uc_lightBufferSpecular |
 | `BLND` | 11 | Texture | uc_vertexBlenderMask<br>uc_vertexBlenderMaskTexCoordIndex |
 | `FOGR` | 12 | Texture | uc_fogDepthDensityRamp |
 | `INDI` | 13 | Texture | uc_diffuseIndirectionMap<br>uc_diffuseIndirectionMapTexCoordIndex |
-| `SPCF` | 14 | | |
-| `FURT` | 15 | | |
-| `FURL` | 16 | | |
-| `FURF` | 17 | | |
+| `SPCF` | 14 | Texture | uc_specularFalloffMap |
+| `FURT` | 15 | Texture | uc_furMap |
+| `FURL` | 16 | Texture | uc_furLengthMap |
+| `FURF` | 17 | Texture | uc_furFlowMap |
 | `ALPH` | 18 | Color | uc_alphaTestParams |
 | `DIFC` | 19 | Color | uc_diffuseColor |
 | `SHRC` | 20 | Color | uc_directionalIrradianceMapAmbientColor |
 | `SPCC` | 21 | Color | uc_specularColor |
-| `ANFP` | 22 | | |
+| `ANFP` | 22 | Color | |
 | `ICNC` | 23 | Color | uc_incanColor |
 | `ICMC` | 24 | Color | uc_incanUnmaskedColor |
-| `CHC0` | 25 | | |
-| `CHC1` | 26 | | |
-| `CHC2` | 27 | | |
+| `CHC0` | 25 | Int | |
+| `CHC1` | 26 | Int | |
+| `CHC2` | 27 | Int | |
 | `AUVI` | 28 | Int4 | uc_animatedUVIndices |
 | `ALPH` | 29 | | uc_fogInvRange |
 | `SPCP` | 30 | Scalar | uc_specularPower |
 | `INDS` | 31 | Scalar | uc_diffuseIndirectionScale |
-| `LCNT` | 32 | | |
-| `RFMN` | 33 | | |
-| `RFMX` | 34 | | |
-| `RBRT` | 35 | | |
-| `NMHT` | 36 | | |
-| `FRDN` | 37 | | |
-| `FRTH` | 38 | | |
-| `FROC` | 39 | | |
-| `FROS` | 40 | | |
-| `FRFS` | 41 | | |
-| `DRAG` | 42 | | |
-| `SCOF` | 43 | | |
-| `CONH` | 44 | | |
-| `CONE` | 45 | | |
-| `FRBP` | 46 | | |
+| `LCNT` | 32 | Scalar| |
+| `RFMN` | 33 | Scalar| |
+| `RFMX` | 34 | Scalar| |
+| `RBRT` | 35 | Scalar| |
+| `NMHT` | 36 | Scalar| |
+| `FRDN` | 37 | Scalar| |
+| `FRTH` | 38 | Scalar| |
+| `FROC` | 39 | Scalar| |
+| `FROS` | 40 | Scalar| |
+| `FRFS` | 41 | Scalar| |
+| `DRAG` | 42 | Scalar| |
+| `SCOF` | 43 | Scalar | |
+| `CONH` | 44 | Scalar | uc_constraintHeight |
+| `CONE` | 45 | Scalar | uc_constraintEllipseRatioSqr |
+| `FRBP` | 46 | Scalar | uc_furBendPower |
 | `SHDD` | 47 | Complex | CShaderModule_SpotShadowMap |
 | `SKIN` | 48 | Complex | uc_bone[0] |
 | `DIMD` | 49 | Complex | uc_directionalIrradianceColorModulation |
-| `PDTA` | 50 | | |
+| `PDTA` | 50 | Complex | |
 | `LIT ` | 51 | Complex | uc_light[0].diffuseColor |
 | `AUXF` | 52 | Complex | uc_animatedUVTransforms |
 | `WIND` | 53 | Complex | uc_proceduralMotionVector |
-| `WATR` | 54 | | |
+| `WATR` | 54 | Complex | |
 | `DFXS` | 55 | Complex | CShaderModule_DepthFX |
 | `DFXN` | 56 | Complex | CShaderModule_DepthFX |
 | `CAUS` | 57 | Complex | CShaderModule_CausticData |
-| `FURC` | 58 | | |
-| `INST` | 59 | | |
+| `FURC` | 58 | Complex | |
+| `INST` | 59 | Complex | |
 | `DIFL` | 60 | Complex | uc_diffuseMap |
 | `SPCL` | 61 | Complex | uc_specularMap |
-| `ICNL` | 62 | | |
+| `ICNL` | 62 | Complex | |
 | `NRML` | 63 | Complex | uc_normalMap |
 
 #### CMaterialTextureTokenData
