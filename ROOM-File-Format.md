@@ -101,7 +101,8 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 | --- | --- |
 | Uint32 | [Component type hash](DKCTF-Script-Components) |
 | [CGuid] | Component id |
-| [rstl::string] | Component name |
+| Uint32 | Name length |
+| Char[] | Component name |
 | [rstl::vector]&lt;[SConnection](#sconnection)&gt; | Connections. The number of entries is stored as Uint16 instead of Uint32. |
 | [rstl::vector]&lt;[SScriptLink](#sscriptlink)&gt; | Script links. The number of entries is stored as Uint16 instead of Uint32. |
 | ... | Component data |
