@@ -14,7 +14,7 @@
 | [CChunkDescriptor] | [RMHD chunk (header)](#rmhd-chunk) |
 | [CChunkDescriptor] | [PGRP chunk (performance groups)](#pgrp-chunk) |
 | [CChunkDescriptor] | [LGEN chunk (generated objects)](#lgen-chunk) |
-| [CFormDescriptor]<br>[CFormDescriptor]<br>...<br>[CFormDescriptor] | Load unit forms (LUNT) |
+| [CFormDescriptor]<br>[CFormDescriptor]<br>...<br>[CFormDescriptor] | [Load unit forms (LUNT)](#lunt-form) |
 
 ### RMHD Chunk
 | Type | Description |
@@ -24,16 +24,51 @@
 ### PRGP Chunk
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;CScriptPerformanceGroup&gt; | Performance groups. The number of entries is stored as Uint16 instead of Uint32. |
+| [rstl::vector]&lt;[CScriptPerformanceGroup](#cscriptperformancegroup)&gt; | Performance groups. The number of entries is stored as Uint16 instead of Uint32. |
+
+#### CScriptPerformanceGroup
+| Type | Description |
+| --- | --- |
+| Uint32 | Name length |
+| Char[] | Name |
+| [CGuid] | Editor id |
+| Bool | Is active |
+| [rstl::vector]&lt;[CGuid]&gt; | Referenced layers. The number of entries is stored as Uint16 instead of Uint32. |
 
 ### LGEN Chunk
 | Type | Description |
 | --- | --- |
 | [rstl::map]&lt;[CGuid], [CGuid]&gt; | Object map |
 
+### LUNT Form
+| Type | Description |
+| --- | --- |
+| [CChunkDescriptor] | [LUHD chunk (header)](#luhd-chunk) |
+| [CChunkDescriptor] | [LRES chunk (resource ids)](#lres-chunk) |
+| [CChunkDescriptor] | [LLYR chunk (layer ids)](#llyr-chunk) |
+
+#### LUHD Chunk
+| Type | Description |
+| --- | --- |
+| Uint32 | Name length |
+| Char[] | Load unit name |
+| [CGuid] | Guid |
+| Uint16 | Flags |
+
+#### LRES Chunk
+| Type | Description |
+| --- | --- |
+| [rstl::vector]&lt;[CObjectId]&gt; | Resource ids |
+
+#### LLYR Chunk
+| Type | Description |
+| --- | --- |
+| [rstl::vector]&lt;[CGuid]&gt; | Layer ids |
+
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CFourCC]: DKCTF-Types#cfourcc
+[CObjectId]: DKCTF-Types#cobjectid
 [CGuid]: DKCTF-Types#cguid
 [rstl::vector]: DKCTF-Types#rstlvector
 [rstl::string]: DKCTF-Types#rstlstring
