@@ -6,7 +6,7 @@
 | Type | Description |
 | --- | --- |
 | [CFormDescriptor] | [Room header (ROOM)](#room-header-form) |
-| [CFormDescriptor]<br>[CFormDescriptor]<br>...<br>[CFormDescriptor] | Script layers (LAYR) |
+| [CFormDescriptor]<br>[CFormDescriptor]<br>...<br>[CFormDescriptor] | [Script layers (LAYR)](#cscriptlayer) |
 
 ## Room Header Form
 | Type | Description |
@@ -64,6 +64,24 @@
 | Type | Description |
 | --- | --- |
 | [rstl::vector]&lt;[CGuid]&gt; | Layer ids |
+
+## CScriptLayer
+| Type | Description |
+| --- | --- |
+| [CChunkDescriptor] | [LHED chunk (header)](#lhed-chunk) |
+| [CFormDescriptor] | GSRP form (generated data) |
+| [CFormDescriptor] | SRIP form (script components) |
+
+### LHED Chunk
+| Type | Description |
+| --- | --- |
+| Uint32 | Name length |
+| Char[] | Script layer name |
+| [CGuid] | Layer id |
+| Uint16 | Unknown |
+| [rstl::vector]&lt;[CGuid]&gt; | Unknown. The number of entries is stored as Uint16 instead of Uint32. |
+| [CGuid] | Unknown |
+| Bool | Unknown |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
