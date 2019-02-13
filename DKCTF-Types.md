@@ -100,7 +100,7 @@
 ## rstl::map
 | Type | Description |
 | --- | --- |
-| Uint16 | Number of entries |
+| Uint16 | Number of key-value pairs |
 | | First key |
 | | First value |
 | | ... |
