@@ -52,7 +52,7 @@
 | --- | --- |
 | Uint32 | Name length |
 | Char[] | Load unit name |
-| [CGuid] | Guid |
+| [CGuid] | Load unit id |
 | Uint16 | Flags |
 
 #### LRES Chunk
@@ -79,7 +79,7 @@
 | Char[] | Script layer name |
 | [CGuid] | Layer id |
 | Uint16 | Unknown |
-| [rstl::vector]&lt;[CGuid]&gt; | Unknown. The number of entries is stored as Uint16 instead of Uint32. |
+| [rstl::vector]&lt;[CGuid]&gt; | Load unit ids. The number of entries is stored as Uint16 instead of Uint32. |
 | [CGuid] | Unknown |
 | Bool | Unknown |
 
