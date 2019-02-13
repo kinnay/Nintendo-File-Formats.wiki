@@ -37,3 +37,4 @@
 [CGuid]: DKCTF-Types#cguid
 [rstl::vector]: DKCTF-Types#rstlvector
 [rstl::string]: DKCTF-Types#rstlstring
+[rstl::map]: DKCTF-Types#rstlmap
