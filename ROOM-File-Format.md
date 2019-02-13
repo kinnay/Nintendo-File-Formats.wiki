@@ -69,8 +69,8 @@
 | Type | Description |
 | --- | --- |
 | [CChunkDescriptor] | [LHED chunk (header)](#lhed-chunk) |
-| [CFormDescriptor] | GSRP form (generated data) |
-| [CFormDescriptor] | SRIP form (script components) |
+| [CFormDescriptor] | [GSRP form (generated objects)](#gsrp-form) |
+| [CFormDescriptor] | [SRIP form (script components)](#srip-form) |
 
 ### LHED Chunk
 | Type | Description |
@@ -82,6 +82,46 @@
 | [rstl::vector]&lt;[CGuid]&gt; | Unknown. The number of entries is stored as Uint16 instead of Uint32. |
 | [CGuid] | Unknown |
 | Bool | Unknown |
+
+### GSRP Form
+This form is filled with GGOB chunks containing the following data:
+
+| Type | Description |
+| --- | --- |
+| [CGuid] | Object id |
+| [rstl::vector]&lt;[CGameObjectComponent](#cgameobjectcomponent)&gt; | Components. The number of entries is stored as Uint16 instead of Uint32. |
+
+### SRIP Form
+This form is filled with [CGameObjectComponent](#cgameobjectcomponent) chunks.
+
+### CGameObjectComponent 
+A CGameObjectComponent is stored as a COMP chunk with the following content:
+
+| Type | Description |
+| --- | --- |
+| Uint32 | Component type hash |
+| [CGuid] | Component id |
+| [rstl::string] | Component name |
+| [rstl::vector]&lt;[SConnection](#sconnection)&gt; | Connections. The number of entries is stored as Uint16 instead of Uint32. |
+| [rstl::vector]&lt;[SScriptLink](#sscriptlink)&gt; | Script links. The number of entries is stored as Uint16 instead of Uint32. |
+| ... | Component data |
+
+#### SConnection
+| Type | Description |
+| --- | --- |
+| [CFourCC] | Unknown |
+| [CFourCC] | Unknown |
+| [CGuid] | Unknown |
+| Uint16 | Unknown |
+| Uint8 | Unknown |
+| Uint8 | Unknown |
+
+#### SScriptLink
+| Type | Description |
+| --- | --- |
+| [CFourCC] | Unknown |
+| [CGuid] | Unknown |
+| Uint8 | Unknown |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
