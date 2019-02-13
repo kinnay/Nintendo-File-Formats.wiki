@@ -10,8 +10,9 @@
 | [CVector4i](#cvector4i) |
 | [CColor4f](#ccolor4f) |
 | [CAABox](#caabox) |
-| [rstl::vector](#rstlvector) |
 | [rstl::string](#rstlstring) |
+| [rstl::vector](#rstlvector) |
+| [rstl::map](#rstlmap) |
 
 ## CFourCC
 | Type | Description |
@@ -85,13 +86,23 @@
 | [CVector3f](#cvector3f) | field_0 |
 | [CVector3f](#cvector3f) | field_C |
 
+## rstl::string
+| Type | Description |
+| --- | --- |
+| Char[] | Null-terminated string |
+
 ## rstl::vector
 | Type | Description |
 | --- | --- |
 | Uint32 | Number of entries |
 | | Entries |
 
-## rstl::string
+## rstl::map
 | Type | Description |
 | --- | --- |
-| Char[] | Null-terminated string |
+| Uint16 | Number of entries |
+| | First key |
+| | First value |
+| | ... |
+| | Last key |
+| | Last value |
