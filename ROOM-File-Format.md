@@ -84,7 +84,7 @@
 | Bool | Unknown |
 
 ### GSRP Form
-This form is filled with GGOB chunks containing the following data:
+These components can be spawned by a GeneratorGOC. This form is filled with GGOB chunks containing the following data:
 
 | Type | Description |
 | --- | --- |
@@ -99,7 +99,7 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 
 | Type | Description |
 | --- | --- |
-| Uint32 | Component type hash |
+| Uint32 | [Component type hash](#dkctf-script-components) |
 | [CGuid] | Component id |
 | [rstl::string] | Component name |
 | [rstl::vector]&lt;[SConnection](#sconnection)&gt; | Connections. The number of entries is stored as Uint16 instead of Uint32. |
