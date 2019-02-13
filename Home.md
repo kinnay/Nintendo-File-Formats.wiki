@@ -11,6 +11,7 @@
 
 ## DKC:TF
 * [PAK files (archives)](PAK-File-Format)
+* [ROOM files (game areas)](ROOM-File-Format)
 * [CMDL files (models)](DKCTF-Model-Files)
 * [SMDL files (skinned models)](DKCTF-Model-Files)
 * [WMDL files (world models)](DKCTF-Model-Files)
