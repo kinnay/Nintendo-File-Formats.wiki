@@ -146,18 +146,18 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `ALPH` | 29 | Scalar | uc_fogInvRange |
 | `SPCP` | 30 | Scalar | uc_specularPower |
 | `INDS` | 31 | Scalar | uc_diffuseIndirectionScale |
-| `LCNT` | 32 | Scalar| |
-| `RFMN` | 33 | Scalar| |
-| `RFMX` | 34 | Scalar| |
-| `RBRT` | 35 | Scalar| |
-| `NMHT` | 36 | Scalar| |
-| `FRDN` | 37 | Scalar| |
-| `FRTH` | 38 | Scalar| |
-| `FROC` | 39 | Scalar| |
-| `FROS` | 40 | Scalar| |
-| `FRFS` | 41 | Scalar| |
-| `DRAG` | 42 | Scalar| |
-| `SCOF` | 43 | Scalar | |
+| `LCNT` | 32 | Scalar | |
+| `RFMN` | 33 | Scalar | uc_rimFresnelMin |
+| `RFMX` | 34 | Scalar | uc_rimFresnelMax |
+| `RBRT` | 35 | Scalar | |
+| `NMHT` | 36 | Scalar | |
+| `FRDN` | 37 | Scalar | uc_furDensity |
+| `FRTH` | 38 | Scalar | |
+| `FROC` | 39 | Scalar | |
+| `FROS` | 40 | Scalar | uc_furOcclusionStartLength |
+| `FRFS` | 41 | Scalar | uc_furFlowStrength |
+| `DRAG` | 42 | Scalar | uc_drag |
+| `SCOF` | 43 | Scalar | uc_stiffnessCoefficient |
 | `CONH` | 44 | Scalar | uc_constraintHeight |
 | `CONE` | 45 | Scalar | uc_constraintEllipseRatioSqr |
 | `FRBP` | 46 | Scalar | uc_furBendPower |
