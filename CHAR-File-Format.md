@@ -11,7 +11,7 @@
 | [CObjectId] | [Skinned model](DKCTF-Model-Files) file id |
 | [rstl::vector]&lt;[CCharacterModelSet](#ccharactermodelset)&gt; | Character model sets |
 | [rstl::vector]&lt;[CAnimationInfo](#canimationinfo)&gt; | Animation infos |
-| CAnimationIdMap | *Only present if `flags & 0x2000`* |
+| [CAnimationIdMap](#canimationidmap) | *Only present if `flags & 0x2000`* |
 | CTransitionInfo | *Only present if `flags & 0x8000`* |
 | [rstl::vector]&lt;CCharacterTransformBits&gt; | *Only present if `flags & 0x4000`* |
 | [rstl::vector]&lt;Int32&gt; | field_4C |
@@ -66,6 +66,11 @@
 | Uint16 | field_26 |
 | Bool | field_28 |
 | [CAABox] | AA box |
+
+### CAnimationIdMap
+| Type | Description |
+| --- | --- |
+| [rstl::vector]&lt;Int32&gt; | Hash nodes |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
