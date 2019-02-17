@@ -46,7 +46,7 @@
 | Uint8 | field_D |
 | Uint8 | field_E |
 | Uint8 | field_F |
-| Uint24 | Load flags. This field determines which fields will be loaded later in this file. |
+| Uint24 | Flags. This field determines which fields will be loaded later in this file. |
 
 ### CCharacterModelSet
 | Type | Description |
