@@ -1,18 +1,12 @@
-| Table of Contents |
-| --- |
-| [CFourCC](#cfourcc) |
-| [CGuid](#cguid) |
-| [CObjectId](#cobjectid) |
-| [CObjectTag](#cobjecttag) |
-| [CFormDescriptor](#cformdescriptor) |
-| [CChunkDescriptor](#cchunkdescriptor) |
-| [CVector3f](#cvector3f) |
-| [CVector4i](#cvector4i) |
-| [CColor4f](#ccolor4f) |
-| [CAABox](#caabox) |
-| [rstl::string](#rstlstring) |
-| [rstl::vector](#rstlvector) |
-| [rstl::map](#rstlmap) |
+| Table of Contents | |
+| --- | --- |
+| [CFourCC](#cfourcc)                   | [CVector3f](#cvector3f) |
+| [CGuid](#cguid)                       | [CVector4i](#cvector4i) |
+| [CObjectId](#cobjectid)               | [CColor4f](#ccolor4f) |
+| [CObjectTag](#cobjecttag)             | [CAABox](#caabox) |
+| [CAssetHeader](#cassetheader)         | [rstl::string](#rstlstring) |
+| [CFormDescriptor](#cformdescriptor)   | [rstl::vector](#rstlvector) |
+| [CChunkDescriptor](#cchunkdescriptor) | [rstl::map](#rstlmap) |
 
 ## CFourCC
 | Type | Description |
@@ -37,6 +31,12 @@
 | --- | --- |
 | Char[4] | Type |
 | [CGuid](#cguid) | Object id |
+
+## CAssetHeader
+| Type | Description |
+| --- | --- |
+| Uint16 | Type id |
+| Uint16 | Version |
 
 ## CFormDescriptor
 | Type | Description |
