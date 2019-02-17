@@ -8,7 +8,7 @@
 | [CAssetHeader] | Asset header |
 | [NCharacter::SInfo](#ncharactersinfo) | Character info |
 | [rstl::string] | Name |
-| [CObjectId] | [Skinned model](DKCTF-Model-Files) file id |
+| [CObjectId] | Skeleton file id |
 | [rstl::vector]&lt;[CCharacterModelSet](#ccharactermodelset)&gt; | Character model sets |
 | [rstl::vector]&lt;[CAnimationInfo](#canimationinfo)&gt; | Animation infos |
 | [CAnimationIdMap](#canimationidmap) | *Only present if `flags & 0x2000`* |
