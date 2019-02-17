@@ -10,7 +10,7 @@
 | [rstl::string] | Name |
 | [CObjectId] | [Skinned model](DKCTF-Model-Files) file id |
 | [rstl::vector]&lt;[CCharacterModelSet](#ccharactermodelset)&gt; | Character model sets |
-| [rstl::vector]&lt;[CAnimationInfo]&gt; | Animation infos |
+| [rstl::vector]&lt;[CAnimationInfo](#canimationinfo)&gt; | Animation infos |
 | CAnimationIdMap | *Only present if `flags & 0x2000`* |
 | CTransitionInfo | *Only present if `flags & 0x8000`* |
 | [rstl::vector]&lt;CCharacterTransformBits&gt; | *Only present if `flags & 0x4000`* |
