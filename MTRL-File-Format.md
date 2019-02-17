@@ -32,9 +32,9 @@ The data in this form is zlib compressed.
 | Type | Description |
 | --- | --- |
 | Uint32 | Flags<br>`0x1`: toc present |
-| Uint32 | Unknown. Only present if `flags & 1`. |
-| [rstl::vector]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. Only present if `flags & 1`. |
-| [rstl::vector]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. Only present if `flags & 1`. |
+| Uint32 | Unknown. *Only present if `flags & 1`.* |
+| [rstl::vector]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. *Only present if `flags & 1`.* |
+| [rstl::vector]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. *Only present if `flags & 1`.* |
 | [rstl::vector]&lt;[CShaderPart](#cshaderpart)&gt; | Shader parts |
 | [rstl::vector]&lt;[NMaterialArchive::SMaterialImportDesc](#nmaterialarchivesmaterialimportdesc)&gt; | Material import descs |
 
