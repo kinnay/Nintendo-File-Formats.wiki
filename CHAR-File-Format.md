@@ -52,7 +52,7 @@
 | Type | Description |
 | --- | --- |
 | [rstl::string] | Name |
-| [CObjectId] | File id |
+| [CObjectId] | [Skinned model](DKCTF-Model-Files) file id |
 | [CAABox] | AA box |
 
 ### CAnimationInfo
