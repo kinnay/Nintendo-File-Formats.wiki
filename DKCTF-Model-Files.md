@@ -161,23 +161,23 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `CONH` | 44 | Scalar | uc_constraintHeight |
 | `CONE` | 45 | Scalar | uc_constraintEllipseRatioSqr |
 | `FRBP` | 46 | Scalar | uc_furBendPower |
-| `SHDD` | 47 | Complex | CShaderModule_SpotShadowMap |
-| `SKIN` | 48 | Complex | uc_bone[0] |
-| `DIMD` | 49 | Complex | uc_directionalIrradianceColorModulation |
-| `PDTA` | 50 | Complex | |
-| `LIT ` | 51 | Complex | uc_light[0].diffuseColor |
-| `AUXF` | 52 | Complex | uc_animatedUVTransforms |
-| `WIND` | 53 | Complex | uc_proceduralMotionVector |
-| `WATR` | 54 | Complex | |
+| `SHDD` | 47 | Complex | CShaderModule_SpotShadowMap<br>CShaderModule_OmniShadowMap<br>CShaderModule_CascadedShadowMap<br>CShaderModule_SimpleShadowData<br>CShaderModule_ProjectedSimpleShadowData |
+| `SKIN` | 48 | Complex | CShaderModule_Skinned |
+| `DIMD` | 49 | Complex | CShaderModule_DIMScaleSample<br>CShaderModule_DIMTextureSizeSample<br>CShaderModule_DirectionalIrradianceMap |
+| `PDTA` | 50 | Complex | CShaderModule_Particle |
+| `LIT ` | 51 | Complex | CShaderModule_Lit<br>CShaderModule_OverflowLights |
+| `AUXF` | 52 | Complex | CShaderModule_AnimatedUvTransforms |
+| `WIND` | 53 | Complex | CShaderModule_WindAnimationData |
+| `WATR` | 54 | Complex | CShaderModule_WaterSurface<br>CShaderModule_WaterCurtain<br>CShaderModule_WaterUnderFullyFogged |
 | `DFXS` | 55 | Complex | CShaderModule_DepthFX |
 | `DFXN` | 56 | Complex | CShaderModule_DepthFX |
 | `CAUS` | 57 | Complex | CShaderModule_CausticData |
-| `FURC` | 58 | Complex | |
-| `INST` | 59 | Complex | |
-| `DIFL` | 60 | Complex | uc_diffuseMap |
-| `SPCL` | 61 | Complex | uc_specularMap |
+| `FURC` | 58 | Complex | CShaderModule_FurData |
+| `INST` | 59 | Complex | CShaderModule_InstancedRender |
+| `DIFL` | 60 | Complex | CShaderModule_LayeredTexture (uc_diffuseMap) |
+| `SPCL` | 61 | Complex | CShaderModule_LayeredTexture (uc_specularMap) |
 | `ICNL` | 62 | Complex | |
-| `NRML` | 63 | Complex | uc_normalMap |
+| `NRML` | 63 | Complex | CShaderModule_LayeredTexture (uc_normalMap) |
 
 #### CMaterialTextureTokenData
 | Type | Description |
