@@ -310,7 +310,7 @@ Most properties have their data stored in a [loader struct](DKCTF-Script-Compone
 [CGuid]: DKCTF-Types#cguid
 [CAABox]: DKCTF-Types#caabox
 [CVector3f]: DKCTF-Types#cvector3f
-[Property]: DKCTF-Script-Properties
+[Property]: #property-format
 [rstl::vector]: DKCTF-Types#rstlvector
 [rstl::string]: DKCTF-Types#rstlstring
 [rstl::map]: DKCTF-Types#rstlmap
