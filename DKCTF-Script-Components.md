@@ -216,10 +216,10 @@ This component describes an enemy.
 | `IL03` | CDynamicActorCollisionGOC |
 | `IL04` | ITouchableGOC |
 | `IL09` | CGrabbableGOC |
-| `IM00` | CActorInteractionGOC |
-| `IM01` | CRespawnGOC |
-| `IM06` | CSwimmerGOC |
-| `IM08` | CAdapterManagerGOC |
+| `IL10` | CActorInteractionGOC |
+| `IL11` | CRespawnGOC |
+| `IL16` | CSwimmerGOC |
+| `IL18` | CAdapterManagerGOC |
 
 ### SLdrCreature
 | Field | Type | Description |
