@@ -202,6 +202,17 @@ This component describes an entity in the game. An entity does nothing on its ow
 
 The components that belong to this entity are linked to it with link id `COMP`.
 
+## CCreatureGOC
+| Type | Description |
+| --- | --- |
+| [SLdrCreature](#sldrcreature) | Loader struct |
+
+### SLdrCreature
+| Field | Type | Description |
+| --- | --- | --- |
+| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | field_0 |
+| `20ACF7A5` | Bool | field_C |
+
 ## CRenderGOC
 This component draws a static or animated model.
 
