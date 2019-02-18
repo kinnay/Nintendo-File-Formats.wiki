@@ -1,4 +1,14 @@
-| Hash | Property |
+### Property Format
+| Type | Description |
+| --- | --- |
+| Uint32 | [Type (crc32)](#property-table) |
+| Uint16 | Length |
+| ... | Data |
+
+Most properties have their data stored in a [loader struct](DKCTF-Script-Components#loader-struct).
+
+### Property Table
+| Type | Property |
 | --- | --- |
 | `FD5CF041` | Circle |
 | `1D8FDCE1` | Rectangle |
@@ -285,3 +295,9 @@
 | `C2FCDC9B` | WarusKingSupportObjectMovementConfiguration |
 | `91F17031` | RenderMethodGameMode |
 | `62C17F60` | AiNonDamagingSCAHandler |
+
+## CRenderStaticModel
+| Type | Description |
+| --- | --- |
+| SLdrRenderStaticModel | Loader struct |
+| NBakedLighting::SDIMScriptData | DIM script data |
