@@ -299,8 +299,39 @@ Most properties have their data stored in a [loader struct](DKCTF-Script-Compone
 ## CRenderStaticModel
 | Type | Description |
 | --- | --- |
-| SLdrRenderStaticModel | Loader struct |
+| [SLdrRenderStaticModel](#sldrrenderstaticmodel) | Loader struct |
 | NBakedLighting::SDIMScriptData | DIM script data |
+
+### SLdrRenderStaticModel
+| Field | Type | Description |
+| --- | --- | --- |
+| `E8BDC12B` | [CObjectId] | field_0 |
+| `FE69F600` | [rstl::vector]&lt;SLdrMaterialDataOverride&gt; | field_10 |
+| `BA315753` | SLdrDepthBiasOverride | field_1C |
+| `C88CFE7C` | [SLdrRenderStaticModelFlags](#sldrrenderstaticmodelflags) | field_20 |
+| `7721158B` | SLdrRenderStaticModelSort | field_28 |
+
+### SLdrRenderStaticModelFlags
+| Field | Type | Description |
+| --- | --- | --- |
+| `903A5083` | Bool | field_0 |
+| `077F0C20` | Bool | field_1 |
+| `5002B79B` | Bool | field_2 |
+| `890498CC` | Bool | field_3 |
+| `8A444676` | Bool | field_4 |
+
+### SLdrRenderStaticModelSort
+| Field | Type | Description |
+| --- | --- | --- |
+| `E3E7FFC0` | Uint32 | field_0 ([enum_10017e0c](#enum_10017e0c)) |
+| `9F0195E0` | Float | field_4 |
+
+#### enum_10017e0c
+| Hash | Value |
+| --- | --- |
+| `1D5F7C20` | 0 |
+| `266701CD` | 1 |
+| `CFFA68C3` | 2 |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
