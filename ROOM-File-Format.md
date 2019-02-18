@@ -110,9 +110,9 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 #### SConnection
 | Type | Description |
 | --- | --- |
-| [CFourCC] | Unknown |
-| [CFourCC] | Unknown |
-| [CGuid] | Unknown |
+| [CFourCC] | Connection id 1 |
+| [CFourCC] | Connection id 2 |
+| [CGuid] | Component id |
 | Uint16 | Unknown |
 | Uint8 | Unknown |
 | Uint8 | Unknown |
@@ -120,8 +120,8 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 #### SScriptLink
 | Type | Description |
 | --- | --- |
-| [CFourCC] | Unknown |
-| [CGuid] | Unknown |
+| [CFourCC] | Link id |
+| [CGuid] | Component id |
 | Uint8 | Unknown |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
