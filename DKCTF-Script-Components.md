@@ -203,6 +203,8 @@ This component describes an entity in the game. An entity does nothing on its ow
 The components that belong to this entity are linked to it with link id `COMP`.
 
 ## CCreatureGOC
+This component describes an enemy.
+
 | Type | Description |
 | --- | --- |
 | [SLdrCreature](#sldrcreature) | Loader struct |
@@ -212,6 +214,18 @@ The components that belong to this entity are linked to it with link id `COMP`.
 | --- | --- | --- |
 | `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | field_0 |
 | `20ACF7A5` | Bool | field_C |
+
+| Link ID | Description |
+| --- | --- |
+| `IL01` | CApplyDamageGOC |
+| `IL02` | CTakeDamageGOC |
+| `IL03` | CDynamicActorCollisionGOC |
+| `IL04` | ITouchableGOC |
+| `IL09` | CGrabbableGOC |
+| `IM00` | CActorInteractionGOC |
+| `IM01` | CRespawnGOC |
+| `IM06` | CSwimmerGOC |
+| `IM08` | CAdapterManagerGOC |
 
 ## CRenderGOC
 This component draws a static or animated model.
