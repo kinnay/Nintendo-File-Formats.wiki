@@ -301,3 +301,16 @@ Most properties have their data stored in a [loader struct](DKCTF-Script-Compone
 | --- | --- |
 | SLdrRenderStaticModel | Loader struct |
 | NBakedLighting::SDIMScriptData | DIM script data |
+
+[CFormDescriptor]: DKCTF-Types#cformdescriptor
+[CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
+[CAssetHeader]: DKCTF-Types#cassetheader
+[CFourCC]: DKCTF-Types#cfourcc
+[CObjectId]: DKCTF-Types#cobjectid
+[CGuid]: DKCTF-Types#cguid
+[CAABox]: DKCTF-Types#caabox
+[CVector3f]: DKCTF-Types#cvector3f
+[Property]: DKCTF-Script-Properties
+[rstl::vector]: DKCTF-Types#rstlvector
+[rstl::string]: DKCTF-Types#rstlstring
+[rstl::map]: DKCTF-Types#rstlmap
