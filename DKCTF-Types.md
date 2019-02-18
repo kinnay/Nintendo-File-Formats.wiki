@@ -60,9 +60,9 @@
 ## CVector3f
 | Type | Description |
 | --- | --- |
-| float | x |
-| float | y |
-| float | z |
+| Float | x |
+| Float | y |
+| Float | z |
 
 ## CVector4i
 | Type | Description |
@@ -75,10 +75,10 @@
 ## CColor4f
 | Type | Description |
 | --- | --- |
-| float | red |
-| float | green |
-| float | blue |
-| float | alpha |
+| Float | red |
+| Float | green |
+| Float | blue |
+| Float | alpha |
 
 ## CAABox
 | Type | Description |
