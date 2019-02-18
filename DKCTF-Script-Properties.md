@@ -50,7 +50,7 @@ Most properties have their data stored in a [loader struct](DKCTF-Script-Compone
 | `C31654A8` | AnimationGridDriverData |
 | `C3C999C6` | MovementConfiguration |
 | `ADA6B7DB` | RenderAnimatedModel |
-| `13F5701A` | RenderStaticModel |
+| `13F5701A` | [RenderStaticModel](#crenderstaticmodel) |
 | `B5F34BD6` | OffsetPositionBehaviorData |
 | `F598B4B0` | PrimaryTargetTrackingBehaviorData |
 | `26BE03FA` | RenderStaticModelArray |
