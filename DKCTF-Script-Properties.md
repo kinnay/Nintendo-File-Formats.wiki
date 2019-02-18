@@ -323,7 +323,7 @@ Most properties have their data stored in a [loader struct](DKCTF-Script-Compone
 ### SLdrRenderStaticModelSort
 | Field | Type | Description |
 | --- | --- | --- |
-| `E3E7FFC0` | Uint32 | field_0 ([enum_10017e0c](#enum_10017e0c)) |
+| `E3E7FFC0` | Uint32 | [enum_10017e0c](#enum_10017e0c) |
 | `9F0195E0` | Float | field_4 |
 
 #### enum_10017e0c
