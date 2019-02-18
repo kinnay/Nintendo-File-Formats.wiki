@@ -224,7 +224,7 @@ This component describes an enemy.
 ### SLdrCreature
 | Field | Type | Description |
 | --- | --- | --- |
-| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | field_0 |
+| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | Modules |
 | `20ACF7A5` | Bool | field_C |
 
 ## CRenderGOC
