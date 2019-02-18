@@ -29,7 +29,7 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | `DE522669` | GeneratorGOC |
 | `1383F6D6` | GeneratorDeleterGOC |
 | `2C4F2D31` | SplineMotionGOC |
-| `1223437C` | CreatureGOC |
+| `1223437C` | [CreatureGOC](#ccreaturegoc) |
 | `21C57D2B` | DynamicActorCollisionGOC |
 | `DF31EC16` | [RenderGOC](#crendergoc) |
 | `AE921C3B` | PlayerGOC |
@@ -209,12 +209,6 @@ This component describes an enemy.
 | --- | --- |
 | [SLdrCreature](#sldrcreature) | Loader struct |
 
-### SLdrCreature
-| Field | Type | Description |
-| --- | --- | --- |
-| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | field_0 |
-| `20ACF7A5` | Bool | field_C |
-
 | Link ID | Description |
 | --- | --- |
 | `IL01` | CApplyDamageGOC |
@@ -226,6 +220,12 @@ This component describes an enemy.
 | `IM01` | CRespawnGOC |
 | `IM06` | CSwimmerGOC |
 | `IM08` | CAdapterManagerGOC |
+
+### SLdrCreature
+| Field | Type | Description |
+| --- | --- | --- |
+| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | field_0 |
+| `20ACF7A5` | Bool | field_C |
 
 ## CRenderGOC
 This component draws a static or animated model.
