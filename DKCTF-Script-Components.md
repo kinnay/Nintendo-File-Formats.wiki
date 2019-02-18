@@ -1,6 +1,8 @@
+A level consists of components, each of which belongs to an entity (CEntityGOC).
+
 | Hash | Component |
 | --- | --- |
-| `749749F1` | GameObjectGOC |
+| `749749F1` | [EntityGOC](#centitygoc) |
 | `4EC5FA3A` | FakePlayerControlsGOC |
 | `57153AA4` | StaticCollisionGOC |
 | `41956904` | RenderWorldGOC |
@@ -29,7 +31,7 @@
 | `2C4F2D31` | SplineMotionGOC |
 | `1223437C` | CreatureGOC |
 | `21C57D2B` | DynamicActorCollisionGOC |
-| `DF31EC16` | RenderGOC |
+| `DF31EC16` | [RenderGOC](#crendergoc) |
 | `AE921C3B` | PlayerGOC |
 | `81A242A0` | DirectionalIrradianceMapGOC |
 | `BDE4AB05` | TakeDamageGOC |
@@ -173,3 +175,36 @@
 | `ADCD416E` | CreditsGOC |
 | `A4E4FE1D` | HUDFadeDetectorGOC |
 | `AF9DEA76` | ProductionFrontEndProxyGOC |
+
+## CEntityGOC
+| Type | Description |
+| --- | --- |
+| Bool | Active on construction |
+| [CVector3f] | Position |
+| [CVector3f] | Rotation |
+| [CVector3f] | Scale |
+
+The children of this component are linked to it with link id `COMP`.
+
+## CRenderGOC
+| Type | Description |
+| --- | --- |
+| [SLdrRender](#sldrrender) | Loader struct |
+
+### SLdrRender
+| Field | Type | Description |
+| --- | --- | --- |
+| 0x948D7F67 | Property | Render method |
+| 0x2B1317A0 | SLdrModelLightingData | Lighting data |
+
+[CFormDescriptor]: DKCTF-Types#cformdescriptor
+[CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
+[CAssetHeader]: DKCTF-Types#cassetheader
+[CFourCC]: DKCTF-Types#cfourcc
+[CObjectId]: DKCTF-Types#cobjectid
+[CGuid]: DKCTF-Types#cguid
+[CAABox]: DKCTF-Types#caabox
+[CVector3f]: DKCTF-Types#cvector3f
+[rstl::vector]: DKCTF-Types#rstlvector
+[rstl::string]: DKCTF-Types#rstlstring
+[rstl::map]: DKCTF-Types#rstlmap
