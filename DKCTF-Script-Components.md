@@ -191,6 +191,8 @@ Each field is stored as follows:
 | ... | Value |
 
 ## CEntityGOC
+This component describes an entity in the game. An entity does nothing on its own. It must be linked to other components. An entity that wants to draw a model should be linked to a CRenderGOC for example.
+
 | Type | Description |
 | --- | --- |
 | Bool | Active on construction |
@@ -198,9 +200,11 @@ Each field is stored as follows:
 | [CVector3f] | Rotation |
 | [CVector3f] | Scale |
 
-The children of this component are linked to it with link id `COMP`.
+The components that belong to this entity are linked to it with link id `COMP`.
 
 ## CRenderGOC
+This component draws a static or animated model.
+
 | Type | Description |
 | --- | --- |
 | [SLdrRender](#sldrrender) | Loader struct |
