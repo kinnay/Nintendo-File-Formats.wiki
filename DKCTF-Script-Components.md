@@ -1,4 +1,4 @@
-A level consists of components, each of which belongs to an entity (CEntityGOC).
+A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [loader struct](#loader-struct).
 
 | Hash | Component |
 | --- | --- |
@@ -176,6 +176,20 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | `A4E4FE1D` | HUDFadeDetectorGOC |
 | `AF9DEA76` | ProductionFrontEndProxyGOC |
 
+## Loader Struct
+| Type | Description |
+| --- | --- |
+| Uint16 | Number of fields |
+| ... | Fields |
+
+Each field is stored as follows:
+
+| Type | Description |
+| --- | --- |
+| Uint32 | Field name (crc32) |
+| Uint16 | Length of value |
+| ... | Value |
+
 ## CEntityGOC
 | Type | Description |
 | --- | --- |
@@ -194,7 +208,7 @@ The children of this component are linked to it with link id `COMP`.
 ### SLdrRender
 | Field | Type | Description |
 | --- | --- | --- |
-| 0x948D7F67 | Property | Render method |
+| 0x948D7F67 | [Property] | Render method |
 | 0x2B1317A0 | SLdrModelLightingData | Lighting data |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
@@ -205,6 +219,7 @@ The children of this component are linked to it with link id `COMP`.
 [CGuid]: DKCTF-Types#cguid
 [CAABox]: DKCTF-Types#caabox
 [CVector3f]: DKCTF-Types#cvector3f
+[Property]: DKCTF-Script-Properties
 [rstl::vector]: DKCTF-Types#rstlvector
 [rstl::string]: DKCTF-Types#rstlstring
 [rstl::map]: DKCTF-Types#rstlmap
