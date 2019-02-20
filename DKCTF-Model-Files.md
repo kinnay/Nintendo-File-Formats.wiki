@@ -108,7 +108,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 0 | [CMaterialTextureTokenData](#cmaterialtexturetokendata) |
 | 1 | [CMaterialColorData](#cmaterialcolordata) |
 | 2 | [CMaterialScalarData](#cmaterialscalardata) |
-| 4 | CLayeredTextureData |
+| 4 | [CLayeredTextureData](#clayeredtexturedata) |
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
 
 #### Material Data ID
@@ -184,6 +184,21 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | [CObjectId] | File id |
 | [STextureUsageInfo](#stextureusageinfo) | Usage info |
+
+#### CLayeredTextureData
+| Type | Description |
+| --- | --- |
+| Uint32 | field_C |
+| [CColor4f] | field_10 |
+| [CColor4f] | field_20 |
+| [CColor4f] | field_30 |
+| Uint8 | field_40 |
+| [CObjectId] | Texture 1 |
+| [STextureUsageInfo](#stextureusageinfo) | Usage info 1. *Only present if the `CObjectId` of this texture is nonzero.* |
+| [CObjectId] | Texture 2 |
+| [STextureUsageInfo](#stextureusageinfo) | Usage info 2. *Only present if the `CObjectId` of this texture is nonzero.* |
+| [CObjectId] | Texture 3 |
+| [STextureUsageInfo](#stextureusageinfo) | Usage info 3. *Only present if the `CObjectId` of this texture is nonzero.* |
 
 #### STextureUsageInfo
 | Type | Description |
