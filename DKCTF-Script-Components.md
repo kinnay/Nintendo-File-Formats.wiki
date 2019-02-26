@@ -1,5 +1,10 @@
 A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [loader struct](#loader-struct).
 
+| Table of Contents |
+| --- |
+| [Interface Types](#interface-types) |
+| [Component Types](#component-types) |
+
 # Interface Types
 Every component type belongs to an interface.
 
@@ -15,19 +20,19 @@ Every component type belongs to an interface.
 | `924E0834` | ITextPaneGOC |
 | `6DEAFE0C` | ITimerGOC |
 
-## IPlayerGOC
+### IPlayerGOC
 | Components |
 | --- |
 | CPlayerGOC |
 
-## IPhysicsGOC
+### IPhysicsGOC
 | Components |
 | --- |
 | [CActorCollisionGOC](#cactorcollisiongoc) |
 | CDynamicActorCollisionGOC |
 | CCharacterPrimitivesCollisionGOC |
 
-## IActorGOC
+### IActorGOC
 | Components |
 | --- |
 | [CCreatureGOC](#ccreaturegoc) |
@@ -38,12 +43,12 @@ Every component type belongs to an interface.
 | CPolarBearGOC |
 | CWarusKingGOC |
 
-## IGameHintGOC
+### IGameHintGOC
 | Components |
 | --- |
 | CCameraHintGOC |
 
-## ITouchableGOC
+### ITouchableGOC
 | Components |
 | --- |
 | CToucherGOC |
