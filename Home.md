@@ -7,6 +7,7 @@
 
 ## NSMBU
 * [Level files](NSMBU-Levels)
+* [Tileset files](NSMBU-Tilesets)
 * [Save Data (rp_savedata.dat)](NSMBU-Save-Data)
 
 ## DKC:TF
