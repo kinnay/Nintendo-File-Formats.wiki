@@ -305,7 +305,7 @@ Most properties have their data stored in a [loader struct](DKCTF-Script-Compone
 ### SLdrRenderStaticModel
 | Field | Type | Description |
 | --- | --- | --- |
-| `E8BDC12B` | [CObjectId] | field_0 |
+| `E8BDC12B` | [CObjectId] | [CMDL](DKCTF-Model-Files) file id |
 | `FE69F600` | [rstl::vector]&lt;SLdrMaterialDataOverride&gt; | field_10 |
 | `BA315753` | SLdrDepthBiasOverride | field_1C |
 | `C88CFE7C` | [SLdrRenderStaticModelFlags](#sldrrenderstaticmodelflags) | field_20 |
