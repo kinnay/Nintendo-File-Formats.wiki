@@ -6,7 +6,7 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | `4EC5FA3A` | FakePlayerControlsGOC |
 | `57153AA4` | StaticCollisionGOC |
 | `41956904` | RenderWorldGOC |
-| `B4361E7B` | ActorCollisionGOC |
+| `B4361E7B` | [ActorCollisionGOC](#cactorcollisiongoc) |
 | `2BE8BC19` | LightStaticGOC |
 | `9EE5541D` | LightDynamicGOC |
 | `CD098F70` | EffectGOC |
@@ -202,12 +202,36 @@ This component describes an entity in the game. An entity does nothing on its ow
 
 The components that belong to this entity are linked to it with link id `COMP`.
 
+## CActorCollisionGOC
+This component controls actor collisions.
+
+| Type | Description |
+| --- | --- |
+| [SLdrActorCollision](#sldractorcollision) | Info |
+
+| Link ID | Description |
+| --- | --- |
+| `IL00` | ITouchableGOC |
+
+### SLdrActorCollision
+| Field | Type | Description |
+| --- | --- | --- |
+| `0BE9C304` | Bool | field_0 |
+| `CD4203BE` | Bool | field_1 |
+| `688CEE18` | Bool | field_2 |
+| `EF21A029` | Bool | field_3 |
+| `FB4FCB5B` | [CObjectId] | field_4 |
+| `53378048` | SLdrMaterialType | field_14 |
+| `E1795FAA` | [CVector3f] | field_18 |
+| `B59D9A19` | [CVector3f] | field_24 |
+| `EFC31F5B` | SLdrPlatformRiderPhysicsOptions | field_30 |
+
 ## CCreatureGOC
 This component describes an enemy.
 
 | Type | Description |
 | --- | --- |
-| [SLdrCreature](#sldrcreature) | Loader struct |
+| [SLdrCreature](#sldrcreature) | Info |
 
 | Link ID | Description |
 | --- | --- |
@@ -232,7 +256,7 @@ This component draws a static or animated model.
 
 | Type | Description |
 | --- | --- |
-| [SLdrRender](#sldrrender) | Loader struct |
+| [SLdrRender](#sldrrender) | Info |
 
 ### SLdrRender
 | Field | Type | Description |
