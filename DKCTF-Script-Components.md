@@ -5,7 +5,7 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | `749749F1` | [EntityGOC](#centitygoc) |
 | `4EC5FA3A` | FakePlayerControlsGOC |
 | `57153AA4` | StaticCollisionGOC |
-| `41956904` | RenderWorldGOC |
+| `41956904` | [RenderWorldGOC](#crenderworldgoc) |
 | `B4361E7B` | [ActorCollisionGOC](#cactorcollisiongoc) |
 | `2BE8BC19` | LightStaticGOC |
 | `9EE5541D` | LightDynamicGOC |
@@ -263,6 +263,27 @@ This component draws a static or animated model.
 | --- | --- | --- |
 | 0x948D7F67 | [Property] | Render method |
 | 0x2B1317A0 | SLdrModelLightingData | Lighting data |
+
+## CRenderWorldGOC
+This component draws a world model.
+
+| Type | Description |
+| --- | --- |
+| [SLdrRenderWorld](#sldrrenderworld) | Info |
+| NBakedLighting::SDIMScriptData | DIM script data |
+
+### SLdrRenderWorld
+| Field | Type | Description |
+| --- | --- | --- |
+| `9339AFEE` | [CObjectId] | [WMDL](DKCTF-Model-Files) file id |
+| `1A3BC4DB` | SLdrModelLightingData | Lighting data |
+| `A1DCE201` | [SLdrRenderWorldFlags](#sldrrenderworldflags) | Flags |
+
+### SLdrRenderWorldFlags
+| Field | Type | Description |
+| --- | --- | --- |
+| `EDB6D296` | Bool | field_0 |
+| `7602A14A` | Bool | field_1 |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
