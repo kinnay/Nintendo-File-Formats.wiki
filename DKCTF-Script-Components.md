@@ -320,7 +320,7 @@ This component draws a static or animated model.
 | Field | Type | Description |
 | --- | --- | --- |
 | 0x948D7F67 | [Property] | Render method |
-| 0x2B1317A0 | SLdrModelLightingData | Lighting data |
+| 0x2B1317A0 | [SLdrModelLightingData] | Lighting data |
 
 ## CRenderWorldGOC
 This component draws a world model.
@@ -334,7 +334,7 @@ This component draws a world model.
 | Field | Type | Description |
 | --- | --- | --- |
 | `9339AFEE` | [CObjectId] | [WMDL](DKCTF-Model-Files) file id |
-| `1A3BC4DB` | SLdrModelLightingData | Lighting data |
+| `1A3BC4DB` | [SLdrModelLightingData] | Lighting data |
 | `A1DCE201` | [SLdrRenderWorldFlags](#sldrrenderworldflags) | Flags |
 
 ### SLdrRenderWorldFlags
@@ -342,6 +342,8 @@ This component draws a world model.
 | --- | --- | --- |
 | `EDB6D296` | Bool | field_0 |
 | `7602A14A` | Bool | field_1 |
+
+[SLdrModelLightingData]: DKCTF-Ldr-Types#sldrmodellightingdata
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
