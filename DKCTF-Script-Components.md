@@ -1,5 +1,58 @@
 A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [loader struct](#loader-struct).
 
+# Interface Types
+Every component type belongs to an interface.
+
+| Hash | Component |
+| --- | --- |
+| `F7251CB6` | [IPlayerGOC](#iplayergoc) |
+| `6C4F0858` | [IPhysicsGOC](#iphysicsgoc) |
+| `93A8D5FF` | [IActorGOC](#iactorgoc) |
+| `AA305C31` | [IGameHintGOC](#igamehintgoc) |
+| `9564C5D8` | [ITouchableGOC](#itouchablegoc) |
+| `1F4A183F` | IAnimationGridparamProviderGOC |
+| `4EC74F7D` | ICameraTargetGOC |
+| `924E0834` | ITextPaneGOC |
+| `6DEAFE0C` | ITimerGOC |
+
+## IPlayerGOC
+| Components |
+| --- |
+| CPlayerGOC |
+
+## IPhysicsGOC
+| Components |
+| --- |
+| [CActorCollisionGOC](#cactorcollisiongoc) |
+| CDynamicActorCollisionGOC |
+| CCharacterPrimitivesCollisionGOC |
+
+## IActorGOC
+| Components |
+| --- |
+| [CCreatureGOC](#ccreaturegoc) |
+| CSeaLionGOC |
+| COwlGOC |
+| CBaboonGOC |
+| CPufferFishGOC |
+| CPolarBearGOC |
+| CWarusKingGOC |
+
+## IGameHintGOC
+| Components |
+| --- |
+| CCameraHintGOC |
+
+## ITouchableGOC
+| Components |
+| --- |
+| CToucherGOC |
+| CTouchSetGOC |
+| CTouchableTriggerGOC |
+| CPlayerActionDetecterGOC |
+| CPoiObjectGOC |
+
+# Component Types
 | Hash | Component |
 | --- | --- |
 | `749749F1` | [EntityGOC](#centitygoc) |
@@ -211,7 +264,7 @@ This component controls actor collisions.
 
 | Link ID | Description |
 | --- | --- |
-| `IL00` | ITouchableGOC |
+| `IL00` | [ITouchableGOC](#itouchablegoc) |
 
 ### SLdrActorCollision
 | Field | Type | Description |
@@ -238,7 +291,7 @@ This component describes an enemy.
 | `IL01` | CApplyDamageGOC |
 | `IL02` | CTakeDamageGOC |
 | `IL03` | CDynamicActorCollisionGOC |
-| `IL04` | ITouchableGOC |
+| `IL04` | [ITouchableGOC](#itouchablegoc) |
 | `IL09` | CGrabbableGOC |
 | `IL10` | CActorInteractionGOC |
 | `IL11` | CRespawnGOC |
