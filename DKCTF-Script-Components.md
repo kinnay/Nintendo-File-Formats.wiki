@@ -6,7 +6,7 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | [Component Types](#component-types) |
 
 # Interface Types
-Every component type belongs to an interface.
+Every component type belongs to an interface. If a component is not listed below, it doesn't have a special interface class.
 
 | Hash | Component |
 | --- | --- |
@@ -15,10 +15,9 @@ Every component type belongs to an interface.
 | `93A8D5FF` | [IActorGOC](#iactorgoc) |
 | `AA305C31` | [IGameHintGOC](#igamehintgoc) |
 | `9564C5D8` | [ITouchableGOC](#itouchablegoc) |
-| `1F4A183F` | IAnimationGridparamProviderGOC |
-| `4EC74F7D` | ICameraTargetGOC |
-| `924E0834` | ITextPaneGOC |
-| `6DEAFE0C` | ITimerGOC |
+| `1F4A183F` | [IAnimationGridParamProviderGOC](#ianimationgridparamprovidergoc) |
+| `4EC74F7D` | [ICameraTargetGOC](#icameratargetgoc) |
+| `6DEAFE0C` | [ITimerGOC](#itimergoc) |
 
 ### IPlayerGOC
 | Components |
@@ -56,6 +55,24 @@ Every component type belongs to an interface.
 | CTouchableTriggerGOC |
 | CPlayerActionDetecterGOC |
 | CPoiObjectGOC |
+
+## IAnimationGridParamProviderGOC
+| Components |
+| --- |
+| CTimerAnimationGridParamProviderGOC |
+
+## ICameraTargetGOC
+| Components |
+| --- |
+| CCameraTargetGOC |
+| CCameraTargetPlayerGOC |
+| CGeneratedCameraTargetGOC |
+
+## ITimerGOC
+| Components |
+| --- |
+| CTimerGOC |
+| CTimerSequenceGOC |
 
 # Component Types
 | Hash | Component |
