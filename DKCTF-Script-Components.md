@@ -311,6 +311,12 @@ This component controls actor collisions.
 | `IL00` | [ITouchableGOC](#itouchablegoc) |
 
 ### SLdrActorCollision
+The collision box can be specified in several ways:
+* A DLCN file (if the DLCN file id is non-zero)
+* The AA box given by the size and offset vectors (if their volume is at least 0.000001)
+* The size of the model in the first [CRenderGOC](#crendergoc) linked to the entity of this component (in other cases)
+
+The collision box is either specified by a DCLN file, or (if the DCLN file id is zero) by 
 | Field | Type | Description |
 | --- | --- | --- |
 | `0BE9C304` | Bool | field_0 |
@@ -319,8 +325,8 @@ This component controls actor collisions.
 | `EF21A029` | Bool | field_3 |
 | `FB4FCB5B` | [CObjectId] | DCLN file id |
 | `53378048` | SLdrMaterialType | field_14 |
-| `E1795FAA` | [CVector3f] | field_18 |
-| `B59D9A19` | [CVector3f] | field_24 |
+| `E1795FAA` | [CVector3f] | Size |
+| `B59D9A19` | [CVector3f] | Offset |
 | `EFC31F5B` | SLdrPlatformRiderPhysicsOptions | field_30 |
 
 ## CLightStaticGOC
