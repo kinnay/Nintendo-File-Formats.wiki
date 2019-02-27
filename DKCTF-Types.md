@@ -83,8 +83,8 @@
 ## CAABox
 | Type | Description |
 | --- | --- |
-| [CVector3f](#cvector3f) | field_0 |
-| [CVector3f](#cvector3f) | field_C |
+| [CVector3f](#cvector3f) | Low edge |
+| [CVector3f](#cvector3f) | High edge |
 
 ## rstl::string
 | Type | Description |
