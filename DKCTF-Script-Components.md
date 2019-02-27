@@ -54,18 +54,18 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | [CGroundPoundDetectorGOC](#cgroundpounddetectorgoc) |
 | [CPoiObjectGOC](#cpoiobjectgoc) |
 
-## IAnimationGridParamProviderGOC
+### IAnimationGridParamProviderGOC
 | Components |
 | --- |
 | [CTimerAnimationGridParamProviderGOC](#ctimeranimationgridparamprovidergoc) |
 
-## ICameraTargetGOC
+### ICameraTargetGOC
 | Components |
 | --- |
 | [CCameraTargetGOC](#ccameratargetgoc) |
 | [CCameraTargetPlayerGOC](#ccameratargetplayergoc) |
 
-## ITimerGOC
+### ITimerGOC
 | Components |
 | --- |
 | [CTimerGOC](#ctimergoc) |
