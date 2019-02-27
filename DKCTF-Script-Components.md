@@ -317,7 +317,7 @@ This component controls actor collisions.
 | `CD4203BE` | Bool | field_1 |
 | `688CEE18` | Bool | field_2 |
 | `EF21A029` | Bool | field_3 |
-| `FB4FCB5B` | [CObjectId] | field_4 |
+| `FB4FCB5B` | [CObjectId] | DCLN file id |
 | `53378048` | SLdrMaterialType | field_14 |
 | `E1795FAA` | [CVector3f] | field_18 |
 | `B59D9A19` | [CVector3f] | field_24 |
