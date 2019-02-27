@@ -6,8 +6,6 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | [Component Types](#component-types) |
 
 # Interface Types
-Every component type belongs to an interface. If a component is not listed below, it doesn't have a special interface class.
-
 | Hash | Component |
 | --- | --- |
 | `F7251CB6` | [IPlayerGOC](#iplayergoc) |
@@ -78,178 +76,178 @@ Every component type belongs to an interface. If a component is not listed below
 | Hash | Component |
 | --- | --- |
 | `749749F1` | [CEntityGOC](#centitygoc) |
-| `4EC5FA3A` | CFakePlayerControlsGOC |
-| `57153AA4` | CStaticCollisionGOC |
+| `4EC5FA3A` | [CFakePlayerControlsGOC](#cfakeplayercontrolsgoc) |
+| `57153AA4` | [CStaticCollisionGOC](#cstaticcollisiongoc) |
 | `41956904` | [CRenderWorldGOC](#crenderworldgoc) |
 | `B4361E7B` | [CActorCollisionGOC](#cactorcollisiongoc) |
-| `2BE8BC19` | CLightStaticGOC |
-| `9EE5541D` | CLightDynamicGOC |
-| `CD098F70` | CEffectGOC |
-| `8FE0BFC9` | CRelayGOC |
-| `A7DB53C1` | CCounterGOC |
-| `ADA85938` | CSeaLionGOC |
-| `AAEBA313` | CWarusKingGOC |
-| `05DD288E` | CSwitchGOC |
-| `9E8A4940` | CTimerGOC |
-| `D616EE8B` | CControllerActionGOC |
-| `D898656D` | CWaypointGOC |
-| `F0240D23` | CPathControlGOC |
-| `4FE57689` | CCameraHintGOC |
-| `97E65DDD` | CTouchableTriggerGOC |
-| `1A4117AB` | CToucherGOC |
-| `C49D730E` | CTriggerLogicGOC |
-| `D47974E4` | CFiniteStateMachineGOC |
-| `1349E5AC` | CCustomInterpolationGOC |
-| `C1F64515` | CCameraTargetGOC |
-| `DE522669` | CGeneratorGOC |
-| `1383F6D6` | CGeneratorDeleterGOC |
-| `2C4F2D31` | CSplineMotionGOC |
+| `2BE8BC19` | [CLightStaticGOC](#clightstaticgoc) |
+| `9EE5541D` | [CLightDynamicGOC](#clightdynamicgoc) |
+| `CD098F70` | [CEffectGOC](#ceffectgoc) |
+| `8FE0BFC9` | [CRelayGOC](#crelaygoc) |
+| `A7DB53C1` | [CCounterGOC](#ccountergoc) |
+| `ADA85938` | [CSeaLionGOC](#csealiongoc) |
+| `AAEBA313` | [CWarusKingGOC](#cwaruskinggoc) |
+| `05DD288E` | [CSwitchGOC](#cswitchgoc) |
+| `9E8A4940` | [CTimerGOC](#ctimergoc) |
+| `D616EE8B` | [CControllerActionGOC](#ccontrolleractiongoc) |
+| `D898656D` | [CWaypointGOC](#cwaypointgoc) |
+| `F0240D23` | [CPathControlGOC](#cpathcontrolgoc) |
+| `4FE57689` | [CCameraHintGOC](#ccamerahintgoc) |
+| `97E65DDD` | [CTouchableTriggerGOC](#ctouchabletriggergoc) |
+| `1A4117AB` | [CToucherGOC](#ctouchergoc) |
+| `C49D730E` | [CTriggerLogicGOC](#ctriggerlogicgoc) |
+| `D47974E4` | [CFiniteStateMachineGOC](#cfinitestatemachinegoc) |
+| `1349E5AC` | [CCustomInterpolationGOC](#ccustominterpolationgoc) |
+| `C1F64515` | [CCameraTargetGOC](#ccameratargetgoc) |
+| `DE522669` | [CGeneratorGOC](#cgeneratorgoc) |
+| `1383F6D6` | [CGeneratorDeleterGOC](#cgeneratordeletergoc) |
+| `2C4F2D31` | [CSplineMotionGOC](#csplinemotiongoc) |
 | `1223437C` | [CCreatureGOC](#ccreaturegoc) |
-| `21C57D2B` | CDynamicActorCollisionGOC |
+| `21C57D2B` | [CDynamicActorCollisionGOC](#cdynamicactorcollisiongoc) |
 | `DF31EC16` | [CRenderGOC](#crendergoc) |
-| `AE921C3B` | CPlayerGOC |
-| `81A242A0` | CDirectionalIrradianceMapGOC |
-| `BDE4AB05` | CTakeDamageGOC |
-| `5453C979` | CMasterSlaveGOC |
-| `07E3137F` | CTraceObjectGOC |
-| `046FAD23` | CTimerSequenceGOC |
-| `3175DF36` | CApplyDamageGOC |
-| `65E2349B` | CRelayRandomGOC |
-| `ABBCFC6A` | CRelayConditionalGOC |
-| `EA30E0B1` | CSpawnPointGOC |
-| `1FB9AF22` | CActorKeyframeGOC |
-| `CB6D9ACE` | CPlayerProxyGOC |
-| `6FB22081` | CBarrelCannonGOC |
-| `F4567AD7` | CRumbleEffectGOC |
-| `10EA9EC8` | CObjectFollowGOC |
-| `481EA5AF` | CPickupGOC |
-| `BC9A60AE` | CCameraManagerGOC |
-| `DB38B3FB` | CGroundPoundDetectorGOC |
-| `BE82DEF3` | CProjectileGOC |
-| `43C0D52A` | CClingPathControlGOC |
-| `B85D6790` | CColorModifierGOC |
-| `021C14B0` | CExplosionGOC |
-| `16702F15` | CReloadSetLoaderGOC |
-| `660FC7C1` | CCheckpointGOC |
-| `8C2CCFAC` | CPlayerRespawnGOC |
-| `C0281AE7` | CImpulseDriverGOC |
-| `D4538C9B` | CBouncerGOC |
-| `06E89BE7` | CHealthGOC |
-| `E0AFAF06` | CPlayerActionHintGOC |
-| `1A90271D` | CGrabbableGOC |
-| `3C23783B` | CGrabThrowGOC |
-| `9373FEC0` | CRespawnGOC |
-| `AF565E69` | CSwingRopeGOC |
-| `C7B43DA6` | CActorInteractionGOC |
-| `C9ED6454` | CWindWakerGOC |
-| `78D8893A` | CCameraTargetPlayerGOC |
-| `A86E6401` | CPoiObjectGOC |
-| `FDD83489` | CSoundGOC |
-| `CCAD4BD9` | CPerformanceGroupControllerGOC |
-| `502506D6` | CTouchSetGOC |
-| `88603CF7` | CMineCartProxyGOC |
-| `E1E1C49C` | CWaterVolumeGOC |
-| `6C5D597D` | CNearVisibleGOC |
-| `3449A5DF` | CSwimmerGOC |
-| `591D8F55` | CCharacterPrimitivesCollisionGOC |
-| `90D8D3CE` | CRenderMethodResolverGOC |
-| `BD4CFA2F` | CTriggerForceGOC |
-| `3150D2F6` | CFuseBombGOC |
-| `AF3A06F2` | CPathControlZiplineGOC |
-| `D32870DF` | CPolarBearGOC |
-| `2131C235` | CGroupSpawnGOC |
-| `2751EBF2` | CAnimationGridControllerGOC |
-| `18B96D29` | CTimerAnimationGridParamProviderGOC |
-| `B9F9F04C` | CActionDetectorGOC |
-| `343A47F7` | CCameraShakerGOC |
-| `06159C2D` | CRespawnBalloonGOC |
-| `7E6063C8` | CPlayerActorGOC |
-| `91F22DCF` | CTippyGOC |
-| `89F426F2` | CCinematicCameraShotGOC |
-| `1EB2749F` | CConveyorModifierGOC |
-| `73AECD92` | CFogVolumeGOC |
-| `845E492A` | CRetronomeGOC |
-| `23C5DFF4` | CWaterRenderVolumeGOC |
-| `55F80CCE` | CCinematicSkipHandlerGOC |
-| `AB5C5D7B` | CBonusRoomGOC |
-| `3A3A6FAD` | CTireBounceGOC |
-| `9D25FE2D` | CBeatUpHandlerGOC |
-| `9FC07D01` | COwlGOC |
-| `A42F7AB9` | CGrabbableGeneratorGOC |
-| `F34EDD1F` | CInventoryItemGOC |
-| `18C0AD0F` | CEndGameGOC |
-| `EBE92100` | CRocketBarrelProxyGOC |
-| `B7ADA3EC` | CBurningBranchGOC |
-| `59AB515E` | CHotCoalsGOC |
-| `E21D45CB` | CBarrelBalloonGOC |
-| `6302BBB3` | CUVTransformGOC |
-| `5FEF037B` | CBaboonGOC |
-| `25899782` | CMusicDataGOC |
-| `1AC8C8FD` | CMusicStateControllerGOC |
-| `47A60DC3` | CMusicSystemTransportGOC |
-| `5CF17BFE` | CAdapterManagerGOC |
-| `CA08C6A4` | CWaterRenderDecalGOC |
-| `7F6D1CBA` | CRelayAutoFireGOC |
-| `3DAAF68B` | CBaboonManagerGOC |
-| `D745DC42` | CGraphicalTransitionGOC |
-| `0FA3899C` | CRetronomeDriverGOC |
-| `57E54B9D` | CEndLevelGOC |
-| `6780941E` | CSuperCombinedAbilityEmitterGOC |
-| `B8B6A22E` | CSuperCombinedAbilityResponderGOC |
-| `0AF8D63C` | CMapPlayerGOC |
-| `8CB5BF7D` | CMapPathControlGOC |
-| `EBE0DAEE` | CWaterCurrentVolumeGOC |
-| `A7D1C922` | CCausticVolumeGOC |
-| `35D8F3F0` | CPufferFishGOC |
-| `BA796FEF` | CPlaylistGOC |
-| `C2F2282A` | CWindWakerImpulserGOC |
-| `E03DD39F` | CMapNodeGOC |
-| `55AAB5F1` | CRambiCrateGOC |
-| `24D9D323` | CAudioEffectGOC |
-| `F7602744` | CDSPGOC |
-| `160E9AF9` | CRoomSettingsGOC |
-| `5746A908` | CDynamicActorControlGOC |
-| `59276E0E` | CHUDAnchorGOC |
-| `F442A668` | CTimeKeyframeGOC |
-| `B6040870` | CRelayProbabilityGameModeGOC |
-| `F3847DE3` | CFlyingPickupEffectGOC |
-| `212BCDF5` | CSimpleShadowGOC |
-| `655C5175` | CAudioBusControllerGOC |
-| `F6751A5D` | CPlayerKeyframeGOC |
-| `C04DAF13` | CBreathMonitorGOC |
-| `4C7B9FC8` | CDirectionalIrradianceProbesGOC |
-| `0BE7FC29` | CSurfaceControlGOC |
-| `B6EC1A51` | CSimpleSoundGOC |
-| `D2CAC9A5` | CLightGroupProxyGOC |
-| `DFD2A23A` | CDialogPanelGOC |
-| `BCCB1B30` | CMinecartPathManagerGOC |
-| `D856F6B9` | CImpostorGOC |
-| `BD040603` | CLevelDarkenerGOC |
-| `A72A9926` | CRenderGroupGOC |
-| `3258FD44` | CRenderToFlashGOC |
-| `3ABCFF68` | CSkinSwapGOC |
-| `C532AD25` | CScreenCaptureToFlashGOC |
-| `B152AD59` | CPlayerSoundGOC |
-| `BFF963D2` | CStreamedMovieGOC |
-| `7DCAF170` | CBloomEffectGOC |
-| `1243C3E3` | CProjectedSimpleShadowReceiverGOC |
-| `5368FF52` | CShopDataGOC |
-| `A04F0C68` | CShopInstanceGOC |
-| `5B0C954B` | CUICameraSelectorGOC |
-| `7CC0B7BF` | CSquawksGOC |
-| `B177FA02` | CSquawksProxyGOC |
-| `4C53A836` | CLoadUnitControllerGOC |
-| `008E3AF5` | CFlashTextureSwapperGOC |
-| `F5D80D1A` | CExtrasGOC |
-| `BB449D71` | CExtrasTypeGOC |
-| `A98F9015` | CExtrasCategoryGOC |
-| `EE0D6FD4` | CDynamicLoadManagerGOC |
-| `FDDB58A1` | CMapManagerProxyGOC |
-| `A32E718F` | CAchievementGOC |
-| `62913993` | CAudioBusMixerGOC |
-| `ADCD416E` | CCreditsGOC |
-| `A4E4FE1D` | CHUDFadeDetectorGOC |
-| `AF9DEA76` | CProductionFrontEndProxyGOC |
+| `AE921C3B` | [CPlayerGOC](#cplayergoc) |
+| `81A242A0` | [CDirectionalIrradianceMapGOC](#cdirectionalirradiancemapgoc) |
+| `BDE4AB05` | [CTakeDamageGOC](#ctakedamagegoc) |
+| `5453C979` | [CMasterSlaveGOC](#cmasterslavegoc) |
+| `07E3137F` | [CTraceObjectGOC](#ctraceobjectgoc) |
+| `046FAD23` | [CTimerSequenceGOC](#ctimersequencegoc) |
+| `3175DF36` | [CApplyDamageGOC](#capplydamagegoc) |
+| `65E2349B` | [CRelayRandomGOC](#crelayrandomgoc) |
+| `ABBCFC6A` | [CRelayConditionalGOC](#crelayconditionalgoc) |
+| `EA30E0B1` | [CSpawnPointGOC](#cspawnpointgoc) |
+| `1FB9AF22` | [CActorKeyframeGOC](#cactorkeyframegoc) |
+| `CB6D9ACE` | [CPlayerProxyGOC](#cplayerproxygoc) |
+| `6FB22081` | [CBarrelCannonGOC](#cbarrelcannongoc) |
+| `F4567AD7` | [CRumbleEffectGOC](#crumbleeffectgoc) |
+| `10EA9EC8` | [CObjectFollowGOC](#cobjectfollowgoc) |
+| `481EA5AF` | [CPickupGOC](#cpickupgoc) |
+| `BC9A60AE` | [CCameraManagerGOC](#ccameramanagergoc) |
+| `DB38B3FB` | [CGroundPoundDetectorGOC](#cgroundpounddetectorgoc) |
+| `BE82DEF3` | [CProjectileGOC](#cprojectilegoc) |
+| `43C0D52A` | [CClingPathControlGOC](#cclingpathcontrolgoc) |
+| `B85D6790` | [CColorModifierGOC](#ccolormodifiergoc) |
+| `021C14B0` | [CExplosionGOC](#cexplosiongoc) |
+| `16702F15` | [CReloadSetLoaderGOC](#creloadsetloadergoc) |
+| `660FC7C1` | [CCheckpointGOC](#ccheckpointgoc) |
+| `8C2CCFAC` | [CPlayerRespawnGOC](#cplayerrespawngoc) |
+| `C0281AE7` | [CImpulseDriverGOC](#cimpulsedrivergoc) |
+| `D4538C9B` | [CBouncerGOC](#cbouncergoc) |
+| `06E89BE7` | [CHealthGOC](#chealthgoc) |
+| `E0AFAF06` | [CPlayerActionHintGOC](#cplayeractionhintgoc) |
+| `1A90271D` | [CGrabbableGOC](#cgrabbablegoc) |
+| `3C23783B` | [CGrabThrowGOC](#cgrabthrowgoc) |
+| `9373FEC0` | [CRespawnGOC](#crespawngoc) |
+| `AF565E69` | [CSwingRopeGOC](#cswingropegoc) |
+| `C7B43DA6` | [CActorInteractionGOC](#cactorinteractiongoc) |
+| `C9ED6454` | [CWindWakerGOC](#cwindwakergoc) |
+| `78D8893A` | [CCameraTargetPlayerGOC](#ccameratargetplayergoc) |
+| `A86E6401` | [CPoiObjectGOC](#cpoiobjectgoc) |
+| `FDD83489` | [CSoundGOC](#csoundgoc) |
+| `CCAD4BD9` | [CPerformanceGroupControllerGOC](#cperformancegroupcontrollergoc) |
+| `502506D6` | [CTouchSetGOC](#ctouchsetgoc) |
+| `88603CF7` | [CMineCartProxyGOC](#cminecartproxygoc) |
+| `E1E1C49C` | [CWaterVolumeGOC](#cwatervolumegoc) |
+| `6C5D597D` | [CNearVisibleGOC](#cnearvisiblegoc) |
+| `3449A5DF` | [CSwimmerGOC](#cswimmergoc) |
+| `591D8F55` | [CCharacterPrimitivesCollisionGOC](#ccharacterprimitivescollisiongoc) |
+| `90D8D3CE` | [CRenderMethodResolverGOC](#crendermethodresolvergoc) |
+| `BD4CFA2F` | [CTriggerForceGOC](#ctriggerforcegoc) |
+| `3150D2F6` | [CFuseBombGOC](#cfusebombgoc) |
+| `AF3A06F2` | [CPathControlZiplineGOC](#cpathcontrolziplinegoc) |
+| `D32870DF` | [CPolarBearGOC](#cpolarbeargoc) |
+| `2131C235` | [CGroupSpawnGOC](#cgroupspawngoc) |
+| `2751EBF2` | [CAnimationGridControllerGOC](#canimationgridcontrollergoc) |
+| `18B96D29` | [CTimerAnimationGridParamProviderGOC](#ctimeranimationgridparamprovidergoc) |
+| `B9F9F04C` | [CActionDetectorGOC](#cactiondetectorgoc) |
+| `343A47F7` | [CCameraShakerGOC](#ccamerashakergoc) |
+| `06159C2D` | [CRespawnBalloonGOC](#crespawnballoongoc) |
+| `7E6063C8` | [CPlayerActorGOC](#cplayeractorgoc) |
+| `91F22DCF` | [CTippyGOC](#ctippygoc) |
+| `89F426F2` | [CCinematicCameraShotGOC](#ccinematiccamerashotgoc) |
+| `1EB2749F` | [CConveyorModifierGOC](#cconveyormodifiergoc) |
+| `73AECD92` | [CFogVolumeGOC](#cfogvolumegoc) |
+| `845E492A` | [CRetronomeGOC](#cretronomegoc) |
+| `23C5DFF4` | [CWaterRenderVolumeGOC](#cwaterrendervolumegoc) |
+| `55F80CCE` | [CCinematicSkipHandlerGOC](#ccinematicskiphandlergoc) |
+| `AB5C5D7B` | [CBonusRoomGOC](#cbonusroomgoc) |
+| `3A3A6FAD` | [CTireBounceGOC](#ctirebouncegoc) |
+| `9D25FE2D` | [CBeatUpHandlerGOC](#cbeatuphandlergoc) |
+| `9FC07D01` | [COwlGOC](#cowlgoc) |
+| `A42F7AB9` | [CGrabbableGeneratorGOC](#cgrabbablegeneratorgoc) |
+| `F34EDD1F` | [CInventoryItemGOC](#cinventoryitemgoc) |
+| `18C0AD0F` | [CEndGameGOC](#cendgamegoc) |
+| `EBE92100` | [CRocketBarrelProxyGOC](#crocketbarrelproxygoc) |
+| `B7ADA3EC` | [CBurningBranchGOC](#cburningbranchgoc) |
+| `59AB515E` | [CHotCoalsGOC](#chotcoalsgoc) |
+| `E21D45CB` | [CBarrelBalloonGOC](#cbarrelballoongoc) |
+| `6302BBB3` | [CUVTransformGOC](#cuvtransformgoc) |
+| `5FEF037B` | [CBaboonGOC](#cbaboongoc) |
+| `25899782` | [CMusicDataGOC](#cmusicdatagoc) |
+| `1AC8C8FD` | [CMusicStateControllerGOC](#cmusicstatecontrollergoc) |
+| `47A60DC3` | [CMusicSystemTransportGOC](#cmusicsystemtransportgoc) |
+| `5CF17BFE` | [CAdapterManagerGOC](#cadaptermanagergoc) |
+| `CA08C6A4` | [CWaterRenderDecalGOC](#cwaterrenderdecalgoc) |
+| `7F6D1CBA` | [CRelayAutoFireGOC](#crelayautofiregoc) |
+| `3DAAF68B` | [CBaboonManagerGOC](#cbaboonmanagergoc) |
+| `D745DC42` | [CGraphicalTransitionGOC](#cgraphicaltransitiongoc) |
+| `0FA3899C` | [CRetronomeDriverGOC](#cretronomedrivergoc) |
+| `57E54B9D` | [CEndLevelGOC](#cendlevelgoc) |
+| `6780941E` | [CSuperCombinedAbilityEmitterGOC](#csupercombinedabilityemittergoc) |
+| `B8B6A22E` | [CSuperCombinedAbilityResponderGOC](#csupercombinedabilityrespondergoc) |
+| `0AF8D63C` | [CMapPlayerGOC](#cmapplayergoc) |
+| `8CB5BF7D` | [CMapPathControlGOC](#cmappathcontrolgoc) |
+| `EBE0DAEE` | [CWaterCurrentVolumeGOC](#cwatercurrentvolumegoc) |
+| `A7D1C922` | [CCausticVolumeGOC](#ccausticvolumegoc) |
+| `35D8F3F0` | [CPufferFishGOC](#cpufferfishgoc) |
+| `BA796FEF` | [CPlaylistGOC](#cplaylistgoc) |
+| `C2F2282A` | [CWindWakerImpulserGOC](#cwindwakerimpulsergoc) |
+| `E03DD39F` | [CMapNodeGOC](#cmapnodegoc) |
+| `55AAB5F1` | [CRambiCrateGOC](#crambicrategoc) |
+| `24D9D323` | [CAudioEffectGOC](#caudioeffectgoc) |
+| `F7602744` | [CDSPGOC](#cdspgoc) |
+| `160E9AF9` | [CRoomSettingsGOC](#croomsettingsgoc) |
+| `5746A908` | [CDynamicActorControlGOC](#cdynamicactorcontrolgoc) |
+| `59276E0E` | [CHUDAnchorGOC](#chudanchorgoc) |
+| `F442A668` | [CTimeKeyframeGOC](#ctimekeyframegoc) |
+| `B6040870` | [CRelayProbabilityGameModeGOC](#crelayprobabilitygamemodegoc) |
+| `F3847DE3` | [CFlyingPickupEffectGOC](#cflyingpickupeffectgoc) |
+| `212BCDF5` | [CSimpleShadowGOC](#csimpleshadowgoc) |
+| `655C5175` | [CAudioBusControllerGOC](#caudiobuscontrollergoc) |
+| `F6751A5D` | [CPlayerKeyframeGOC](#cplayerkeyframegoc) |
+| `C04DAF13` | [CBreathMonitorGOC](#cbreathmonitorgoc) |
+| `4C7B9FC8` | [CDirectionalIrradianceProbesGOC](#cdirectionalirradianceprobesgoc) |
+| `0BE7FC29` | [CSurfaceControlGOC](#csurfacecontrolgoc) |
+| `B6EC1A51` | [CSimpleSoundGOC](#csimplesoundgoc) |
+| `D2CAC9A5` | [CLightGroupProxyGOC](#clightgroupproxygoc) |
+| `DFD2A23A` | [CDialogPanelGOC](#cdialogpanelgoc) |
+| `BCCB1B30` | [CMinecartPathManagerGOC](#cminecartpathmanagergoc) |
+| `D856F6B9` | [CImpostorGOC](#cimpostorgoc) |
+| `BD040603` | [CLevelDarkenerGOC](#cleveldarkenergoc) |
+| `A72A9926` | [CRenderGroupGOC](#crendergroupgoc) |
+| `3258FD44` | [CRenderToFlashGOC](#crendertoflashgoc) |
+| `3ABCFF68` | [CSkinSwapGOC](#cskinswapgoc) |
+| `C532AD25` | [CScreenCaptureToFlashGOC](#cscreencapturetoflashgoc) |
+| `B152AD59` | [CPlayerSoundGOC](#cplayersoundgoc) |
+| `BFF963D2` | [CStreamedMovieGOC](#cstreamedmoviegoc) |
+| `7DCAF170` | [CBloomEffectGOC](#cbloomeffectgoc) |
+| `1243C3E3` | [CProjectedSimpleShadowReceiverGOC](#cprojectedsimpleshadowreceivergoc) |
+| `5368FF52` | [CShopDataGOC](#cshopdatagoc) |
+| `A04F0C68` | [CShopInstanceGOC](#cshopinstancegoc) |
+| `5B0C954B` | [CUICameraSelectorGOC](#cuicameraselectorgoc) |
+| `7CC0B7BF` | [CSquawksGOC](#csquawksgoc) |
+| `B177FA02` | [CSquawksProxyGOC](#csquawksproxygoc) |
+| `4C53A836` | [CLoadUnitControllerGOC](#cloadunitcontrollergoc) |
+| `008E3AF5` | [CFlashTextureSwapperGOC](#cflashtextureswappergoc) |
+| `F5D80D1A` | [CExtrasGOC](#cextrasgoc) |
+| `BB449D71` | [CExtrasTypeGOC](#cextrastypegoc) |
+| `A98F9015` | [CExtrasCategoryGOC](#cextrascategorygoc) |
+| `EE0D6FD4` | [CDynamicLoadManagerGOC](#cdynamicloadmanagergoc) |
+| `FDDB58A1` | [CMapManagerProxyGOC](#cmapmanagerproxygoc) |
+| `A32E718F` | [CAchievementGOC](#cachievementgoc) |
+| `62913993` | [CAudioBusMixerGOC](#caudiobusmixergoc) |
+| `ADCD416E` | [CCreditsGOC](#ccreditsgoc) |
+| `A4E4FE1D` | [CHUDFadeDetectorGOC](#chudfadedetectorgoc) |
+| `AF9DEA76` | [CProductionFrontEndProxyGOC](#cproductionfrontendproxygoc) |
 
 ## Loader Struct
 | Type | Description |
@@ -277,6 +275,31 @@ This component describes an entity in the game. An entity does nothing on its ow
 
 The components that belong to this entity are linked to it with link id `COMP`.
 
+## CFakePlayerControlsGOC
+
+## CStaticCollisionGOC
+
+## CRenderWorldGOC
+This component draws a world model.
+
+| Type | Description |
+| --- | --- |
+| [SLdrRenderWorld](#sldrrenderworld) | Info |
+| NBakedLighting::SDIMScriptData | DIM script data |
+
+### SLdrRenderWorld
+| Field | Type | Description |
+| --- | --- | --- |
+| `9339AFEE` | [CObjectId] | [WMDL](DKCTF-Model-Files) file id |
+| `1A3BC4DB` | [SLdrModelLightingData] | Lighting data |
+| `A1DCE201` | [SLdrRenderWorldFlags](#sldrrenderworldflags) | Flags |
+
+### SLdrRenderWorldFlags
+| Field | Type | Description |
+| --- | --- | --- |
+| `EDB6D296` | Bool | field_0 |
+| `7602A14A` | Bool | field_1 |
+
 ## CActorCollisionGOC
 This component controls actor collisions.
 
@@ -300,6 +323,50 @@ This component controls actor collisions.
 | `E1795FAA` | [CVector3f] | field_18 |
 | `B59D9A19` | [CVector3f] | field_24 |
 | `EFC31F5B` | SLdrPlatformRiderPhysicsOptions | field_30 |
+
+## CLightStaticGOC
+
+## CLightDynamicGOC
+
+## CEffectGOC
+
+## CRelayGOC
+
+## CCounterGOC
+
+## CSeaLionGOC
+
+## CWarusKingGOC
+
+## CSwitchGOC
+
+## CTimerGOC
+
+## CControllerActionGOC
+
+## CWaypointGOC
+
+## CPathControlGOC
+
+## CCameraHintGOC
+
+## CTouchableTriggerGOC
+
+## CToucherGOC
+
+## CTriggerLogicGOC
+
+## CFiniteStateMachineGOC
+
+## CCustomInterpolationGOC
+
+## CCameraTargetGOC
+
+## CGeneratorGOC
+
+## CGeneratorDeleterGOC
+
+## CSplineMotionGOC
 
 ## CCreatureGOC
 This component describes an enemy.
@@ -326,6 +393,8 @@ This component describes an enemy.
 | `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | Modules |
 | `20ACF7A5` | Bool | field_C |
 
+## CDynamicActorCollisionGOC
+
 ## CRenderGOC
 This component draws a static or animated model.
 
@@ -339,26 +408,291 @@ This component draws a static or animated model.
 | 0x948D7F67 | [Property] | Render method |
 | 0x2B1317A0 | [SLdrModelLightingData] | Lighting data |
 
-## CRenderWorldGOC
-This component draws a world model.
+## CPlayerGOC
 
-| Type | Description |
-| --- | --- |
-| [SLdrRenderWorld](#sldrrenderworld) | Info |
-| NBakedLighting::SDIMScriptData | DIM script data |
+## CDirectionalIrradianceMapGOC
 
-### SLdrRenderWorld
-| Field | Type | Description |
-| --- | --- | --- |
-| `9339AFEE` | [CObjectId] | [WMDL](DKCTF-Model-Files) file id |
-| `1A3BC4DB` | [SLdrModelLightingData] | Lighting data |
-| `A1DCE201` | [SLdrRenderWorldFlags](#sldrrenderworldflags) | Flags |
+## CTakeDamageGOC
 
-### SLdrRenderWorldFlags
-| Field | Type | Description |
-| --- | --- | --- |
-| `EDB6D296` | Bool | field_0 |
-| `7602A14A` | Bool | field_1 |
+## CMasterSlaveGOC
+
+## CTraceObjectGOC
+
+## CTimerSequenceGOC
+
+## CApplyDamageGOC
+
+## CRelayRandomGOC
+
+## CRelayConditionalGOC
+
+## CSpawnPointGOC
+
+## CActorKeyframeGOC
+
+## CPlayerProxyGOC
+
+## CBarrelCannonGOC
+
+## CRumbleEffectGOC
+
+## CObjectFollowGOC
+
+## CPickupGOC
+
+## CCameraManagerGOC
+
+## CGroundPoundDetectorGOC
+
+## CProjectileGOC
+
+## CClingPathControlGOC
+
+## CColorModifierGOC
+
+## CExplosionGOC
+
+## CReloadSetLoaderGOC
+
+## CCheckpointGOC
+
+## CPlayerRespawnGOC
+
+## CImpulseDriverGOC
+
+## CBouncerGOC
+
+## CHealthGOC
+
+## CPlayerActionHintGOC
+
+## CGrabbableGOC
+
+## CGrabThrowGOC
+
+## CRespawnGOC
+
+## CSwingRopeGOC
+
+## CActorInteractionGOC
+
+## CWindWakerGOC
+
+## CCameraTargetPlayerGOC
+
+## CPoiObjectGOC
+
+## CSoundGOC
+
+## CPerformanceGroupControllerGOC
+
+## CTouchSetGOC
+
+## CMineCartProxyGOC
+
+## CWaterVolumeGOC
+
+## CNearVisibleGOC
+
+## CSwimmerGOC
+
+## CCharacterPrimitivesCollisionGOC
+
+## CRenderMethodResolverGOC
+
+## CTriggerForceGOC
+
+## CFuseBombGOC
+
+## CPathControlZiplineGOC
+
+## CPolarBearGOC
+
+## CGroupSpawnGOC
+
+## CAnimationGridControllerGOC
+
+## CTimerAnimationGridParamProviderGOC
+
+## CActionDetectorGOC
+
+## CCameraShakerGOC
+
+## CRespawnBalloonGOC
+
+## CPlayerActorGOC
+
+## CTippyGOC
+
+## CCinematicCameraShotGOC
+
+## CConveyorModifierGOC
+
+## CFogVolumeGOC
+
+## CRetronomeGOC
+
+## CWaterRenderVolumeGOC
+
+## CCinematicSkipHandlerGOC
+
+## CBonusRoomGOC
+
+## CTireBounceGOC
+
+## CBeatUpHandlerGOC
+
+## COwlGOC
+
+## CGrabbableGeneratorGOC
+
+## CInventoryItemGOC
+
+## CEndGameGOC
+
+## CRocketBarrelProxyGOC
+
+## CBurningBranchGOC
+
+## CHotCoalsGOC
+
+## CBarrelBalloonGOC
+
+## CUVTransformGOC
+
+## CBaboonGOC
+
+## CMusicDataGOC
+
+## CMusicStateControllerGOC
+
+## CMusicSystemTransportGOC
+
+## CAdapterManagerGOC
+
+## CWaterRenderDecalGOC
+
+## CRelayAutoFireGOC
+
+## CBaboonManagerGOC
+
+## CGraphicalTransitionGOC
+
+## CRetronomeDriverGOC
+
+## CEndLevelGOC
+
+## CSuperCombinedAbilityEmitterGOC
+
+## CSuperCombinedAbilityResponderGOC
+
+## CMapPlayerGOC
+
+## CMapPathControlGOC
+
+## CWaterCurrentVolumeGOC
+
+## CCausticVolumeGOC
+
+## CPufferFishGOC
+
+## CPlaylistGOC
+
+## CWindWakerImpulserGOC
+
+## CMapNodeGOC
+
+## CRambiCrateGOC
+
+## CAudioEffectGOC
+
+## CDSPGOC
+
+## CRoomSettingsGOC
+
+## CDynamicActorControlGOC
+
+## CHUDAnchorGOC
+
+## CTimeKeyframeGOC
+
+## CRelayProbabilityGameModeGOC
+
+## CFlyingPickupEffectGOC
+
+## CSimpleShadowGOC
+
+## CAudioBusControllerGOC
+
+## CPlayerKeyframeGOC
+
+## CBreathMonitorGOC
+
+## CDirectionalIrradianceProbesGOC
+
+## CSurfaceControlGOC
+
+## CSimpleSoundGOC
+
+## CLightGroupProxyGOC
+
+## CDialogPanelGOC
+
+## CMinecartPathManagerGOC
+
+## CImpostorGOC
+
+## CLevelDarkenerGOC
+
+## CRenderGroupGOC
+
+## CRenderToFlashGOC
+
+## CSkinSwapGOC
+
+## CScreenCaptureToFlashGOC
+
+## CPlayerSoundGOC
+
+## CStreamedMovieGOC
+
+## CBloomEffectGOC
+
+## CProjectedSimpleShadowReceiverGOC
+
+## CShopDataGOC
+
+## CShopInstanceGOC
+
+## CUICameraSelectorGOC
+
+## CSquawksGOC
+
+## CSquawksProxyGOC
+
+## CLoadUnitControllerGOC
+
+## CFlashTextureSwapperGOC
+
+## CExtrasGOC
+
+## CExtrasTypeGOC
+
+## CExtrasCategoryGOC
+
+## CDynamicLoadManagerGOC
+
+## CMapManagerProxyGOC
+
+## CAchievementGOC
+
+## CAudioBusMixerGOC
+
+## CCreditsGOC
+
+## CHUDFadeDetectorGOC
+
+## CProductionFrontEndProxyGOC
 
 [SLdrModelLightingData]: DKCTF-Ldr-Types#sldrmodellightingdata
 
