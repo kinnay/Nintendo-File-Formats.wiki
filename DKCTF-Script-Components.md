@@ -20,7 +20,7 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 ### IPlayerGOC
 | Components |
 | --- |
-| CPlayerGOC |
+| [CPlayerGOC](#cplayergoc) |
 
 ### IPhysicsGOC
 | Components |
@@ -33,44 +33,43 @@ A level consists of components, each of which belongs to an entity (CEntityGOC).
 | Components |
 | --- |
 | [CCreatureGOC](#ccreaturegoc) |
-| CSeaLionGOC |
-| COwlGOC |
-| CBaboonGOC |
-| CPufferFishGOC |
-| CPolarBearGOC |
-| CWarusKingGOC |
+| [CSeaLionGOC](#csealiongoc) |
+| [COwlGOC](#cowlgoc) |
+| [CBaboonGOC](#cbaboongoc) |
+| [CPufferFishGOC](#cpufferfishgoc) |
+| [CPolarBearGOC](#cpolarbeargoc) |
+| [CWarusKingGOC](#cwaruskinggoc) |
 
 ### IGameHintGOC
 | Components |
 | --- |
-| CCameraHintGOC |
+| [CCameraHintGOC](#ccamerahintgoc) |
 
 ### ITouchableGOC
 | Components |
 | --- |
-| CToucherGOC |
-| CTouchSetGOC |
-| CTouchableTriggerGOC |
-| CPlayerActionDetecterGOC |
-| CPoiObjectGOC |
+| [CToucherGOC](#ctouchergoc) |
+| [CTouchSetGOC](#ctouchsetgoc) |
+| [CTouchableTriggerGOC](#ctouchabletriggergoc) |
+| [CGroundPoundDetectorGOC](#cgroundpounddetectorgoc) |
+| [CPoiObjectGOC](#cpoiobjectgoc) |
 
 ## IAnimationGridParamProviderGOC
 | Components |
 | --- |
-| CTimerAnimationGridParamProviderGOC |
+| [CTimerAnimationGridParamProviderGOC](#ctimeranimationgridparamprovidergoc) |
 
 ## ICameraTargetGOC
 | Components |
 | --- |
-| CCameraTargetGOC |
-| CCameraTargetPlayerGOC |
-| CGeneratedCameraTargetGOC |
+| [CCameraTargetGOC](#ccameratargetgoc) |
+| [CCameraTargetPlayerGOC](#ccameratargetplayergoc) |
 
 ## ITimerGOC
 | Components |
 | --- |
-| CTimerGOC |
-| CTimerSequenceGOC |
+| [CTimerGOC](#ctimergoc) |
+| [CTimerSequenceGOC](#ctimersequencegoc) |
 
 # Component Types
 | Hash | Component |
