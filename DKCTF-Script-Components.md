@@ -372,6 +372,33 @@ The collision box is either specified by a DCLN file, or (if the DCLN file id is
 ## CGeneratorDeleterGOC
 
 ## CSplineMotionGOC
+This component describes the movement behavior of an actor.
+
+| Type | Description |
+| --- | --- |
+| [SLdrSplineMotion](#sldrsplinemotion) | Info |
+
+| Link ID | Description |
+| --- | --- |
+| `IL00` | [CPathControlGOC](#cpathcontrolgoc) |
+
+### SLdrSplineMotion
+| Field | Type | Description |
+| --- | --- | --- |
+| `5E36053E` | Float | field_0 |
+| `DEDC25FB` | Float | field_4 |
+| `6107788C` | Bool | field_8 |
+| `A7DF6480` | Bool | field_9 |
+| `C23141A6` | Bool | field_A |
+| `E99D9D07` | Bool | field_B |
+| `24E071BC` | Bool | field_C |
+| `5500056C` | Bool | field_D |
+| `84EE70B1` | Bool | field_E |
+| `9878D30B` | Bool | field_F |
+| `B90B0615` | Bool | field_10 |
+| `024C807F` | [Property] | field_14 |
+| `ADB0BFA9` | [Property] | field_1C |
+| `5FFEF3FC` | [Property] | field_24 |
 
 ## CCreatureGOC
 This component describes an enemy.
@@ -382,15 +409,15 @@ This component describes an enemy.
 
 | Link ID | Description |
 | --- | --- |
-| `IL01` | CApplyDamageGOC |
-| `IL02` | CTakeDamageGOC |
-| `IL03` | CDynamicActorCollisionGOC |
+| `IL01` | [CApplyDamageGOC](#capplydamagegoc) |
+| `IL02` | [CTakeDamageGOC](#ctakedamagegoc) |
+| `IL03` | [CDynamicActorCollisionGOC](#cdynamicactorcollisiongoc) |
 | `IL04` | [ITouchableGOC](#itouchablegoc) |
-| `IL09` | CGrabbableGOC |
-| `IL10` | CActorInteractionGOC |
-| `IL11` | CRespawnGOC |
-| `IL16` | CSwimmerGOC |
-| `IL18` | CAdapterManagerGOC |
+| `IL09` | [CGrabbableGOC](#cgrabbablegoc) |
+| `IL10` | [CActorInteractionGOC](#cactorinteractiongoc) |
+| `IL11` | [CRespawnGOC](#crespawngoc) |
+| `IL16` | [CSwimmerGOC](#cswimmergoc) |
+| `IL18` | [CAdapterManagerGOC](#cadaptermanagergoc) |
 
 ### SLdrCreature
 | Field | Type | Description |
