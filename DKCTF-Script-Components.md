@@ -316,7 +316,6 @@ The collision box can be specified in several ways:
 * The AA box given by the size and offset vectors (if their volume is at least 0.000001)
 * The size of the model in the first [CRenderGOC](#crendergoc) linked to the entity of this component (in other cases)
 
-The collision box is either specified by a DCLN file, or (if the DCLN file id is zero) by 
 | Field | Type | Description |
 | --- | --- | --- |
 | `0BE9C304` | Bool | field_0 |
@@ -396,9 +395,9 @@ This component describes the movement behavior of an actor.
 | `84EE70B1` | Bool | field_E |
 | `9878D30B` | Bool | field_F |
 | `B90B0615` | Bool | field_10 |
-| `024C807F` | [Property] | [IPositionSplineControl] |
-| `ADB0BFA9` | [Property] | [IPositionSplineControl] |
-| `5FFEF3FC` | [Property] | [IPositionSplineControl] |
+| `024C807F` | [Property] | [IPositionSplineControl] (position) |
+| `ADB0BFA9` | [Property] | [IPositionSplineControl] (rotation) |
+| `5FFEF3FC` | [Property] | [IPositionSplineControl] (scale) |
 
 ## CCreatureGOC
 This component describes an enemy.
