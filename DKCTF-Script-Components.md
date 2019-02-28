@@ -728,9 +728,9 @@ This component draws a static or animated model.
 
 [SLdrModelLightingData]: DKCTF-Ldr-Types#sldrmodellightingdata
 
-[IRenderMethod]: DKCTF-Properties#irendermethod
-[IActorModuleData]: DKCTF-Properties#iactormoduledata
-[IPositionSplineControl]: DKCTF-Properties#ipositionsplinecontrol
+[IRenderMethod]: DKCTF-Script-Properties#irendermethod
+[IActorModuleData]: DKCTF-Script-Properties#iactormoduledata
+[IPositionSplineControl]: DKCTF-Script-Properties#ipositionsplinecontrol
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
