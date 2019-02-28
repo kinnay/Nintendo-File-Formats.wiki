@@ -384,12 +384,12 @@ This component describes the movement behavior of an actor.
 ### SLdrSplineMotion
 | Field | Type | Description |
 | --- | --- | --- |
-| `5E36053E` | Float | field_0 |
-| `DEDC25FB` | Float | field_4 |
+| `5E36053E` | Float | Maximum time |
+| `DEDC25FB` | Float | Initial time |
 | `6107788C` | Bool | field_8 |
-| `A7DF6480` | Bool | field_9 |
-| `C23141A6` | Bool | field_A |
-| `E99D9D07` | Bool | field_B |
+| `A7DF6480` | Bool | Start immediately |
+| `C23141A6` | Bool | Jump to start at end |
+| `E99D9D07` | Bool | Move backwards at end |
 | `24E071BC` | Bool | field_C |
 | `5500056C` | Bool | field_D |
 | `84EE70B1` | Bool | field_E |
