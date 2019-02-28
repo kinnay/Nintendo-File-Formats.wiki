@@ -396,9 +396,9 @@ This component describes the movement behavior of an actor.
 | `84EE70B1` | Bool | field_E |
 | `9878D30B` | Bool | field_F |
 | `B90B0615` | Bool | field_10 |
-| `024C807F` | [Property] | field_14 |
-| `ADB0BFA9` | [Property] | field_1C |
-| `5FFEF3FC` | [Property] | field_24 |
+| `024C807F` | [Property] | [IPositionSplineControl] |
+| `ADB0BFA9` | [Property] | [IPositionSplineControl] |
+| `5FFEF3FC` | [Property] | [IPositionSplineControl] |
 
 ## CCreatureGOC
 This component describes an enemy.
@@ -422,7 +422,7 @@ This component describes an enemy.
 ### SLdrCreature
 | Field | Type | Description |
 | --- | --- | --- |
-| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | Modules |
+| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | [IActorModuleData] |
 | `20ACF7A5` | Bool | field_C |
 
 ## CDynamicActorCollisionGOC
@@ -437,7 +437,7 @@ This component draws a static or animated model.
 ### SLdrRender
 | Field | Type | Description |
 | --- | --- | --- |
-| 0x948D7F67 | [Property] | Render method |
+| 0x948D7F67 | [Property] | [IRenderMethod] |
 | 0x2B1317A0 | [SLdrModelLightingData] | Lighting data |
 
 ## CPlayerGOC
@@ -727,6 +727,10 @@ This component draws a static or animated model.
 ## CProductionFrontEndProxyGOC
 
 [SLdrModelLightingData]: DKCTF-Ldr-Types#sldrmodellightingdata
+
+[IRenderMethod]: DKCTF-Properties#irendermethod
+[IActorModuleData]: DKCTF-Properties#iactormoduledata
+[IPositionSplineControl]: DKCTF-Properties#ipositionsplinecontrol
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
