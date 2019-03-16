@@ -1,4 +1,4 @@
-A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [ldr struct](DKCTF-Ldr-Types).
+A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [loader struct](DKCTF-Ldr-Types).
 
 | Table of Contents |
 | --- |
