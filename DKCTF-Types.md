@@ -1,12 +1,12 @@
 | Table of Contents | |
 | --- | --- |
-| [CFourCC](#cfourcc)                   | [CVector3f](#cvector3f) |
-| [CGuid](#cguid)                       | [CVector4i](#cvector4i) |
+| [CFourCC](#cfourcc)                   | [CVector3f](#cvector3f) | [List](#list) |
+| [CGuid](#cguid)                       | [CVector4i](#cvector4i) | [Map](#map) |
 | [CObjectId](#cobjectid)               | [CColor4f](#ccolor4f) |
 | [CObjectTag](#cobjecttag)             | [CAABox](#caabox) |
-| [CAssetHeader](#cassetheader)         | [rstl::string](#rstlstring) |
-| [CFormDescriptor](#cformdescriptor)   | [rstl::vector](#rstlvector) |
-| [CChunkDescriptor](#cchunkdescriptor) | [rstl::map](#rstlmap) |
+| [CAssetHeader](#cassetheader)         | [CMayaSpline](#cmayaspline) |
+| [CFormDescriptor](#cformdescriptor)   | [CString](#cstring) |
+| [CChunkDescriptor](#cchunkdescriptor) | [String](#string) |
 
 ## CFourCC
 | Type | Description |
@@ -29,8 +29,8 @@
 ## CObjectTag
 | Type | Description |
 | --- | --- |
-| Char[4] | Type |
-| [CGuid](#cguid) | Object id |
+| [CFourCC](#cfourcc) | Type |
+| [CObjectId](#cobjectid) | Object id |
 
 ## CAssetHeader
 | Type | Description |
@@ -86,18 +86,76 @@
 | [CVector3f](#cvector3f) | Low edge |
 | [CVector3f](#cvector3f) | High edge |
 
-## rstl::string
+## CMayaSpline
+| Type | Description |
+| --- | --- |
+| [List]&lt;[CMayaSplineKnot](#cmayasplineknot)&gt; | Knots |
+| Float | Minimum |
+| Float | Maximum |
+| [EInfinityType](#einfinitytype) | Pre infinity |
+| [EInfinityType](#einfinitytype) | Post infinity |
+| [EClampMode](#eclampmode) | Clamp mode |
+
+### EInfinityType
+This enum specifies how the spline behaves before the first knot and behind the last knot.
+
+| Value | Description |
+| --- | --- |
+| 0 | Constant |
+| 1 | Linear |
+| 2 | Cycle |
+| 3 | CycleRelative |
+| 4 | Oscillate |
+
+### EClampMode
+This enum specifies how the spline is clamped if it is not between the minimum and maximum values.
+
+| Value | Description |
+| --- | --- |
+| 0 | Don't clamp |
+| 1 | Standard clamp (force to minimum/maximum) |
+| 2 | Cyclic clamp (if it's too high, wrap around to minimum) |
+
+### CMayaSplineKnot
+| Type | Description |
+| --- | --- |
+| Float | Time |
+| Float | Value |
+| [ETangentType](#etangenttype) | Tangent type 1 |
+| [ETangentType](#etangenttype) | Tangent type 2 |
+| Float | field_C; *Only present if tangent type 1 is `Fixed`*. |
+| Float | field_10; *Only present if tangent type 1 is `Fixed`*. |
+| Float | field_14; *Only present if tangent type 2 is `Fixed`*. |
+| Float | field_18; *Only present if tangent type 2 is `Fixed`*. |
+
+#### ETangentType
+| Value | Description |
+| --- | --- |
+| 0 | Linear |
+| 1 | Flat |
+| 2 | Smooth |
+| 3 | Step |
+| 4 | Clamped |
+| 5 | Fixed |
+
+## CString
 | Type | Description |
 | --- | --- |
 | Char[] | Null-terminated string |
 
-## rstl::vector
+## String
+| Type | Description |
+| --- | --- |
+| Uint32 | Length |
+| Char[] | Data |
+
+## List
 | Type | Description |
 | --- | --- |
 | Uint32 | Number of entries |
 | | Entries |
 
-## rstl::map
+## Map
 | Type | Description |
 | --- | --- |
 | Uint16 | Number of key-value pairs |
