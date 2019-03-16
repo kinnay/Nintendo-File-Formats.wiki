@@ -24,7 +24,7 @@
 ### PRGP Chunk
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;[CScriptPerformanceGroup](#cscriptperformancegroup)&gt; | Performance groups. The number of entries is stored as Uint16 instead of Uint32. |
+| [List]&lt;[CScriptPerformanceGroup](#cscriptperformancegroup)&gt; | Performance groups. The number of entries is stored as Uint16 instead of Uint32. |
 
 #### CScriptPerformanceGroup
 | Type | Description |
@@ -33,12 +33,12 @@
 | Char[] | Name |
 | [CGuid] | Editor id |
 | Bool | Is active |
-| [rstl::vector]&lt;[CGuid]&gt; | Referenced layers. The number of entries is stored as Uint16 instead of Uint32. |
+| [List]&lt;[CGuid]&gt; | Referenced layers. The number of entries is stored as Uint16 instead of Uint32. |
 
 ### LGEN Chunk
 | Type | Description |
 | --- | --- |
-| [rstl::map]&lt;[CGuid], [CGuid]&gt; | Object map |
+| [Map]&lt;[CGuid], [CGuid]&gt; | Object map |
 
 ### LUNT Form
 | Type | Description |
@@ -50,20 +50,19 @@
 #### LUHD Chunk
 | Type | Description |
 | --- | --- |
-| Uint32 | Name length |
-| Char[] | Load unit name |
+| [String] | Load unit name |
 | [CGuid] | Load unit id |
 | Uint16 | Flags |
 
 #### LRES Chunk
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;[CObjectId]&gt; | Resource ids |
+| [List]&lt;[CObjectId]&gt; | Resource ids |
 
 #### LLYR Chunk
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;[CGuid]&gt; | Layer ids |
+| [List]&lt;[CGuid]&gt; | Layer ids |
 
 ## CScriptLayer
 | Type | Description |
@@ -75,11 +74,10 @@
 ### LHED Chunk
 | Type | Description |
 | --- | --- |
-| Uint32 | Name length |
-| Char[] | Script layer name |
+| [String] | Script layer name |
 | [CGuid] | Layer id |
 | Uint16 | Unknown |
-| [rstl::vector]&lt;[CGuid]&gt; | Load unit ids. The number of entries is stored as Uint16 instead of Uint32. |
+| [List]&lt;[CGuid]&gt; | Load unit ids. The number of entries is stored as Uint16 instead of Uint32. |
 | [CGuid] | Unknown |
 | Bool | Unknown |
 
@@ -89,7 +87,7 @@ These components can be spawned by a GeneratorGOC. This form is filled with GGOB
 | Type | Description |
 | --- | --- |
 | [CGuid] | Object id |
-| [rstl::vector]&lt;[CGameObjectComponent](#cgameobjectcomponent)&gt; | Components. The number of entries is stored as Uint16 instead of Uint32. |
+| [List]&lt;[CGameObjectComponent](#cgameobjectcomponent)&gt; | Components. The number of entries is stored as Uint16 instead of Uint32. |
 
 ### SRIP Form
 This form is filled with [CGameObjectComponent](#cgameobjectcomponent) chunks.
@@ -101,10 +99,9 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 | --- | --- |
 | Uint32 | [Component type hash](DKCTF-Script-Components) |
 | [CGuid] | Component id |
-| Uint32 | Name length |
-| Char[] | Component name |
-| [rstl::vector]&lt;[SConnection](#sconnection)&gt; | Connections. The number of entries is stored as Uint16 instead of Uint32. |
-| [rstl::vector]&lt;[SScriptLink](#sscriptlink)&gt; | Script links. The number of entries is stored as Uint16 instead of Uint32. |
+| [String] | Component name |
+| [List]&lt;[SConnection](#sconnection)&gt; | Connections. The number of entries is stored as Uint16 instead of Uint32. |
+| [List]&lt;[SScriptLink](#sscriptlink)&gt; | Script links. The number of entries is stored as Uint16 instead of Uint32. |
 | ... | [Component data](DKCTF-Script-Components) |
 
 #### SConnection
@@ -129,6 +126,7 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 [CFourCC]: DKCTF-Types#cfourcc
 [CObjectId]: DKCTF-Types#cobjectid
 [CGuid]: DKCTF-Types#cguid
-[rstl::vector]: DKCTF-Types#rstlvector
-[rstl::string]: DKCTF-Types#rstlstring
-[rstl::map]: DKCTF-Types#rstlmap
+[CString]: DKCTF-Types#cstring
+[String]: DKCTF-Types#string
+[List]: DKCTF-Types#list
+[Map]: DKCTF-Types#map
