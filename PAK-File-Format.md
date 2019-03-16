@@ -49,18 +49,18 @@ This chunk contains filenames. Most files in the archive are reference by object
 
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;[IResourceCollection::CNameTagEntry](#iresourcecollectioncnametagentry)&gt; | 
+| [List]&lt;[IResourceCollection::CNameTagEntry](#iresourcecollectioncnametagentry)&gt; | 
 
 #### IResourceCollection::CNameTagEntry
 | Type | Description |
 | --- | --- |
 | [CObjectTag] | Object tag |
-| [rstl::string] | Filename |
+| [CString] | Filename |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CFourCC]: DKCTF-Types#cfourcc
 [CObjectId]: DKCTF-Types#cobjectid
 [CObjectTag]: DKCTF-Types#cobjecttag
-[rstl::vector]: DKCTF-Types#rstlvector
-[rstl::string]: DKCTF-Types#rstlstring
+[List]: DKCTF-Types#list
+[CString]: DKCTF-Types#cstring
