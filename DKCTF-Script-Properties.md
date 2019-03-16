@@ -1,9 +1,3 @@
-| Table of Contents |
-| --- |
-| [Property Format](#property-format) |
-| [Interface Tables](#interface-tables) |
-| [Property Table](#property-table) |
-
 ### Property Format
 | Type | Description |
 | --- | --- |
@@ -11,7 +5,7 @@
 | Uint16 | Length |
 | ... | Data |
 
-Most properties have their data stored in a [loader struct](DKCTF-Script-Components#loader-struct).
+Most properties have their data stored in a [loader struct](DKCTF-Ldr-Types).
 
 ### Interface Tables
 Every property inherits an abstract interface class.
@@ -479,39 +473,8 @@ Every property inherits an abstract interface class.
 ## CRenderStaticModel
 | Type | Description |
 | --- | --- |
-| [SLdrRenderStaticModel](#sldrrenderstaticmodel) | Loader struct |
+| [SLdrRenderStaticModel](DKCTF-Ldr-Types-(Q-Z)#sldrrenderstaticmodel) | Loader struct |
 | NBakedLighting::SDIMScriptData | DIM script data |
-
-### SLdrRenderStaticModel
-| Field | Type | Description |
-| --- | --- | --- |
-| `E8BDC12B` | [CObjectId] | [CMDL](DKCTF-Model-Files) file id |
-| `FE69F600` | [rstl::vector]&lt;SLdrMaterialDataOverride&gt; | field_10 |
-| `BA315753` | SLdrDepthBiasOverride | field_1C |
-| `C88CFE7C` | [SLdrRenderStaticModelFlags](#sldrrenderstaticmodelflags) | field_20 |
-| `7721158B` | SLdrRenderStaticModelSort | field_28 |
-
-### SLdrRenderStaticModelFlags
-| Field | Type | Description |
-| --- | --- | --- |
-| `903A5083` | Bool | field_0 |
-| `077F0C20` | Bool | field_1 |
-| `5002B79B` | Bool | field_2 |
-| `890498CC` | Bool | field_3 |
-| `8A444676` | Bool | field_4 |
-
-### SLdrRenderStaticModelSort
-| Field | Type | Description |
-| --- | --- | --- |
-| `E3E7FFC0` | Uint32 | [enum_10017e0c](#enum_10017e0c) |
-| `9F0195E0` | Float | field_4 |
-
-#### enum_10017e0c
-| Hash | Value |
-| --- | --- |
-| `1D5F7C20` | 0 |
-| `266701CD` | 1 |
-| `CFFA68C3` | 2 |
 
 ## COffsetPositionBehaviorData
 
