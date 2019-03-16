@@ -13,7 +13,7 @@ Every field is stored as follows:
 | Uint16 | Data size |
 | ... | Data |
 
-This wiki page is split up into multiple pages:
+This wiki page is split up into multiple subpages:
 
 | Page |
 | --- |
