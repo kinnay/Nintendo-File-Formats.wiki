@@ -1,4 +1,4 @@
-A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [loader struct](#loader-struct).
+A level consists of components, each of which belongs to an entity (CEntityGOC). Most components have their attributes stored in a [ldr struct](DKCTF-Ldr-Types).
 
 | Table of Contents |
 | --- |
@@ -283,50 +283,19 @@ This component draws a world model.
 
 | Type | Description |
 | --- | --- |
-| [SLdrRenderWorld](#sldrrenderworld) | Info |
+| [SLdrRenderWorld](DKCTF-Ldr-Types-(Q-Z)#sldrrenderworld) | Info |
 | NBakedLighting::SDIMScriptData | DIM script data |
-
-### SLdrRenderWorld
-| Field | Type | Description |
-| --- | --- | --- |
-| `9339AFEE` | [CObjectId] | [WMDL](DKCTF-Model-Files) file id |
-| `1A3BC4DB` | [SLdrModelLightingData] | Lighting data |
-| `A1DCE201` | [SLdrRenderWorldFlags](#sldrrenderworldflags) | Flags |
-
-### SLdrRenderWorldFlags
-| Field | Type | Description |
-| --- | --- | --- |
-| `EDB6D296` | Bool | field_0 |
-| `7602A14A` | Bool | field_1 |
 
 ## CActorCollisionGOC
 This component controls actor collisions.
 
 | Type | Description |
 | --- | --- |
-| [SLdrActorCollision](#sldractorcollision) | Info |
+| [SLdrActorCollision](DKCTF-Ldr-Types-(A-C)#sldractorcollision) | Info |
 
 | Link ID | Description |
 | --- | --- |
 | `IL00` | [ITouchableGOC](#itouchablegoc) |
-
-### SLdrActorCollision
-The collision box can be specified in several ways:
-* A DLCN file (if the DLCN file id is non-zero)
-* The AA box given by the size and offset vectors (if their volume is at least 0.000001)
-* The size of the model in the first [CRenderGOC](#crendergoc) linked to the entity of this component (in other cases)
-
-| Field | Type | Description |
-| --- | --- | --- |
-| `0BE9C304` | Bool | field_0 |
-| `CD4203BE` | Bool | field_1 |
-| `688CEE18` | Bool | field_2 |
-| `EF21A029` | Bool | field_3 |
-| `FB4FCB5B` | [CObjectId] | DCLN file id |
-| `53378048` | SLdrMaterialType | field_14 |
-| `E1795FAA` | [CVector3f] | Size |
-| `B59D9A19` | [CVector3f] | Offset |
-| `EFC31F5B` | SLdrPlatformRiderPhysicsOptions | field_30 |
 
 ## CLightStaticGOC
 
@@ -375,36 +344,18 @@ This component describes the movement behavior of an actor.
 
 | Type | Description |
 | --- | --- |
-| [SLdrSplineMotion](#sldrsplinemotion) | Info |
+| [SLdrSplineMotion](DKCTF-Ldr-Types-(Q-Z)#sldrsplinemotion) | Info |
 
 | Link ID | Description |
 | --- | --- |
 | `IL00` | [CPathControlGOC](#cpathcontrolgoc) |
-
-### SLdrSplineMotion
-| Field | Type | Description |
-| --- | --- | --- |
-| `5E36053E` | Float | Maximum time |
-| `DEDC25FB` | Float | Initial time |
-| `6107788C` | Bool | field_8 |
-| `A7DF6480` | Bool | Start immediately |
-| `C23141A6` | Bool | Jump to start at end |
-| `E99D9D07` | Bool | Move backwards at end |
-| `24E071BC` | Bool | field_C |
-| `5500056C` | Bool | field_D |
-| `84EE70B1` | Bool | field_E |
-| `9878D30B` | Bool | field_F |
-| `B90B0615` | Bool | field_10 |
-| `024C807F` | [Property] | [IPositionSplineControl] (position) |
-| `ADB0BFA9` | [Property] | [IPositionSplineControl] (rotation) |
-| `5FFEF3FC` | [Property] | [IPositionSplineControl] (scale) |
 
 ## CCreatureGOC
 This component describes an enemy.
 
 | Type | Description |
 | --- | --- |
-| [SLdrCreature](#sldrcreature) | Info |
+| [SLdrCreature](DKCTF-Ldr-Types-(A-C)#sldrcreature) | Info |
 
 | Link ID | Description |
 | --- | --- |
@@ -418,12 +369,6 @@ This component describes an enemy.
 | `IL16` | [CSwimmerGOC](#cswimmergoc) |
 | `IL18` | [CAdapterManagerGOC](#cadaptermanagergoc) |
 
-### SLdrCreature
-| Field | Type | Description |
-| --- | --- | --- |
-| `EA11A0B7` | [rstl::vector]&lt;[Property]&gt; | [IActorModuleData] |
-| `20ACF7A5` | Bool | field_C |
-
 ## CDynamicActorCollisionGOC
 
 ## CRenderGOC
@@ -431,13 +376,7 @@ This component draws a static or animated model.
 
 | Type | Description |
 | --- | --- |
-| [SLdrRender](#sldrrender) | Info |
-
-### SLdrRender
-| Field | Type | Description |
-| --- | --- | --- |
-| 0x948D7F67 | [Property] | [IRenderMethod] |
-| 0x2B1317A0 | [SLdrModelLightingData] | Lighting data |
+| [SLdrRender](DKCTF-Ldr-Types-(Q-Z)#sldrrender) | Info |
 
 ## CPlayerGOC
 
@@ -724,8 +663,6 @@ This component draws a static or animated model.
 ## CHUDFadeDetectorGOC
 
 ## CProductionFrontEndProxyGOC
-
-[SLdrModelLightingData]: DKCTF-Ldr-Types#sldrmodellightingdata
 
 [IRenderMethod]: DKCTF-Script-Properties#irendermethod
 [IActorModuleData]: DKCTF-Script-Properties#iactormoduledata
