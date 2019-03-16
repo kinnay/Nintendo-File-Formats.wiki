@@ -1,4 +1,4 @@
-These types are stored in the following way:
+The code that parses these structs was probably automatically generated from a C++ header or something similar. Unfortunately, only the CRC32 hash of each field name is stored in the file, and there's no real way to infer the name of a field from its hash. Not all fields of a struct must be stored in the file: if a field is not present a default value is used.
 
 | Type | Description |
 | --- | --- |
@@ -12,8 +12,6 @@ Every field is stored as follows:
 | Uint32 | Name hash |
 | Uint16 | Data size |
 | ... | Data |
-
-The code that parses these structs was probably automatically generated from a C++ header or something similar. Unfortunately, only the CRC32 hash of each field name is stored in the file, and there's no real way to infer the name of a field from its hash. Not all fields of a struct must be stored in the file: if a field is not present a default value is used.
 
 ## SLdrModelLightingData
 | Field | Type | Description |
