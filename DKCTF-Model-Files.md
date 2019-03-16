@@ -31,8 +31,8 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | Uint8 | Unknown |
 | [CRenderOctree](#crenderoctree) | Render octree |
-| [rstl::vector]&lt;[CAABox]&gt; | AA box list |
-| [rstl::vector]&lt;float&gt; | Unknown |
+| [List]&lt;[CAABox]&gt; | AA box list |
+| [List]&lt;float&gt; | Unknown |
 
 ### CRenderOctree
 | Type | Description |
@@ -43,19 +43,19 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | field_4 |
 | Uint32 | field_8 |
 | [CAABox] | field_C |
-| [rstl::vector]&lt;Uint32&gt; | field_28 |
-| [rstl::vector]&lt;Uint32&gt; | field_34 |
-| [rstl::vector]&lt;Uint8&gt; | field_40 |
-| [rstl::vector]&lt;[CAABox]&gt; | field_4C |
+| [List]&lt;Uint32&gt; | field_28 |
+| [List]&lt;Uint32&gt; | field_34 |
+| [List]&lt;Uint8&gt; | field_40 |
+| [List]&lt;[CAABox]&gt; | field_4C |
 
 ## Model Chunks
 | Type | Description |
 | --- | --- |
 | [CChunkDescriptor] | HEAD chunk ([NModelFormat::SModelHeader](#nmodelformatsmodelheader)) |
-| [CChunkDescriptor] | MTRL chunk ([rstl::vector]&lt;[CMaterialCache::SData](#cmaterialcachesdata)) |
-| [CChunkDescriptor] | MESH chunk ([rstl::vector]&lt;[CRenderMesh](#crendermesh)&gt;) |
-| [CChunkDescriptor] | VBUF chunk ([rstl::vector]&lt;[CGraphicsVertexBufferToken](#cgraphicsvertexbuffertoken)&gt;) |
-| [CChunkDescriptor] | IBUF chunk ([rstl::vector]&lt;[CGraphicsIndexBufferToken](#cgraphicsindexbuffertoken)&gt;) |
+| [CChunkDescriptor] | MTRL chunk ([List]&lt;[CMaterialCache::SData](#cmaterialcachesdata)) |
+| [CChunkDescriptor] | MESH chunk ([List]&lt;[CRenderMesh](#crendermesh)&gt;) |
+| [CChunkDescriptor] | VBUF chunk ([List]&lt;[CGraphicsVertexBufferToken](#cgraphicsvertexbuffertoken)&gt;) |
+| [CChunkDescriptor] | IBUF chunk ([List]&lt;[CGraphicsIndexBufferToken](#cgraphicsindexbuffertoken)&gt;) |
 | [CChunkDescriptor] | GPU chunk. This chunk contains the actual vertex and index buffers. |
 
 ### NModelFormat::SModelHeader
@@ -67,7 +67,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Uint32 | Number of 1-bit meshes |
 | Uint32 | Number of additive meshes |
 | [CAABox] | AA box |
-| [rstl::vector]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
+| [List]&lt;[CModelDataSource](#cmodeldatasource)&gt; | Data sources |
 
 #### CModelDataSource
 | Type | Description |
@@ -85,11 +85,11 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ### CMaterialCache::SData
 | Type | Description |
 | --- | --- |
-| [rstl::string] | Name |
+| [CString] | Name |
 | [CObjectId] | Material file id |
 | [CFourCC] | [Material type](#material-type) |
 | Uint32 | Flags |
-| [rstl::vector]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
+| [List]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
 
 #### Material Type
 | Type | Description |
@@ -255,7 +255,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | Uint32 | Unknown |
-| [rstl::vector]&lt;[SVertexDataComponent](#svertexdatacomponent)&gt; | Components |
+| [List]&lt;[SVertexDataComponent](#svertexdatacomponent)&gt; | Components |
 
 #### SVertexDataComponent
 | Type | Description |
@@ -353,9 +353,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | Uint32 | Unknown (always 4?) |
 | Uint32 | Size of model file without GPU chunk |
-| [rstl::vector]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | Buffer info |
-| [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Vertex buffers |
-| [rstl::vector]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Index buffers |
+| [List]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | Buffer info |
+| [List]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Vertex buffers |
+| [List]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Index buffers |
 
 ### NModelFormat::SReadBufferInfo
 | Type | Description |
@@ -378,5 +378,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 [CObjectId]: DKCTF-Types#cobjectid
 [CVector4i]: DKCTF-Types#cvector4i
 [CColor4f]: DKCTF-Types#ccolor4f
-[rstl::vector]: DKCTF-Types#rstlvector
-[rstl::string]: DKCTF-Types#rstlstring
+[CString]: DKCTF-Types#cstring
+[String]: DKCTF-Types#string
+[List]: DKCTF-Types#list
+[Map]: DKCTF-Types#map
