@@ -7,15 +7,15 @@
 | --- | --- |
 | [CAssetHeader] | Asset header |
 | [NCharacter::SInfo](#ncharactersinfo) | Character info |
-| [rstl::string] | Name |
+| [CString] | Name |
 | [CObjectId] | Skeleton file id |
-| [rstl::vector]&lt;[CCharacterModelSet](#ccharactermodelset)&gt; | Character model sets |
-| [rstl::vector]&lt;[CAnimationInfo](#canimationinfo)&gt; | Animation infos |
+| [List]&lt;[CCharacterModelSet](#ccharactermodelset)&gt; | Character model sets |
+| [List]&lt;[CAnimationInfo](#canimationinfo)&gt; | Animation infos |
 | [CAnimationIdMap](#canimationidmap) | *Only present if `flags & 0x2000`* |
 | CTransitionInfo | *Only present if `flags & 0x8000`* |
-| [rstl::vector]&lt;CCharacterTransformBits&gt; | *Only present if `flags & 0x4000`* |
-| [rstl::vector]&lt;Int32&gt; | field_4C |
-| [rstl::vector]&lt;CSkelJointSet&gt; | Skel joint sets |
+| [List]&lt;CCharacterTransformBits&gt; | *Only present if `flags & 0x4000`* |
+| [List]&lt;Int32&gt; | field_4C |
+| [List]&lt;CSkelJointSet&gt; | Skel joint sets |
 | CAnimEffectResSetInfo | *Only present if `flags & 0x1000`* |
 | CAnimEventData | *Only present if `flags & 0x800`* |
 | CAnimStateData | *Only present if `flags & 0x400`* |
@@ -51,14 +51,14 @@
 ### CCharacterModelSet
 | Type | Description |
 | --- | --- |
-| [rstl::string] | Name |
+| [CString] | Name |
 | [CObjectId] | [Skinned model](DKCTF-Model-Files) file id |
 | [CAABox] | AA box |
 
 ### CAnimationInfo
 | Type | Description |
 | --- | --- |
-| [rstl::string] | Name |
+| [CString] | Name |
 | [CObjectId] | File id |
 | Uint32 | field_1C |
 | Uint32 | field_20 |
@@ -70,7 +70,7 @@
 ### CAnimationIdMap
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;Int32&gt; | Hash nodes |
+| [List]&lt;Int32&gt; | Hash nodes |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
@@ -79,6 +79,6 @@
 [CObjectId]: DKCTF-Types#cobjectid
 [CGuid]: DKCTF-Types#cguid
 [CAABox]: DKCTF-Types#caabox
-[rstl::vector]: DKCTF-Types#rstlvector
-[rstl::string]: DKCTF-Types#rstlstring
-[rstl::map]: DKCTF-Types#rstlmap
+[List]: DKCTF-Types#list
+[CString]: DKCTF-Types#cstring
+[Map]: DKCTF-Types#map
