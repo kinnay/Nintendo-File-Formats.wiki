@@ -13,7 +13,7 @@ Every field is stored as follows:
 | Uint16 | Data size |
 | ... | Data |
 
-Because github shows an error when a page takes too long to render, this page is split up into multiple pages:
+This wiki page is split up into multiple pages:
 
 | Page |
 | --- |
