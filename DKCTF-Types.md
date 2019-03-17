@@ -1,12 +1,12 @@
-| Table of Contents | |
-| --- | --- |
-| [CFourCC](#cfourcc)                   | [CVector3f](#cvector3f) | [List](#list) |
-| [CGuid](#cguid)                       | [CVector4i](#cvector4i) | [Map](#map) |
-| [CObjectId](#cobjectid)               | [CColor4f](#ccolor4f) |
-| [CObjectTag](#cobjecttag)             | [CAABox](#caabox) |
-| [CAssetHeader](#cassetheader)         | [CMayaSpline](#cmayaspline) |
-| [CFormDescriptor](#cformdescriptor)   | [CString](#cstring) |
-| [CChunkDescriptor](#cchunkdescriptor) | [String](#string) |
+| Table of Contents | | |
+| --- | --- | --- |
+| [CFourCC](#cfourcc)                   | [CVector3f](#cvector3f) | [String](#string) |
+| [CGuid](#cguid)                       | [CVector4i](#cvector4i) | [CString](#cstring) |
+| [CObjectId](#cobjectid)               | [CColor4f](#ccolor4f) | [List](#list) |
+| [CObjectTag](#cobjecttag)             | [CAABox](#caabox) | [List16](#list16) |
+| [CAssetHeader](#cassetheader)         | [CMayaSpline](#cmayaspline) | [Map](#map) |
+| [CFormDescriptor](#cformdescriptor)   | | |
+| [CChunkDescriptor](#cchunkdescriptor) | | |
 
 ## CFourCC
 | Type | Description |
@@ -138,21 +138,27 @@ This enum specifies how the spline is clamped if it is not between the minimum a
 | 4 | Clamped |
 | 5 | Fixed |
 
-## CString
-| Type | Description |
-| --- | --- |
-| Char[] | Null-terminated string |
-
 ## String
 | Type | Description |
 | --- | --- |
 | Uint32 | Length |
 | Char[] | Data |
 
+## CString
+| Type | Description |
+| --- | --- |
+| Char[] | Null-terminated string |
+
 ## List
 | Type | Description |
 | --- | --- |
 | Uint32 | Number of entries |
+| | Entries |
+
+## List16
+| Type | Description |
+| --- | --- |
+| Uint16 | Number of entries |
 | | Entries |
 
 ## Map
