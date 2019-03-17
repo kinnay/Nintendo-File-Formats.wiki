@@ -15,7 +15,7 @@ The data in this form is zlib compressed.
 | Type | Description |
 | --- | --- |
 | [CFourCC] | Material type |
-| [rstl::vector]&lt;[NMaterialFormat::SMaterialPermutation](#nmaterialformatsmaterialpermutation)&gt; | Permutation list |
+| [List]&lt;[NMaterialFormat::SMaterialPermutation](#nmaterialformatsmaterialpermutation)&gt; | Permutation list |
 
 ### NMaterialFormat::SMaterialPermutation
 | Type | Description |
@@ -33,16 +33,16 @@ The data in this form is zlib compressed.
 | --- | --- |
 | Uint32 | Flags<br>`0x1`: toc present |
 | Uint32 | Unknown. *Only present if `flags & 1`.* |
-| [rstl::vector]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. *Only present if `flags & 1`.* |
-| [rstl::vector]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. *Only present if `flags & 1`.* |
-| [rstl::vector]&lt;[CShaderPart](#cshaderpart)&gt; | Shader parts |
-| [rstl::vector]&lt;[NMaterialArchive::SMaterialImportDesc](#nmaterialarchivesmaterialimportdesc)&gt; | Material import descs |
+| [List]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. *Only present if `flags & 1`.* |
+| [List]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. *Only present if `flags & 1`.* |
+| [List]&lt;[CShaderPart](#cshaderpart)&gt; | Shader parts |
+| [List]&lt;[NMaterialArchive::SMaterialImportDesc](#nmaterialarchivesmaterialimportdesc)&gt; | Material import descs |
 
 ### CShaderPart
 | Type | Description |
 | --- | --- |
 | Bool | State |
-| [rstl::string] | Name |
+| [CString] | Name |
 | Uint32 | Data size |
 | | Data |
 
@@ -51,7 +51,7 @@ The data in this form is zlib compressed.
 | --- | --- |
 | [CFourCC] | Type |
 | Uint16 | field_4 |
-| [rstl::vector]&lt;NMaterialArchive::SShaderImportDesc&gt; | Shader import descs |
+| [List]&lt;NMaterialArchive::SShaderImportDesc&gt; | Shader import descs |
 
 ### NMaterialArchive::SShaderImportDesc
 | Type | Description |
@@ -62,12 +62,12 @@ The data in this form is zlib compressed.
 | Uint32 | Shader part index 3 |
 | Uint32 | field_14 |
 | [CShaderDefines](#cshaderdefines) | Shader defines |
-| [rstl::vector]&lt;Uint8&gt; | Uniform data |
+| [List]&lt;Uint8&gt; | Uniform data |
 
 #### CShaderDefines
 | Type | Description |
 | --- | --- |
-| [rstl::vector]&lt;[rstl::string]&gt; | Strings |
+| [List]&lt;[CString]&gt; | Strings |
 | Uint32 | field_14 |
 
 ## NMaterialFormat::SMetaData
@@ -82,5 +82,5 @@ The data in this form is zlib compressed.
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
 [CFourCC]: DKCTF-Types#cfourcc
-[rstl::vector]: DKCTF-Types#rstlvector
-[rstl::string]: DKCTF-Types#rstlstring
+[List]: DKCTF-Types#list
+[CString]: DKCTF-Types#cstring
