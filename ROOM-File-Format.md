@@ -24,7 +24,7 @@
 ### PRGP Chunk
 | Type | Description |
 | --- | --- |
-| [List]&lt;[CScriptPerformanceGroup](#cscriptperformancegroup)&gt; | Performance groups. The number of entries is stored as Uint16 instead of Uint32. |
+| [List16]&lt;[CScriptPerformanceGroup](#cscriptperformancegroup)&gt; | Performance groups |
 
 #### CScriptPerformanceGroup
 | Type | Description |
@@ -33,7 +33,7 @@
 | Char[] | Name |
 | [CGuid] | Editor id |
 | Bool | Is active |
-| [List]&lt;[CGuid]&gt; | Referenced layers. The number of entries is stored as Uint16 instead of Uint32. |
+| [List16]&lt;[CGuid]&gt; | Referenced layers |
 
 ### LGEN Chunk
 | Type | Description |
@@ -77,7 +77,7 @@
 | [String] | Script layer name |
 | [CGuid] | Layer id |
 | Uint16 | Unknown |
-| [List]&lt;[CGuid]&gt; | Load unit ids. The number of entries is stored as Uint16 instead of Uint32. |
+| [List16]&lt;[CGuid]&gt; | Load unit ids |
 | [CGuid] | Unknown |
 | Bool | Unknown |
 
@@ -87,7 +87,7 @@ These components can be spawned by a GeneratorGOC. This form is filled with GGOB
 | Type | Description |
 | --- | --- |
 | [CGuid] | Object id |
-| [List]&lt;[CGameObjectComponent](#cgameobjectcomponent)&gt; | Components. The number of entries is stored as Uint16 instead of Uint32. |
+| [List16]&lt;[CGameObjectComponent](#cgameobjectcomponent)&gt; | Components |
 
 ### SRIP Form
 This form is filled with [CGameObjectComponent](#cgameobjectcomponent) chunks.
@@ -100,8 +100,8 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 | Uint32 | [Component type hash](DKCTF-Script-Components) |
 | [CGuid] | Component id |
 | [String] | Component name |
-| [List]&lt;[SConnection](#sconnection)&gt; | Connections. The number of entries is stored as Uint16 instead of Uint32. |
-| [List]&lt;[SScriptLink](#sscriptlink)&gt; | Script links. The number of entries is stored as Uint16 instead of Uint32. |
+| [List16]&lt;[SConnection](#sconnection)&gt; | Connections |
+| [List16]&lt;[SScriptLink](#sscriptlink)&gt; | Script links |
 | ... | [Component data](DKCTF-Script-Components) |
 
 #### SConnection
@@ -129,4 +129,5 @@ A CGameObjectComponent is stored as a COMP chunk with the following content:
 [CString]: DKCTF-Types#cstring
 [String]: DKCTF-Types#string
 [List]: DKCTF-Types#list
+[List16]: DKCTF-Types#list16
 [Map]: DKCTF-Types#map
