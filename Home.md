@@ -19,3 +19,4 @@
 * [CHAR files (characters)](CHAR-File-Format)
 * [TXTR files (textures)](TXTR-File-Format)
 * [MTRL files (materials)](MTRL-File-Format)
+* [LDTA files (loose data)](LDTA-File-Format)
