@@ -11,7 +11,7 @@ A BFSAR file is an archive with all kinds of sound-related files.
 ## String Block
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Idenifier ("STRG") |
+| 0x0 | 4 | Identifier ("STRG") |
 | 0x4 | 4 | Block size |
 | 0x8 | 8 | [String table](#string-table) [reference] (0x2400) |
 | 0x10 | 8 | [Search tree](#string-search-tree) [reference] (0x2401) |
@@ -50,7 +50,7 @@ This is a binary search tree to efficiently find strings in the table.
 ## Info Block
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Idenifier ("INFO") |
+| 0x0 | 4 | Identifier ("INFO") |
 | 0x4 | 4 | Block size |
 | 0x8 | 8 | [Reference] to [sound info](#sound-info) [reference table](#info-reference-table) (0x2100) |
 | 0x10 | 8 | [Reference] to sound group info [reference table](#info-reference-table) (0x2104) |
@@ -180,7 +180,7 @@ This block contains the actual subfiles of the BFSAR file. All files are aligned
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Idenifier ("FILE") |
+| 0x0 | 4 | Identifier ("FILE") |
 | 0x4 | 4 | Block size |
 | 0x8 | | Files |
 
