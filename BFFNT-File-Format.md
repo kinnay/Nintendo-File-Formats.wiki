@@ -3,7 +3,7 @@ A BFFNT file contains a font.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("FFNT") |
-| 0x4 | 2 | Endianness |
+| 0x4 | 2 | Endianness (0xFEFF) |
 | 0x6 | 2 | Header size (0x14) |
 | 0x8 | 4 | Version number |
 | 0xC | 4 | Filesize |
