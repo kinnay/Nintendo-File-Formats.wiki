@@ -32,3 +32,20 @@ Offsets to sections within a block often have a type id as well, but in this cas
 | 0x0 | 2 | Type id |
 | 0x2 | 2 | Padding |
 | 0x4 | 4 | Offset, relative to start of block |
+
+## Item ID
+Files are often referenced by 'item id'. An item id consists of both file type and file index. The file index is an index into the reference table of the corresponding file type in the [INFO block](BFSAR-File-Format#info-block) of the [BFSAR file](BFSAR-File-Format).
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | File type |
+| 0x1 | 3 | File index |
+
+| File type | Description |
+| --- | --- |
+| 1 | Sound (SE/WSD/STRM) |
+| 2 | Sound group (WSDSET/SEQSET) |
+| 3 | Bank (BANK) |
+| 4 | Player (PLAYER) |
+| 5 | Wave archive (WAR) |
+| 6 | Group (GROUP) |
