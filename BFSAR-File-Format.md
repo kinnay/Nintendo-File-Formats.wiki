@@ -53,13 +53,13 @@ This is a binary search tree to efficiently find strings in the table.
 | 0x0 | 4 | Identifier ("INFO") |
 | 0x4 | 4 | Block size |
 | 0x8 | 8 | [Reference] to [sound info](#sound-info) [reference table](#info-reference-table) (0x2100) |
-| 0x10 | 8 | [Reference] to sound group info [reference table](#info-reference-table) (0x2104) |
+| 0x10 | 8 | [Reference] to [sound group info](#sound-group-info) [reference table](#info-reference-table) (0x2104) |
 | 0x18 | 8 | [Reference] to bank info [reference table](#info-reference-table) (0x2101) |
 | 0x20 | 8 | [Reference] to wave archive info [reference table](#info-reference-table) (0x2103) |
 | 0x28 | 8 | [Reference] to group info [reference table](#info-reference-table) (0x2105) |
 | 0x30 | 8 | [Reference] to player info [reference table](#info-reference-table) (0x2102) |
 | 0x38 | 8 | [Reference] to [file info](#file-info) [reference table](#info-reference-table) (0x2106) |
-| 0x40 | 8 | [Reference] to sound archive player info (0x220B) |
+| 0x40 | 8 | [Reference] to [sound archive player info](#sound-archive-player-info) (0x220B) |
 
 ### Info Reference Table
 | Offset | Size | Description |
@@ -70,7 +70,7 @@ This is a binary search tree to efficiently find strings in the table.
 | Info type | Reference id |
 | --- | --- |
 | [Sound info](#sound-info) | 0x2200 |
-| Sound group info | 0x2204 |
+| [Sound group info](#sound-group-info) | 0x2204 |
 | Bank info | 0x2206 |
 | Wave archive info | 0x2207 |
 | Group info | 0x2208 |
@@ -94,7 +94,7 @@ Every optional field takes up exactly 4 bytes (if present). The user param field
 
 | Flag | Description |
 | --- | --- |
-| 0x1 | String table index (name) |
+| 0x1 | [String table](#string-block) index (name) |
 | 0x2 | 0x0000XXYY: XX = pan curve, YY = pan mode |
 | 0x4 | 0x0000XXYY: XX = actor player id, YY = player priority |
 | 0x100 | Offset to 3D info |
@@ -159,7 +159,26 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x0 | 4 | Number of entries |
 | 0x4 | | Bank [item ids] |
 
+### Sound Group Info
+This structure describes a set of sound files.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | [Item id] of first sound |
+| 0x4 | 4 | [Item id] of last sound |
+| 0x8 | 8 | Unknown [reference] |
+| 0x10 | 8 | Unknown [reference] |
+| 0x18 | 4 | Flags. This field specifies which of the following fields is present. |
+
+Every optional field takes up exactly 4 bytes (if present).
+
+| Flag | Description |
+| --- | --- |
+| 0x1 | [String table](#string-block) index (name) |
+
 ### File Info
+This structure describes a single file. A file can be stored either internally (in the [file block](#file-block)) or in an external file.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 8 | [Reference] to [internal file info](#internal-file-info) (0x220C), or [external file info](#external-file-info) (0x220D) |
@@ -174,6 +193,20 @@ Every optional field takes up exactly 4 bytes (if present).
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | | Null-terminated filename string |
+
+### Sound Archive Player Info
+This structure defines certain limits that can be used determine how much memory to allocate.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Unknown |
+| 0x2 | 2 | Unknown |
+| 0x4 | 2 | Unknown |
+| 0x6 | 2 | Unknown |
+| 0x8 | 2 | Unknown |
+| 0xA | 2 | Unknown |
+| 0xC | 2 | Unknown |
+| 0xE | 2 | Unknown |
 
 ## File Block
 This block contains the actual subfiles of the BFSAR file. All files are aligned to 32 bytes.
