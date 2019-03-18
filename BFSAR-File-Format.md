@@ -54,10 +54,10 @@ This is a binary search tree to efficiently find strings in the table.
 | 0x4 | 4 | Block size |
 | 0x8 | 8 | [Reference] to [sound info](#sound-info) [reference table](#info-reference-table) (0x2100) |
 | 0x10 | 8 | [Reference] to [sound group info](#sound-group-info) [reference table](#info-reference-table) (0x2104) |
-| 0x18 | 8 | [Reference] to bank info [reference table](#info-reference-table) (0x2101) |
-| 0x20 | 8 | [Reference] to wave archive info [reference table](#info-reference-table) (0x2103) |
-| 0x28 | 8 | [Reference] to group info [reference table](#info-reference-table) (0x2105) |
-| 0x30 | 8 | [Reference] to player info [reference table](#info-reference-table) (0x2102) |
+| 0x18 | 8 | [Reference] to [bank info](#bank-info) [reference table](#info-reference-table) (0x2101) |
+| 0x20 | 8 | [Reference] to [wave archive info](#wave-archive-info) [reference table](#info-reference-table) (0x2103) |
+| 0x28 | 8 | [Reference] to [group info](#group-info) [reference table](#info-reference-table) (0x2105) |
+| 0x30 | 8 | [Reference] to [player info](#player-info) [reference table](#info-reference-table) (0x2102) |
 | 0x38 | 8 | [Reference] to [file info](#file-info) [reference table](#info-reference-table) (0x2106) |
 | 0x40 | 8 | [Reference] to [sound archive player info](#sound-archive-player-info) (0x220B) |
 
@@ -71,18 +71,18 @@ This is a binary search tree to efficiently find strings in the table.
 | --- | --- |
 | [Sound info](#sound-info) | 0x2200 |
 | [Sound group info](#sound-group-info) | 0x2204 |
-| Bank info | 0x2206 |
-| Wave archive info | 0x2207 |
-| Group info | 0x2208 |
-| Player info | 0x2209 |
+| [Bank info](#bank-info) | 0x2206 |
+| [Wave archive info](#wave-archive-info) | 0x2207 |
+| [Group info](#group-info) | 0x2208 |
+| [Player info](#player-info) | 0x2209 |
 | [File info](#file-info) | 0x220A |
 
 ### Sound Info
-This structure describes sound files (STRM/WSD/SE).
+This structure describes a sound file (STRM/WSD/SE).
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | File info table index |
+| 0x0 | 4 | File index |
 | 0x4 | 4 | Player [item id] |
 | 0x8 | 1 | Initial volume |
 | 0x9 | 1 | Remote filter |
@@ -176,6 +176,73 @@ Every optional field takes up exactly 4 bytes (if present).
 | --- | --- |
 | 0x1 | [String table](#string-block) index (name) |
 
+### Bank Info
+This structure describes a bank file.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | File index |
+| 0x4 | 8 | [Reference] to [wave archive table](#wave-archive-table) (0x0100) |
+| 0xC | 4 | Flags. This field specifies which of the following fields is present. |
+
+Every optional field takes up exactly 4 bytes (if present).
+
+| Flag | Description |
+| --- | --- |
+| 0x1 | [String table](#string-block) index (name) |
+
+#### Wave Archive Table
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of entries |
+| 0x4 | | Wave archive [item ids] |
+
+### Wave Archive Info
+This structure describes a wave archive file.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | File index |
+| 0x4 | 1 | Unknown |
+| 0x5 | 3 | Padding |
+| 0x8 | 4 | Flags. This field specifies which of the following fields is present. |
+
+Every optional field takes up exactly 4 bytes (if present).
+
+| Flag | Description |
+| --- | --- |
+| 0x1 | [String table](#string-block) index (name) |
+| 0x2 | Number of wave files |
+
+### Group Info
+This structure describes a group file.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | File index |
+| 0x4 | 4 | Flags. This field specifies which of the following fields is present. |
+
+Every optional field takes up exactly 4 bytes (if present).
+
+| Flag | Description |
+| --- | --- |
+| 0x1 | [String table](#string-block) index (name) |
+
+### Player Info
+This structure describes a sound player.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Playable sound limit |
+| 0x4 | 4 | Flags. This field specifies which of the following fields is present. |
+
+Every optional field takes up exactly 4 bytes (if present).
+
+| Flag | Description |
+| --- | --- |
+| 0x1 | [String table](#string-block) index (name) |
+| 0x2 | Player heap size |
+
 ### File Info
 This structure describes a single file. A file can be stored either internally (in the [file block](#file-block)) or in an external file.
 
@@ -195,7 +262,7 @@ This structure describes a single file. A file can be stored either internally (
 | 0x0 | | Null-terminated filename string |
 
 ### Sound Archive Player Info
-This structure defines certain limits that can be used determine how much memory to allocate.
+This structure defines certain limits that are used to determine how much memory should be allocated.
 
 | Offset | Size | Description |
 | --- | --- | --- |
