@@ -97,12 +97,20 @@ Every optional field takes up exactly 4 bytes (if present). The user param field
 | 0x1 | [String table](#string-block) index (name) |
 | 0x2 | 0x0000XXYY: XX = pan curve, YY = pan mode |
 | 0x4 | 0x0000XXYY: XX = actor player id, YY = player priority |
-| 0x100 | Offset to 3D info |
+| 0x100 | Offset to [3D info](#sound-3d-info) |
 | 0x20000 | Is front bypass |
 | 0x10000000 | User param 1 |
 | 0x20000000 | User param 2 |
 | 0x40000000 | User param 3 |
 | 0x80000000 | User param 4 |
+
+#### Sound 3D Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Flags |
+| 0x4 | 4 | Unknown float |
+| 0x8 | 1 | Unknown |
+| 0x9 | 1 | Unknown |
 
 #### Stream Sound Info
 | Offset | Size | Description |
