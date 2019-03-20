@@ -223,7 +223,7 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x2 | Number of wave files |
 
 ### Group Info
-This structure describes a group file.
+This structure describes a [group file](BFGRP-File-Format).
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -252,13 +252,15 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x2 | Player heap size |
 
 ### File Info
-This structure describes a single file. A file can be stored either internally (in the [file block](#file-block)) or in an external file.
+This structure describes a single file. A file can be stored either internally or in an external file.
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 8 | [Reference] to [internal file info](#internal-file-info) (0x220C), or [external file info](#external-file-info) (0x220D) |
 
 #### Internal File Info
+If this file is stored in a [group file](BFGRP-File-Format) instead of the [file block](#file-block), offset and filesize are set to -1.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 8 | [Reference] into [file block](#file-block) body (0x1F00) |
