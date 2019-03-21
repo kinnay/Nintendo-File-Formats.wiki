@@ -32,7 +32,7 @@ This file contains wave sound data. It is always stored in a [wave archive](BFWA
 #### DSP ADPCM Info
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 38 | Unknown |
+| 0x0 | 0x2C | Unknown |
 
 ## Data Block
 This block contains the actual sound data. The sound data is aligned to 32 bytes.
