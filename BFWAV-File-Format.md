@@ -1,0 +1,49 @@
+## [Sound Files](Sound-File-Overview) > Wave File (FWAV)
+
+This file contains wave sound data. It is always stored in a [wave archive](BFWAR-File-Format).
+
+| Block id | Description |
+| --- | --- |
+| `0x7000` | [Info block](#info-block) |
+| `0x7001` | [Data block](#data-block) |
+
+## Info Block
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Identifier ("INFO") |
+| 0x4 | 4 | Block size |
+| 0x8 | 1 | Sample format |
+| 0x9 | 1 | Unknown |
+| 0xA | 2 | Padding |
+| 0xC | 4 | Sample rate |
+| 0x10 | 4 | Unknown |
+| 0x14 | 4 | Unknown |
+| 0x18 | 4 | Unknown |
+| 0x1C | 4 | Number of channels (up to 2) |
+| 0x20 | | [References] to [channel info](#channel-info) (0x7100) |
+
+### Channel Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 | [Reference] into [data block](#data-block) |
+| 0x8 | 8 | [Reference] to [DSP ADPCM info](#dsp-adpcm-info) |
+| 0x10 | 4 | Unknown |
+
+#### DSP ADPCM Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 38 | Unknown |
+
+## Data Block
+This block contains the actual sound data. The sound data is aligned to 32 bytes.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Identifier ("DATA") |
+| 0x4 | 4 | Block size |
+| 0x8 | | Sound data |
+
+[references]: Sound-File-Overview#section-reference
+[reference]: Sound-File-Overview#section-reference
+[Item id]: Sound-File-Overview#item-id
+[Item ids]: Sound-File-Overview#item-id
