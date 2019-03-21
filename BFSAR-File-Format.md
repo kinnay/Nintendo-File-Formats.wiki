@@ -206,7 +206,7 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x4 | | Wave archive [item ids] |
 
 ### Wave Archive Info
-This structure describes a wave archive file.
+This structure describes a [wave archive file](BFWAR-File-Format).
 
 | Offset | Size | Description |
 | --- | --- | --- |
