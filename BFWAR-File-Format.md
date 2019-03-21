@@ -1,6 +1,6 @@
 ## [Sound Files](Sound-File-Overview) > Wave Archive (FWAR)
 
-This file contains a bunch of wave files that can be used by wave sounds.
+This file contains a bunch of [wave files](BFWAV-File-Format) that can be used by wave sounds.
 
 | Block id | Description |
 | --- | --- |
