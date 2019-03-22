@@ -102,11 +102,6 @@ Type 0x6002 is stored as follows:
 | 0x2 | 6 | Padding |
 | 0x8 | | [References] to regions |
 
-#### Region Info
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0
-
 [references]: Sound-File-Overview#section-reference
 [reference]: Sound-File-Overview#section-reference
 [Item id]: Sound-File-Overview#item-id
