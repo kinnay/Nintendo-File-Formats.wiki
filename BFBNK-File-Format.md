@@ -1,6 +1,6 @@
-## [Sound Files](Sound-File-Overview) > Group File (FGRP)
+## [Sound Files](Sound-File-Overview) > Bank File (FBNK)
 
-This file contains a group of subfiles in a [BFSAR archive](BFSAR-File-Format). When a file isn't stored in the [file block](BFSAR-File-Format#file-block) of the [BFSAR file](BFSAR-File-Format) or externally, the group files are scanned until it is found (or not found anywhere).
+This file contains instrument definitions. Every instrument references a [wave file](BFWAV-File-Format) in a [wave archive](BFWAR-File-Format).
 
 | Block id | Description |
 | --- | --- |
