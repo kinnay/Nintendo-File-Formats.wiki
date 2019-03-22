@@ -185,7 +185,7 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x1 | [String table](#string-block) index (name) |
 
 ### Bank Info
-This structure describes a bank file.
+This structure describes a [bank file](BFBNK-File-Format).
 
 | Offset | Size | Description |
 | --- | --- | --- |
