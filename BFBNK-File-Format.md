@@ -102,7 +102,6 @@ Type 0x6002 is stored as follows:
 | 0x2 | 6 | Padding |
 | 0x8 | | [References] to regions |
 
-#### 
 #### Region Info
 | Offset | Size | Description |
 | --- | --- | --- |
