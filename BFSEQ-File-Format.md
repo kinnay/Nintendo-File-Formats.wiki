@@ -53,7 +53,7 @@ This command starts with a single byte that indicates the type of its subcommand
 | 0x85 | `var = var << value` (negative value shifts to right instead) |
 | 0x86 | `var` is set to random value between 0 and `value` |
 | 0x87 | `var = var & value` |
-| 0x88 | `var = var | value` |
+| 0x88 | <code>var = var &vert; value</code> |
 | 0x89 | `var = var ^ value` |
 | 0x8A | `var = ~value` |
 | 0x8B | `var = var % value` |
