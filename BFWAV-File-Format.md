@@ -25,8 +25,8 @@ This file contains wave sound data. It is always stored in a [wave archive](BFWA
 ### Channel Info
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | [Reference] into [data block](#data-block) |
-| 0x8 | 8 | [Reference] to [DSP ADPCM info](#dsp-adpcm-info) |
+| 0x0 | 8 | [Reference] into [data block](#data-block) (0x1F00) |
+| 0x8 | 8 | [Reference] to [DSP ADPCM info](#dsp-adpcm-info) (0x0300) |
 | 0x10 | 4 | Unknown |
 
 #### DSP ADPCM Info
