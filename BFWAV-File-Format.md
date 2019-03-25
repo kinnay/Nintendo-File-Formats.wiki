@@ -39,7 +39,16 @@ This file contains wave sound data. It is always stored in a [wave archive](BFWA
 #### DSP ADPCM Info
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 0x2C | Unknown |
+| 0x0 | 16 * 2 | ADPCM coefficients |
+| 0x20 | 6 | [ADPCM context](#adpcm-context) (main) |
+| 0x26 | 6 | [ADPCM context](#adpcm-context) (loop) |
+
+#### ADPCM Context
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Initial header byte |
+| 0x2 | 2 | Initial hist 1 |
+| 0x4 | 2 | Initial hist 2 |
 
 ## Data Block
 This block contains the actual sound data. The sound data is aligned to 32 bytes.
