@@ -12,7 +12,7 @@ This file contains wave sound data. It is always stored in a [wave archive](BFWA
 | --- | --- | --- |
 | 0x0 | 4 | Identifier ("INFO") |
 | 0x4 | 4 | Block size |
-| 0x8 | 1 | Sample format |
+| 0x8 | 1 | [Sample format](#sample-format) |
 | 0x9 | 1 | Unknown |
 | 0xA | 2 | Padding |
 | 0xC | 4 | Sample rate |
@@ -21,6 +21,13 @@ This file contains wave sound data. It is always stored in a [wave archive](BFWA
 | 0x18 | 4 | Unknown |
 | 0x1C | 4 | Number of channels (up to 2) |
 | 0x20 | | [References] to [channel info](#channel-info) (0x7100) |
+
+### Sample Format
+| Value | Description |
+| --- | --- |
+| 0 | 8-bit |
+| 1 | 16-bit |
+| 2 | ADPCM |
 
 ### Channel Info
 | Offset | Size | Description |
