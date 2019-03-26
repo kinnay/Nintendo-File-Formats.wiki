@@ -174,8 +174,8 @@ This structure describes a set of sound files.
 | --- | --- | --- |
 | 0x0 | 4 | [Item id] of first sound |
 | 0x4 | 4 | [Item id] of last sound |
-| 0x8 | 8 | Unknown [reference] |
-| 0x10 | 8 | Unknown [reference] |
+| 0x8 | 8 | [Reference] to [file table](#file-table) (0x0100) |
+| 0x10 | 8 | [Reference] to [wave archive table reference](#wave-archive-table-reference) (0x2205) |
 | 0x18 | 4 | Flags. This field specifies which of the following fields is present. |
 
 Every optional field takes up exactly 4 bytes (if present).
@@ -183,6 +183,17 @@ Every optional field takes up exactly 4 bytes (if present).
 | Flag | Description |
 | --- | --- |
 | 0x1 | [String table](#string-block) index (name) |
+
+#### File Table
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of entries |
+| 0x4 | | File indices |
+
+#### Wave Archive Table Reference
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 | [Reference] to [wave archive table](#wave-archive-table) (0x0100) |
 
 ### Bank Info
 This structure describes a [bank file](BFBNK-File-Format).
