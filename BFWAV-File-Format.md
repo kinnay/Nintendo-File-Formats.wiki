@@ -18,7 +18,7 @@ This file contains wave sound data. It is always stored in a [wave archive](BFWA
 | 0xC | 4 | Sample rate |
 | 0x10 | 4 | Loop start sample |
 | 0x14 | 4 | Number of samples |
-| 0x18 | 4 | Unknown |
+| 0x18 | 4 | Padding |
 | 0x1C | 4 | Number of channels (up to 2) |
 | 0x20 | | [References] to [channel info](#channel-info) (0x7100) |
 
