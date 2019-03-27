@@ -32,6 +32,7 @@ Some commands operate on variables. These are accessed by index, and can be divi
 | 0x0 - 0x7F | [Play note](#note-command) |
 | 0x80 | [Sleep](#sleep-command) |
 | 0x81 | [Change instrument](#change-instrument-command) |
+| 0x88 | [Start track](#start-track-command) |
 | 0x89 | [Jump](#jump-command) |
 | 0xB0 | [Set ticks per beat](#set-ticks-per-beat-command) |
 | 0xE1 | [Set beats per minute](#set-beats-per-minute) |
@@ -69,6 +70,12 @@ All commands between 0 and 127 play a note. The command number specifies the 'ke
 | Type | Description |
 | --- | --- |
 | [Varint] | Instrument index |
+
+### Start Track Command
+| Type | Description |
+| --- | --- |
+| Uint8 | Track index |
+| Uint24 | Start offset |
 
 ### Jump Command
 This is a simple control flow command.
