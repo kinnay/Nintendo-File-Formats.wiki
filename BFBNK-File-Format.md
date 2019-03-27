@@ -35,12 +35,12 @@ This file contains instrument definitions. Every instrument references a [wave f
 #### Instrument
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | [Region reference](#region-reference) to [key region](#key-region) (0x5901) |
+| 0x0 | 8 | [Reference table](#region-reference-table) for [key regions](#key-region) (0x5901) |
 
 #### Key Region
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | [Region reference](#region-reference) to [velocity region](#velocity-region) (0x5902) |
+| 0x0 | 8 | [Reference table](#region-reference-table) for [velocity regions](#velocity-region) (0x5902) |
 
 #### Velocity Region
 | Offset | Size | Description |
@@ -68,7 +68,7 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x3 | 1 | Unknown |
 | 0x4 | 1 | Unknown |
 
-### Region Reference
+### Region Reference Table
 Every instrument has a bunch of key regions which are further divided into velocity regions. All note commands in a sequence sound specify a 'key' and 'velocity' value, which ultimately decide which key region and velocity region are chosen.
 
 | Offset | Size | Description |
