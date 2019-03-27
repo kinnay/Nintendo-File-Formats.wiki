@@ -38,7 +38,7 @@ Some commands operate on variables. These are accessed by index, and can be divi
 | 0xE1 | [Set beats per minute](#set-beats-per-minute) |
 | 0xF0 | [Extended command](#extended-command) |
 | 0xFE | [Allocate tracks](#alloc-tracks-command) |
-| 0xFF | This command marks the end of the command stream. |
+| 0xFF | [End](#end-command) |
 
 ### Variable Length Int
 Some commands take an integer of variable length. This integer is parsed as follows:
@@ -95,11 +95,14 @@ This is a simple control flow command.
 | Uint16 | Beats per minute |
 
 ### Alloc Tracks Command
-If present, this command must be the first command in the data block.
+This command specifies the number of tracks that are allocated for this sequence sound. If present, this command must be the first command in the data block.
 
 | Type | Description |
 | --- | --- |
 | Uint16 | Track mask |
+
+### End Command
+This command stops the current track.
 
 ### Extended Command
 This command starts with a single byte that indicates the type of its subcommand.
