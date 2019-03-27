@@ -14,7 +14,9 @@ This file contains a sequence sound. A sequence sound specifies which notes shou
 | 0x4 | 4 | Block size |
 | 0x8 | | Data |
 
-A sequence track consists of a stream of commands. These are stored in the data block. Every command starts with a single byte that specifies the type of the command, which is sometimes followed by one or more parameters (depending on the command).
+A sequence track consists of a stream of commands. These are stored in the data block. Every command starts with a single byte that specifies the type of the command, which is usually followed by one or more parameters (depending on the command).
+
+Time is divided into beats, which are futher divided into ticks. The default number of beats per minute is 120, and the default number of ticks per beat is 48.
 
 Some commands operate on variables. These are accessed by index, and can be divided into the following categories:
 
@@ -27,7 +29,62 @@ Some commands operate on variables. These are accessed by index, and can be divi
 ### Command Table
 | Command | Description |
 | --- | --- |
+| 0x0 - 0x7F | [Play note](#note-command) |
+| 0x80 | [Sleep](#sleep-command) |
+| 0x81 | [Change instrument](#change-instrument-command) |
+| 0x89 | [Jump](#jump-command) |
+| 0xB0 | [Set ticks per beat](#set-ticks-per-beat-command) |
+| 0xE1 | [Set beats per minute](#set-beats-per-minute) |
 | 0xF0 | [Extended command](#extended-command) |
+| 0xFF | This command marks the end of the command stream. |
+
+### Variable Length Int
+Some commands take an integer of variable length. This integer is parsed as follows:
+
+```python
+def read_varint():
+    value = 0
+    while True:
+        byte = read_u8()
+        value = (value << 7) | (byte & 0x7F)
+        if not byte & 0x80:
+            return value
+```
+
+### Note Command
+All commands between 0 and 127 play a note. The command number specifies the 'key'.
+
+| Type | Description |
+| --- | --- |
+| Uint8 | Velocity |
+| [Varint] | Length |
+
+### Sleep Command
+| Type | Description |
+| --- | --- |
+| [Varint] | Number of ticks |
+
+### Change Instrument Command
+| Type | Description |
+| --- | --- |
+| [Varint] | Instrument index |
+
+### Jump Command
+This is a simple control flow command.
+
+| Type | Description |
+| --- | --- |
+| Uint24 | Offset into data block |
+
+### Set Ticks Per Beat Command
+| Type | Description |
+| --- | --- |
+| Uint8 | Ticks per beat |
+
+### Set Beats Per Minute Command
+| Type | Description |
+| --- | --- |
+| Uint16 | Beats per minute |
 
 ### Extended Command
 This command starts with a single byte that indicates the type of its subcommand.
@@ -92,6 +149,7 @@ All labels are aligned to 4 bytes.
 | 0x8 | 4 | Name length without null terminator |
 | 0xC | | Null-terminated label name |
 
+[VarInt]: #variable-length-int
 [references]: Sound-File-Overview#section-reference
 [reference]: Sound-File-Overview#section-reference
 [Item id]: Sound-File-Overview#item-id
