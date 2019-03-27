@@ -69,7 +69,7 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x4 | 1 | Unknown |
 
 ### Region Reference
-Sequence sounds can specify a region id for each note. This id specifies which region will be chosen here.
+Every instrument has a bunch of key regions which are further divided into velocity regions. All note commands in a sequence sound specify a 'key' and 'velocity' value, which ultimately decide which key region and velocity region are chosen.
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -85,8 +85,8 @@ Type 0x6001 is stored as follows:
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | Region id 1 |
-| 0x1 | 1 | Region id 2 |
+| 0x0 | 1 | Region number 1 |
+| 0x1 | 1 | Region number 2 |
 | | | ... |
 | | | Padding to align to 8 bytes |
 | | 8 | [Reference] to region 1 |
@@ -97,8 +97,8 @@ Type 0x6002 is stored as follows:
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | First region id |
-| 0x1 | 1 | Last region id |
+| 0x0 | 1 | First region number |
+| 0x1 | 1 | Last region number |
 | 0x2 | 6 | Padding |
 | 0x8 | | [References] to regions |
 
