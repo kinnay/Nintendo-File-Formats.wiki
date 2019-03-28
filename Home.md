@@ -1,5 +1,6 @@
 ## Common
 * [AAMP files (graphics parameters)](AAMP-File-Format)
+* [BARSLIST files (audio resource lists)](BARSLIST-File-Format)
 * [BFFNT files (fonts)](BFFNT-File-Format)
 * [BFSAR files (sound archives)](BFSAR-File-Format)
 * [SARC files (archives)](http://mk8.tockdom.com/wiki/SARC_(File_Format))
