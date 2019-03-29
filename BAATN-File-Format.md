@@ -33,4 +33,4 @@ This is an audio attenuator file.
 | --- | --- | --- |
 | 0 | RollOff | .baroc |
 | 1 | Custom | .bactc |
-| 2 | UnitDistance | .baudc |
+| 2 | UnitDistance | [.baudc](BAUDC-File-Format) |
