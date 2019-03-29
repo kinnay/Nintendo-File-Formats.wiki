@@ -40,7 +40,7 @@ This file contains metadata about an audio resource. It is normally part of a [B
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Unknown |
-| 0x4 | 4 | Unknown |
+| 0x4 | 4 | Volume (float) |
 
 ## Marker Section
 | Offset | Size | Description |
