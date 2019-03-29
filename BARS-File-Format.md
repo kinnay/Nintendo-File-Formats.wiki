@@ -9,8 +9,8 @@ A BARS file is an audio resource. BARS files are referenced by [BARSLIST files](
 | 0xC | 4 | Number of assets |
 | 0x10 | | For each asset the CRC32 hash of its name. This table is used to look up the index of an asset. This table must be sorted, because a binary search is used. |
 | | | For each asset a [file offset set](#file-offset-set). These entries must be ordered the same way as their hashes, because they are looked up by index, which is obtained by searching the hash table. |
-| | Audio meta files |
-| | Asset files (usually [BFWAV](BFWAV-File-Format)) |
+| | | Audio meta files |
+| | | Asset files (usually [BFWAV](BFWAV-File-Format)) |
 
 ## File Offset Set
 These are absolute offsets.
