@@ -1,4 +1,4 @@
-This file contains metadata about an audio resource. It is normally part of a [BARS](BARS-File-Format) file.
+This file is part of a [BARS](BARS-File-Format) file and contains metadata about an audio resource.
 
 | Offset | Size | Description |
 | --- | --- | --- |
