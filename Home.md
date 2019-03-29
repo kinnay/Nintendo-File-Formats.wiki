@@ -35,7 +35,7 @@ This is Nintendo's first-party standard library. This library is used by many fi
 ## XLINK2
 A first-party library that controls particle and sound effects. It uses [AAL](#aal) and [nw::eft / nn::vfx](#nw4f) internally.
 
-[BSLNK / BELNK files (sound/effect links)](XLINK-File-Format)
+* [BSLNK / BELNK files (sound/effect links)](XLINK-File-Format)
 
 ## New Super Mario Bros. U
 * [Level files](NSMBU-Levels)
