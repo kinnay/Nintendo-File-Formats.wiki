@@ -1,0 +1,29 @@
+This is an audio attenuator file.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Magic number ("AATN") |
+| 0x4 | 2 | Endianness (0xFFFE for little endian) |
+| 0x6 | 2 | Version number (1) |
+| 0x8 | 4 | Offset to string table |
+| 0xC | 5 * 8 | [Curve description](#curve-description) for each [DistanceParamTarget](#distanceparamtarget) |
+| 0x34 | 4 | Directivity name (offset into string table) |
+| 0x38 | 4 | Culling name (offset into string table) |
+| 0x3C | 4 | Is listener enabled |
+| 0x40 | 4 | Is occlusion enabled |
+| 0x44 | | String table (null-terminated strings) |
+
+## DistanceParamTarget
+| Value | Name |
+| --- | --- |
+| 0 | Volume |
+| 1 | EnvFx |
+| 2 | Filter |
+| 3 | Spread |
+| 4 | Priority |
+
+## Curve Description
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Name (offset into string table) |
+| 0x4 | 4 | Type |
