@@ -5,3 +5,5 @@
 | 0x8 | 4 | Alignment |
 | 0xC | 4 | Always 0 |
 | 0x10 | | Yaz0 compressed data |
+
+A good explanation of Yaz0 compression can be found here: http://www.amnoid.de/gc/yaz0.txt
