@@ -30,12 +30,12 @@ This is Nintendo's first-party standard library.
 * [SARC files (archives)](http://mk8.tockdom.com/wiki/SARC_(File_Format))
 * [SZS files (yaz0 compression)](SZS-File-Format)
 
-## NSMBU
+## New Super Mario Bros. U
 * [Level files](NSMBU-Levels)
 * [Tileset files](NSMBU-Tilesets)
 * [Save data (rp_savedata.dat)](NSMBU-Save-Data)
 
-## DKC:TF
+## Donkey Kong Country: Tropical Freeze
 * [PAK files (archives)](PAK-File-Format)
 * [ROOM files (game areas)](ROOM-File-Format)
 * [CMDL files (models)](DKCTF-Model-Files)
