@@ -1,16 +1,39 @@
-## Common
-* [AAMP files (graphics parameters)](AAMP-File-Format)
+## AAL
+This is a first-party audio framework on top of [nw::snd / nn::atk](#NW4F). It was first seen in Switch games.
+
 * [BARSLIST files (audio resource lists)](BARSLIST-File-Format)
-* [BFFNT files (fonts)](BFFNT-File-Format)
-* [BFSAR files (sound archives)](BFSAR-File-Format)
-* [SARC files (archives)](http://mk8.tockdom.com/wiki/SARC_(File_Format))
+* [BARS files (audio resources)](BARS-File-Format)
+* [AMTA files (audio metadata)](AMTA-File-Format)
+
+## AGL
+This is a first-party library that mostly deals with shaders and textures.
+* [AAMP files (graphics parameters)](AAMP-File-Format)
 * [SHARCFB files (binary shader archives)](SHARCFB-File-Format)
+
+## NW4F
+This is a middleware library for audio, ui, and model rendering.
+
+`nw::lyt` / `nn::ui2d`:
+* [BFFNT files (fonts)](BFFNT-File-Format)
+
+`nw::snd` / `nn::atk`:
+* [BFSAR files (sound archives)](BFSAR-File-Format)
+* [BFGRP files (sound groups)](BFGRP-File-Format)
+* [BFBNK files (instrument banks)](BFBNK-File-Format)
+* [BFWAR files (wave archives)](BFWAR-File-Format)
+* [BFWAV files (wave files)](BFWAV-File-Format)
+* [BFSEQ files (sequence sounds)](BFSEQ-File-Format)
+
+## SEAD
+This is Nintendo's first-party standard library.
+
+* [SARC files (archives)](http://mk8.tockdom.com/wiki/SARC_(File_Format))
 * [SZS files (yaz0 compression)](SZS-File-Format)
 
 ## NSMBU
 * [Level files](NSMBU-Levels)
 * [Tileset files](NSMBU-Tilesets)
-* [Save Data (rp_savedata.dat)](NSMBU-Save-Data)
+* [Save data (rp_savedata.dat)](NSMBU-Save-Data)
 
 ## DKC:TF
 * [PAK files (archives)](PAK-File-Format)
