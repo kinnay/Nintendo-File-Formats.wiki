@@ -5,6 +5,7 @@ This is a first-party audio framework on top of [nw::snd / nn::atk](#NW4F). It w
 * [BARS files (audio resources)](BARS-File-Format)
 * [AMTA files (audio metadata)](AMTA-File-Format)
 * [BAATN files (audio attenuators)](BAATN-File-Format)
+* [BAUDC files (unit distance curves)](BAUDC-File-Format)
 
 ## AGL
 This is a first-party library that mostly deals with shaders and textures.
