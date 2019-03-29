@@ -25,5 +25,12 @@ This is an audio attenuator file.
 ## Curve Description
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Name (offset into string table) |
-| 0x4 | 4 | Type |
+| 0x0 | 4 | Name (offset into string table). This is the filename without extension. |
+| 0x4 | 4 | [Type](#curve-type) |
+
+### Curve Type
+| Value | Name | Extension |
+| --- | --- | --- |
+| 0 | RollOff | .baroc |
+| 1 | Custom | .bactc |
+| 2 | UnitDistance | .baudc |
