@@ -1,5 +1,5 @@
 ## AAL
-This is a first-party audio framework that uses [nw::snd / nn::atk](#NW4F) internally. It was first seen in Switch games.
+This is a first-party audio framework that uses [nw::snd / nn::atk](#NW4F) internally.
 
 * [BARSLIST files (audio resource lists)](BARSLIST-File-Format)
 * [BARS files (audio resources)](BARS-File-Format)
