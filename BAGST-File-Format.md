@@ -44,7 +44,7 @@ This is an audio group file.
 | 0x10 | 0x48 | [Default sound param](#default-sound-param) |
 | 0x58 | 0x2C | [Group limiter param](#group-limiter-param) |
 | 0x84 | 4 | Unknown |
-| 0x88 | 4 | [Ducking param](#ducking-param) |
+| 0x88 | | [Ducking param](#ducking-param) |
 
 ### Default Sound Param
 | Offset | Size | Description |
