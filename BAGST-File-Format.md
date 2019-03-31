@@ -32,7 +32,7 @@ This is an audio group file.
 | 0x0 | 4 | Identifier ("GRP ") |
 | 0x4 | 4 | Section size |
 | 0x8 | 4 | Number of groups  |
-| 0xC | | Offset to [group param] for each group (4 bytes each) |
+| 0xC | | Offset to [group param](#group-param) for each group (4 bytes each) |
 
 ### Group Param
 | Offset | Size | Description |
