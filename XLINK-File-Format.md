@@ -36,8 +36,8 @@ The number of entries is specified the `numUser` field in the [header](#header).
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 per entry | CRC32 hashes. These must be sorted because a binary search algorithm is used. |
-| | 4 per entry | Offsets |
+| 0x0 | 4 bytes per entry | CRC32 hashes. These must be sorted because a binary search algorithm is used. |
+| | 4 bytes per entry | Offsets |
 
 ## Param Define Table
 | Offset | Size | Description |
