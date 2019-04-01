@@ -32,7 +32,7 @@ This file is structured as follows:
 | 0x44 | 4 | nameTablePos |
 
 ## User Data Table
-The number of entries is specified the `numUser` field in the [header](#header).
+The number of entries is specified by the `numUser` field in the [header](#header).
 
 | Offset | Size | Description |
 | --- | --- | --- |
