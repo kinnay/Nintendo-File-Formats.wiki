@@ -19,13 +19,13 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 | 0x8 | 4 | Asset name (offset into string table) |
 | 0xC | 4 | Unknown |
 | 0x10 | 1 | Type (0=Wave, 1=Stream) |
-| 0x11 | 1 | Unknown |
-| 0x12 | 1 | Number of tracks (up to 8) |
+| 0x11 | 1 | Number of wave channels |
+| 0x12 | 1 | Number of stream tracks (up to 8) |
 | 0x13 | 1 | Flags |
-| 0x14 | 4 | Unknown |
+| 0x14 | 4 | Volume (float) |
 | 0x18 | 4 | Unknown |
 | 0x1C | 8 | [Loop info](#loop-info) |
-| 0x24 | 4 | Unknown |
+| 0x24 | 4 | Loudness (float) |
 | 0x28 | 8 * 8 | [Stream tracks](#stream-track) |
 | 0x68 | 4 | Amplitude peak value (float). *Only present in version 4.0* |
 
@@ -38,7 +38,7 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 ### Stream Track
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Unknown |
+| 0x0 | 4 | Number of channels |
 | 0x4 | 4 | Volume (float) |
 
 ## Marker Section
