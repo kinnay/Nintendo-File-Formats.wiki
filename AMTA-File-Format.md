@@ -23,7 +23,7 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 | 0x12 | 1 | Number of stream tracks (up to 8) |
 | 0x13 | 1 | Flags |
 | 0x14 | 4 | Volume (float) |
-| 0x18 | 4 | Unknown |
+| 0x18 | 4 | Sample rate |
 | 0x1C | 8 | [Loop info](#loop-info) |
 | 0x24 | 4 | Loudness (float) |
 | 0x28 | 8 * 8 | [Stream tracks](#stream-track) |
