@@ -11,7 +11,7 @@ This file contains instrument definitions. Every instrument references a [wave f
 | --- | --- | --- |
 | 0x0 | 4 | Identifier ("INFO") |
 | 0x4 | 4 | Block size |
-| 0x8 | 8 | [Reference] to [wave id table](Sound-Files#wave-id-table) (0x0100) |
+| 0x8 | 8 | [Reference] to [wave id table](Sound-File-Overview#wave-id-table) (0x0100) |
 | 0x10 | 8 | [Reference] to [instrument reference table](#instrument-reference-table) (0x0101) |
 
 ### Instrument Reference Table
