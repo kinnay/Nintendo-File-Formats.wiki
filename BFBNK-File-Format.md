@@ -45,16 +45,7 @@ Every optional field takes up exactly 4 bytes (if present).
 | 0x4 | Pan |
 | 0x8 | Pitch |
 | 0x10 | 0x00XXYYZZ: XX = Interpolation type, YY = Key group, ZZ = Ignore note off |
-| 0x200 | Offset to [reference] to adshr curve (0x0000) |
-
-#### Adshr Curve
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0 | 1 | Unknown |
-| 0x1 | 1 | Unknown |
-| 0x2 | 1 | Unknown |
-| 0x3 | 1 | Unknown |
-| 0x4 | 1 | Unknown |
+| 0x200 | Offset to [reference] to [adshr curve](Sound-File-Overview#adshr-curve) (0x0000) |
 
 ### Region Reference Table
 Every instrument has a bunch of key regions which are further divided into velocity regions. All note commands in a sequence sound specify a 'key' and 'velocity' value, which ultimately decide which key region and velocity region are chosen.
