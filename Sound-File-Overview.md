@@ -49,3 +49,17 @@ Files are often referenced by 'item id'. An item id consists of both file type a
 | 4 | Player (PLAYER) |
 | 5 | Wave archive (WAR) |
 | 6 | Group (GROUP) |
+
+## Wave ID Table
+This table contains references to individual wave files.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of entries |
+| 0x4 | | [Wave file ids](#wave-file-id) |
+
+### Wave File ID
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | [Item id] of [wave archive](BFWAR-File-Format) |
+| 0x4 | 4 | Wave file index |
