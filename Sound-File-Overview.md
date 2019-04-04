@@ -63,3 +63,12 @@ This table contains references to individual wave files.
 | --- | --- | --- |
 | 0x0 | 4 | [Item id](#item-id) of [wave archive](BFWAR-File-Format) |
 | 0x4 | 4 | Wave file index |
+
+## ADSHR Curve
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Unknown |
+| 0x1 | 1 | Unknown |
+| 0x2 | 1 | Unknown |
+| 0x3 | 1 | Unknown |
+| 0x4 | 1 | Unknown |
