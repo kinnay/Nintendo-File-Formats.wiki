@@ -11,20 +11,8 @@ This file contains instrument definitions. Every instrument references a [wave f
 | --- | --- | --- |
 | 0x0 | 4 | Identifier ("INFO") |
 | 0x4 | 4 | Block size |
-| 0x8 | 8 | [Reference] to [wave id table](#wave-id-table) (0x0100) |
+| 0x8 | 8 | [Reference] to [wave id table](Sound-Files#wave-id-table) (0x0100) |
 | 0x10 | 8 | [Reference] to [instrument reference table](#instrument-reference-table) (0x0101) |
-
-### Wave ID Table
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0 | 4 | Number of entries |
-| 0x4 | | [Wave file ids](#wave-file-id) |
-
-#### Wave File ID
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0 | 4 | [Item id] of [wave archive](BFWAR-File-Format) |
-| 0x4 | 4 | Wave file index |
 
 ### Instrument Reference Table
 | Offset | Size | Description |
