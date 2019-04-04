@@ -67,8 +67,8 @@ This table contains references to individual wave files.
 ## ADSHR Curve
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | Unknown |
-| 0x1 | 1 | Unknown |
-| 0x2 | 1 | Unknown |
-| 0x3 | 1 | Unknown |
-| 0x4 | 1 | Unknown |
+| 0x0 | 1 | Attack |
+| 0x1 | 1 | Decay |
+| 0x2 | 1 | Sustain |
+| 0x3 | 1 | Hold |
+| 0x4 | 1 | Release |
