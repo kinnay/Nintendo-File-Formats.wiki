@@ -61,5 +61,5 @@ This table contains references to individual wave files.
 ### Wave File ID
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | [Item id] of [wave archive](BFWAR-File-Format) |
+| 0x0 | 4 | [Item id](#item-id) of [wave archive](BFWAR-File-Format) |
 | 0x4 | 4 | Wave file index |
