@@ -54,3 +54,4 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 * [TXTR files (textures)](TXTR-File-Format)
 * [MTRL files (materials)](MTRL-File-Format)
 * [LDTA files (loose data)](LDTA-File-Format)
+* [Super guide / replay files](DKCTF-Replay-Files)
