@@ -5,7 +5,7 @@
 | [CObjectId](#cobjectid)               | [CColor4f](#ccolor4f) | [List](#list) |
 | [CObjectTag](#cobjecttag)             | [CAABox](#caabox) | [List16](#list16) |
 | [CAssetHeader](#cassetheader)         | [CMayaSpline](#cmayaspline) | [Map](#map) |
-| [CFormDescriptor](#cformdescriptor)   | | |
+| [CFormDescriptor](#cformdescriptor)   | | [Bits](#bits) |
 | [CChunkDescriptor](#cchunkdescriptor) | | |
 
 ## CFourCC
@@ -170,3 +170,6 @@ This enum specifies how the spline is clamped if it is not between the minimum a
 | | ... |
 | | Last key |
 | | Last value |
+
+## Bits
+Some file formats ignore byte boundaries and read individual bits from a file. When a larger type (such as Uint32) is extracted and not all bits in a byte have been read, the remaining bits in the byte are discarded and the stream becomes byte-aligned again.
