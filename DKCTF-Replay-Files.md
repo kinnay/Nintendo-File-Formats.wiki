@@ -20,6 +20,18 @@
 | [Bits]&lt;2&gt; | Number of gold hearts (partner) |
 | ... | Replay frames |
 
+### Character Type
+| Value | Description |
+| --- | --- |
+| 0 | Invalid |
+| 1 | Donkey kong |
+| 2 | Diddy kong |
+| 3 | Rambi |
+| 4 | Minecart |
+| 5 | Rocket |
+| 6 | Dixie kong |
+| 7 | Cranky kong |
+
 ### CPlayerState::SInventory
 | Type | Description |
 | --- | --- |
