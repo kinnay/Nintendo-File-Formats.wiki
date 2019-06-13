@@ -21,11 +21,16 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | Uint32 | Tile mode |
 | Uint32 | Swizzle |
 | [List]&lt;Uint32&gt; | Mipmap sizes |
-| Uint32 | field_28 |
-| Uint8 | Filter mode |
-| Uint8 | Texture wrap 1 |
-| Uint8 | Texture wrap 2 |
-| Uint8 | Texture wrap 3 |
+| [NTextureFormat::STextureSamplerData](#ntextureformatstexturesamplerdata) | Sampler data |
+
+#### NTextureFormat::STextureSamplerData
+| Type | Description |
+| --- | --- |
+| Uint32 | Flags (always 0) |
+| Uint8 | [Texture filter](#texture-filter) |
+| Uint8 | [Texture wrap (x)](#texture-wrap) |
+| Uint8 | [Texture wrap (y)](#texture-wrap) |
+| Uint8 | [Texture wrap (z)](#texture-wrap) |
 
 #### Texture Format
 | ETextureFormat | GX2SurfaceFormat |
@@ -64,6 +69,20 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | 31 | GX2_SURFACE_FORMAT_FLOAT_R32 |
 | 32 | GX2_SURFACE_FORMAT_FLOAT_R16_G16 |
 | 33 | GX2_SURFACE_FORMAT_UNORM_R8_G8 |
+
+#### Texture Filter
+| ETextureFilter | GX2TexXYFilterMode |
+| --- | --- |
+| 0 | GX2_TEX_XY_FILTER_MODE_POINT |
+| 1 | GX2_TEX_XY_FILTER_MODE_LINEAR |
+
+#### Texture Wrap
+| ETextureWrap | GX2TexClampMode |
+| --- | --- |
+| 0 | GX2_TEX_CLAMP_MODE_CLAMP |
+| 1 | GX2_TEX_CLAMP_MODE_WRAP |
+| 2 | GX2_TEX_CLAMP_MODE_MIRROR |
+| 3 | GX2_TEX_CLAMP_MODE_MIRROR_ONCE |
 
 ## NTextureFormat::SMetaData
 | Type | Description |
