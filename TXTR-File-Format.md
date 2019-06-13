@@ -13,7 +13,7 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 ### NTextureFormat::STextureHeader
 | Type | Description |
 | --- | --- |
-| Uint32 | Type |
+| Uint32 | [Type](#texture-type) |
 | Uint32 | [Format](#texture-format) |
 | Uint32 | Width |
 | Uint32 | Height |
@@ -31,6 +31,18 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | Uint8 | [Texture wrap (x)](#texture-wrap) |
 | Uint8 | [Texture wrap (y)](#texture-wrap) |
 | Uint8 | [Texture wrap (z)](#texture-wrap) |
+
+#### Texture Type
+| ETextureType | GX2SurfaceDim |
+| --- | --- |
+| 0 | GX2_SURFACE_DIM_TEXTURE_1D |
+| 1 | GX2_SURFACE_DIM_TEXTURE_2D |
+| 2 | GX2_SURFACE_DIM_TEXTURE_3D |
+| 3 | GX2_SURFACE_DIM_TEXTURE_CUBE |
+| 4 | GX2_SURFACE_DIM_TEXTURE_1D_ARRAY |
+| 5 | GX2_SURFACE_DIM_TEXTURE_2D_ARRAY |
+| 6 | GX2_SURFACE_DIM_TEXTURE_2D_MSAA |
+| 7 | GX2_SURFACE_DIM_TEXTURE_2D_MSAA_ARRAY |
 
 #### Texture Format
 | ETextureFormat | GX2SurfaceFormat |
