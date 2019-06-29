@@ -73,11 +73,11 @@ The data in this form is zlib compressed.
 ## NMaterialFormat::SMetaData
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
-| Uint32 | Version |
-| Uint32 | Data size |
-| Uint32 | field_C |
-| Uint32 | Data offset |
+| Uint32 | Unknown (always 1) |
+| Uint32 | Version (always 12) |
+| Uint32 | Compressed data size |
+| Uint32 | Uncompressed data size |
+| Uint32 | Offset to compressed data in material file |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
 [CChunkDescriptor]: DKCTF-Types#cchunkdescriptor
