@@ -17,9 +17,7 @@
 ### ADIR Chunk
 | Type | Description |
 | --- | --- |
-| Uint32 | Number of entries |
-| [CPakFile::SAssetDirectoryEntry](#cpakfilesassetdirectoryentry) | Entries |
-| ... | ... |
+| [List]&lt;[CPakFile::SAssetDirectoryEntry](#cpakfilesassetdirectoryentry)&gt; | Entries |
 
 #### CPakFile::SAssetDirectoryEntry
 | Type | Description |
@@ -34,9 +32,7 @@ Some file types have a metadata file. These are stored in this chunk with the sa
 
 | Type | Description |
 | --- | --- |
-| Uint32 | Number of entries |
-| [CPakFile::SMetaDataOffsetEntry](#cpakfilesmetadataoffsetentry) | Entries |
-| ... | ... |
+| [List]&lt;[CPakFile::SMetaDataOffsetEntry](#cpakfilesmetadataoffsetentry)&gt; | Entries |
 
 #### CPakFile::SMetaDataOffsetEntry
 | Type | Description |
