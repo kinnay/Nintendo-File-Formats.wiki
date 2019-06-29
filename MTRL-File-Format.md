@@ -32,11 +32,16 @@ The data in this form is zlib compressed.
 | Type | Description |
 | --- | --- |
 | Uint32 | Flags<br>`0x1`: toc present |
-| Uint32 | Unknown. *Only present if `flags & 1`.* |
-| [List]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc. *Only present if `flags & 1`.* |
-| [List]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc. *Only present if `flags & 1`.* |
+| Uint32 | Size of toc. *Only present if `flags & 1`.* |
+| [NMaterialArchive::SMaterialArchiveTOC](#nmaterialarchivesmaterialarchivetoc) | Material archive toc. *Only present if `flags & 1`.* |
 | [List]&lt;[CShaderPart](#cshaderpart)&gt; | Shader parts |
 | [List]&lt;[NMaterialArchive::SMaterialImportDesc](#nmaterialarchivesmaterialimportdesc)&gt; | Material import descs |
+
+### NMaterialArchive::SMaterialArchiveTOC
+| Type | Description |
+| --- | --- |
+| [List]&lt;NMaterialArchive::SShaderSourceTOCEntry&gt; | Shader source toc entries |
+| [List]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc entries |
 
 ### CShaderPart
 | Type | Description |
