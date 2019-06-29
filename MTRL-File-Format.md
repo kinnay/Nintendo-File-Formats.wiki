@@ -15,9 +15,9 @@ The data in this form is zlib compressed.
 | Type | Description |
 | --- | --- |
 | [CFourCC] | Material type |
-| [List]&lt;[NMaterialFormat::SMaterialPermutation](#nmaterialformatsmaterialpermutation)&gt; | Permutation list |
+| [List]&lt;[NMaterialFormat::CMaterialPermutation](#nmaterialformatcmaterialpermutation)&gt; | Permutation list |
 
-### NMaterialFormat::SMaterialPermutation
+### NMaterialFormat::CMaterialPermutation
 | Type | Description |
 | --- | --- |
 | Uint32 | field_0 |
@@ -76,7 +76,7 @@ The data in this form is zlib compressed.
 | Uint32 | Unknown (always 1) |
 | Uint32 | Version (always 12) |
 | Uint32 | Compressed data size |
-| Uint32 | Uncompressed data size |
+| Uint32 | Decompressed data size |
 | Uint32 | Offset to compressed data in material file |
 
 [CFormDescriptor]: DKCTF-Types#cformdescriptor
