@@ -99,7 +99,7 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 ## NTextureFormat::SMetaData
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
+| Uint32 | Unknown |
 | Uint32 | Alloc category |
 | Uint32 | Filesize without GPU chunk |
 | Uint32 | Required data alignment |
