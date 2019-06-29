@@ -102,7 +102,7 @@ Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 | Uint32 | field_0 |
 | Uint32 | Alloc category |
 | Uint32 | Filesize without GPU chunk |
-| Uint32 | field_C |
+| Uint32 | Required data alignment |
 | Uint32 | Compressed data offset |
 | Uint32 | Compressed data size |
 | [List]&lt;[NTextureFormat::SCompressedBufferInfo](#ntextureformatscompressedbufferinfo)&gt; | Buffer info |
