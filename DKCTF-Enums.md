@@ -17,4 +17,20 @@ This page lists enums used by more than one file format.
 ## Material Type
 | Type | Description |
 | --- | --- |
+| EXPL | Explicit |
+| GBUF | GBuffer |
+| LITP | LightPrePass |
+| VIEW | DataView |
+| FONT | Font |
+| PART | Particle |
+| DEPH | DepthPass |
+| POST | PostFX |
+| FOGV | FogVolume |
+| WATR | Water |
+| WATD | WaterDecal |
+| MSIL | ModelSilhouette |
+| SURF | Surface |
+| LAMB | Lambert |
+| REFL | Reflect |
 | PHNG | Phong |
+| FURM | Fur |
