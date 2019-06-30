@@ -20,8 +20,8 @@ The data in this form is zlib compressed.
 ### NMaterialFormat::CMaterialPermutation
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
-| Uint32 | field_4 |
+| Uint32 | Shader id |
+| Uint32 | Permutation id |
 
 ## MTRL Form
 | Type | Description |
@@ -44,6 +44,8 @@ The data in this form is zlib compressed.
 | [List]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc entries |
 
 ### CShaderPart
+A shader part contains an Gfx2 shader. Shader parts are referenced by the [shader import descs](#nmaterialarchivesmaterialimportdesc).
+
 | Type | Description |
 | --- | --- |
 | Bool | State |
