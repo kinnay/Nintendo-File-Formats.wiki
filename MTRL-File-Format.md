@@ -44,7 +44,7 @@ The data in this form is zlib compressed.
 | [List]&lt;NMaterialArchive::SMaterialTOCEntry&gt; | Material toc entries |
 
 ### CShaderPart
-A shader part contains an Gfx2 shader. Shader parts are referenced by the [shader import descs](#nmaterialarchivesmaterialimportdesc).
+A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader import descs](#nmaterialarchivesmaterialimportdesc).
 
 | Type | Description |
 | --- | --- |
@@ -57,7 +57,7 @@ A shader part contains an Gfx2 shader. Shader parts are referenced by the [shade
 | Type | Description |
 | --- | --- |
 | [CFourCC] | Type |
-| Uint16 | field_4 |
+| Uint16 | Unknown (always 1) |
 | [List]&lt;[NMaterialArchive::SShaderImportDesc](#nmaterialarchivesshaderimportdesc)&gt; | Shader import descs |
 
 ### NMaterialArchive::SShaderImportDesc
