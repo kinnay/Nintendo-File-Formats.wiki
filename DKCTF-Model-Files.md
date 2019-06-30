@@ -87,14 +87,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | --- | --- |
 | [CString] | Name |
 | [CObjectId] | Material file id |
-| [CFourCC] | [Material type](#material-type) |
+| [CFourCC] | [Material type](DKCTF-Enums#material-type) |
 | Uint32 | Flags |
 | [List]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
-
-#### Material Type
-| Type | Description |
-| --- | --- |
-| PHNG | Phong |
 
 #### CMaterialData
 | Type | Description |
