@@ -14,6 +14,10 @@ This is a first-party library that mostly deals with shaders and textures.
 * [AAMP files (graphics parameters)](AAMP-File-Format)
 * [SHARCFB files (binary shader archives)](SHARCFB-File-Format)
 
+## GFD
+This is a tiny library that loads textures and shaders from gtx/gsh files.
+* [Gfx2 files (GX2 shaders and textures)](Gfx2-File-Format)
+
 ## NW4F
 This is a middleware library for audio, ui, and model rendering.
 
@@ -44,7 +48,7 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 * [Tileset files](NSMBU-Tilesets)
 * [Save data (rp_savedata.dat)](NSMBU-Save-Data)
 
-## Donkey Kong Country: Tropical Freeze
+## Donkey Kong Country: Tropical Freeze (Wii U)
 * [PAK files (archives)](PAK-File-Format)
 * [ROOM files (game areas)](ROOM-File-Format)
 * [CMDL files (models)](DKCTF-Model-Files)
