@@ -63,19 +63,53 @@ A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader
 ### NMaterialArchive::SShaderImportDesc
 | Type | Description |
 | --- | --- |
-| Uint64 | field_0 |
+| Uint64 | Parameters (meaning depends on material type) |
 | Uint32 | Shader part index 1 |
 | Uint32 | Shader part index 2 |
 | Uint32 | Shader part index 3 |
-| Uint32 | field_14 |
+| Uint32 | Unknown (always 0) |
 | [CShaderDefines](#cshaderdefines) | Shader defines |
-| [List]&lt;Uint8&gt; | Uniform data |
+| [List]&lt;Uint8&gt; | [Additional data](#additional-shader-data) |
 
 #### CShaderDefines
 | Type | Description |
 | --- | --- |
 | [List]&lt;[CString]&gt; | Strings |
-| Uint32 | field_14 |
+| Uint32 | Total length of shader define strings |
+
+#### Additional Shader Data
+All offsets described here are relative to the start of the data buffer at the end of the additional shader data.
+
+| Type | Description |
+| --- | --- |
+| Uint32 | Offset to string table |
+| Uint32 | Size of string table |
+| Uint32 | Offset to [serialized uniform table](#nshadercoresserializeduniform) |
+| Uint32 | Number of [serialized uniforms](#nshadercoresserializeduniform) |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
+| ... | Data buffer |
+
+#### NShaderCore::SSerializedUniform
+| Type | Description |
+| --- | --- |
+| Uint32 | Offset into string table |
+| Uint32 | Unknown |
+| Uint32 | Uniform index |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
