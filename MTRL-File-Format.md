@@ -56,7 +56,7 @@ The data in this form is zlib compressed.
 | --- | --- |
 | [CFourCC] | Type |
 | Uint16 | field_4 |
-| [List]&lt;NMaterialArchive::SShaderImportDesc&gt; | Shader import descs |
+| [List]&lt;[NMaterialArchive::SShaderImportDesc](#nmaterialarchivesshaderimportdesc)&gt; | Shader import descs |
 
 ### NMaterialArchive::SShaderImportDesc
 | Type | Description |
