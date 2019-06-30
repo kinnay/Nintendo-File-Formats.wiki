@@ -56,7 +56,7 @@ The shader header block ends with a struct containing relocation info:
 | 0x20 | 4 | Number of relocations |
 | 0x24 | 4 | Offset to relocation data (normally right behind the shader data) |
 
-The offsets are stored as 0xAAABBBBB, where AAA is a tag indicating the type of the offset and BBBBB is the actual offset (relative to the start of the shader header block data).
+All offsets are stored as 0xAAABBBBB, where AAA is a tag indicating the type of the offset and BBBBB is the actual offset (relative to the start of the shader header block data).
 
 | Tag | Description |
 | --- | --- |
