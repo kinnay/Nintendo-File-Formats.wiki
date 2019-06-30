@@ -14,7 +14,7 @@ The data in this form is zlib compressed.
 ## NMaterialFormat::SMaterialIdentifier
 | Type | Description |
 | --- | --- |
-| [CFourCC] | Material type |
+| [CFourCC] | [Material type](DKCTF-Enums#material-type) |
 | [List]&lt;[NMaterialFormat::CMaterialPermutation](#nmaterialformatcmaterialpermutation)&gt; | Permutation list |
 
 ### NMaterialFormat::CMaterialPermutation
@@ -56,7 +56,7 @@ A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader
 ### NMaterialArchive::SMaterialImportDesc
 | Type | Description |
 | --- | --- |
-| [CFourCC] | Type |
+| [CFourCC] | [Material type](DKCTF-Enums#material-type) |
 | Uint16 | Unknown (always 1) |
 | [List]&lt;[NMaterialArchive::SShaderImportDesc](#nmaterialarchivesshaderimportdesc)&gt; | Shader import descs |
 
