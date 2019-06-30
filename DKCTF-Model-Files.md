@@ -351,8 +351,8 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 ## NModelFormat::SMetaData
 | Type | Description |
 | --- | --- |
-| Uint32 | Unknown (always 4?) |
-| Uint32 | Size of model file without GPU chunk |
+| Uint32 | Unknown (always 4) |
+| Uint32 | Offset to GPU chunk data in model file |
 | [List]&lt;[NModelFormat::SReadBufferInfo](#nmodelformatsreadbufferinfo)&gt; | Buffer info |
 | [List]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Vertex buffers |
 | [List]&lt;[NModelFormat::SBufferInfo](#nmodelformatsbufferinfo)&gt; | Index buffers |
