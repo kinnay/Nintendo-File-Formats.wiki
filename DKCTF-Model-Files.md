@@ -203,11 +203,11 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 #### STextureUsageInfo
 | Type | Description |
 | --- | --- |
-| Uint32 | field_0 |
-| Uint32 | field_4 |
-| Uint32 | field_8 |
-| Uint32 | field_C |
-| Uint32 | field_10 |
+| Uint32 | Flags (always 0) |
+| Uint32 | [Texture filter](DKCTF-Enums#texture-filter) |
+| Uint32 | [Texture wrap (x)](DKCTF-Enums#texture-wrap) |
+| Uint32 | [Texture wrap (y)](DKCTF-Enums#texture-wrap)|
+| Uint32 | [Texture wrap (z)](DKCTF-Enums#texture-wrap)|
 
 #### CMaterialColorData
 | Type | Description |
