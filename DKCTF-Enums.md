@@ -13,3 +13,8 @@ This page lists enums used by more than one file format.
 | 1 | GX2_TEX_CLAMP_MODE_WRAP |
 | 2 | GX2_TEX_CLAMP_MODE_MIRROR |
 | 3 | GX2_TEX_CLAMP_MODE_MIRROR_ONCE |
+
+## Material Type
+| Type | Description |
+| --- | --- |
+| PHNG | Phong |
