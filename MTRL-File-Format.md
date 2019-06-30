@@ -64,9 +64,9 @@ A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader
 | Type | Description |
 | --- | --- |
 | Uint64 | Parameters (meaning depends on material type) |
-| Uint32 | Shader part index 1 |
-| Uint32 | Shader part index 2 |
-| Uint32 | Shader part index 3 |
+| Uint32 | Shader part index for vertex shader |
+| Uint32 | Shader part index for fragment shader |
+| Uint32 | Shader part index for geometry shader |
 | Uint32 | Unknown (always 0) |
 | [CShaderDefines](#cshaderdefines) | Shader defines |
 | [List]&lt;Uint8&gt; | [Additional data](#additional-shader-data) |
