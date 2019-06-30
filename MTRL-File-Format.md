@@ -63,7 +63,7 @@ A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader
 ### NMaterialArchive::SShaderImportDesc
 | Type | Description |
 | --- | --- |
-| Uint64 | Parameters (meaning depends on material type) |
+| Uint64 | Shader id |
 | Uint32 | Shader part index for vertex shader |
 | Uint32 | Shader part index for fragment shader |
 | Uint32 | Shader part index for geometry shader |
