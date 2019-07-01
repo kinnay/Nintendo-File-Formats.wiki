@@ -89,7 +89,7 @@
 ## CMayaSpline
 | Type | Description |
 | --- | --- |
-| [List]&lt;[CMayaSplineKnot](#cmayasplineknot)&gt; | Knots |
+| [List](#list)&lt;[CMayaSplineKnot](#cmayasplineknot)&gt; | Knots |
 | Float | Minimum |
 | Float | Maximum |
 | [EInfinityType](#einfinitytype) | Pre infinity |
