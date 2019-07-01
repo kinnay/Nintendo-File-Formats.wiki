@@ -77,10 +77,44 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 
 | ID | Type |
 | --- | --- |
-| 0 | CModelAnimUvDataSource |
+| 0 | [CModelAnimUvDataSource](#cmodelanimuvdatasource) |
 | 1 | CWindModelDataSource |
 | 2 | CCausticModelDataSource |
 | 3 | CFurModelDataSource |
+
+#### CModelAnimUvDataSource
+| Type | Description |
+| --- | --- |
+| [CEvalSystem](#cevalsystem) | Eval system |
+| [List]&lt;[CEvalId](#cevalid)&gt; | Eval ids |
+| [List]&lt;[CVector4i]&gt; | field_1C |
+| [List]&lt;Uint8&gt; | field_28 |
+
+#### CEvalSystem
+| Type | Description |
+| --- | --- |
+| [CEvalDataContext](#cevaldatacontext) | Eval data context |
+| Uint32 | field_4 |
+| Uint32 | field_8 |
+| Uint32 | field_C |
+
+#### CEvalDataContext
+| Type | Description |
+| --- | --- |
+| Uint32 | Number of input values |
+| Uint32 | Number of data handles |
+| Uint32[] | Input values |
+| [CEvalDataHandle](#cevaldatahandle)[] | Data handles |
+
+#### CEvalDataHandle
+| Type | Description |
+| --- | --- |
+| [List]&lt;Uint8&gt; | Data |
+
+#### CEvalId
+| Type | Description |
+| --- | --- |
+| Uint32 | Id |
 
 ### CMaterialCache::SData
 | Type | Description |
