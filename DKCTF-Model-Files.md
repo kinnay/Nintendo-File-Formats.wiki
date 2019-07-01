@@ -88,7 +88,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | [CString] | Name |
 | [CObjectId] | Material file id |
 | [CFourCC] | [Material type](DKCTF-Enums#material-type) |
-| Uint32 | Flags (indicate which material data ids are used) |
+| Uint32 | Material flags |
 | [List]&lt;[CMaterialData](#cmaterialdata)&gt; | Data list |
 
 #### CMaterialData
