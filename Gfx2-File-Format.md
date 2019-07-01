@@ -54,7 +54,7 @@ The shader header block ends with a struct containing relocation info:
 | 0x18 | 4 | Offset to string table (normally right behind the structs in the shader data) |
 | 0x1C | 4 | Always 0 |
 | 0x20 | 4 | Number of relocations |
-| 0x24 | 4 | Offset to relocation data (normally right behind the shader data) |
+| 0x24 | 4 | Offset to relocation table (normally right behind the shader data) |
 
 All offsets are stored as 0xAAABBBBB, where AAA is a tag indicating the type of the offset and BBBBB is the actual offset (relative to the start of the shader header block data).
 
@@ -63,4 +63,4 @@ All offsets are stored as 0xAAABBBBB, where AAA is a tag indicating the type of 
 | 0xCA7 | This offset points to a string in the string table |
 | 0xD06 | This offset points to other data |
 
-TODO: Document relocation data.
+The pointers in the shader structures are stored as offsets with tag as well. After the block has been loaded into memory, these offsets are turned into real pointers. The relocation table tells the loader which fields are offsets that need fixing. It contains a list of offsets (with tag) that point to the offsets that should be relocated.
