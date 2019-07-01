@@ -107,7 +107,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
 
 #### Material Data ID
-| Type | ID | Type | Uniform or class name |
+| ID | EMaterialDataId | Type | Uniform or class name |
 | --- | --- | --- | --- |
 | `GBUF` | 0 | Texture | |
 | `DIFT` | 1 | Texture | uc_diffuseMap<br>uc_diffuseMapTexCoordIndex |
