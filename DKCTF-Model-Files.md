@@ -232,7 +232,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 #### STextureUsageInfo
 | Type | Description |
 | --- | --- |
-| Uint32 | Flags (always 0) |
+| Uint32 | Flags |
 | Uint32 | [Texture filter](DKCTF-Enums#texture-filter) |
 | Uint32 | [Texture wrap (x)](DKCTF-Enums#texture-wrap) |
 | Uint32 | [Texture wrap (y)](DKCTF-Enums#texture-wrap)|
