@@ -94,9 +94,9 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | Type | Description |
 | --- | --- |
 | [CEvalDataContext](#cevaldatacontext) | Eval data context |
-| Uint32 | field_4 |
-| Uint32 | field_8 |
-| Uint32 | field_C |
+| Uint32 | Update function |
+| Uint32 | SetTime function |
+| Uint32 | SetPhase function |
 
 #### CEvalDataContext
 | Type | Description |
