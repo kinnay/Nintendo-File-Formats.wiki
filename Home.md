@@ -48,6 +48,9 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 * [Tileset files](NSMBU-Tilesets)
 * [Save data (rp_savedata.dat)](NSMBU-Save-Data)
 
+## Super Mario Maker 2
+* [Level files](SMM-2-Level-Files)
+
 ## Donkey Kong Country: Tropical Freeze (Wii U)
 * [PAK files (archives)](PAK-File-Format)
 * [ROOM files (game areas)](ROOM-File-Format)
