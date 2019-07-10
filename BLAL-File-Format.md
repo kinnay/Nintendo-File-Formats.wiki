@@ -1,3 +1,5 @@
+## [AAL](Home#aal) > Loop Asset List (BLAL)
+
 This file contains a loop asset list.
 
 | Offset | Size | Description |
