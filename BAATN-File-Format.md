@@ -1,3 +1,5 @@
+## [AAL](Home#aal) &gt; BAATN
+
 This is an audio attenuator file.
 
 | Offset | Size | Description |
