@@ -1,4 +1,4 @@
-A BFFNT file contains a font.
+## [NW4F](Home#nw4f) > Font File (FFNT)
 
 | Offset | Size | Description |
 | --- | --- | --- |
