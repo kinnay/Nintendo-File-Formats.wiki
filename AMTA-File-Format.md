@@ -1,4 +1,4 @@
-## [AAL](Home#aal) &gt; AMTA
+## [AAL](Home#aal) &gt; Audio Metadata (AMTA)
 
 This file is part of a [BARS](BARS-File-Format) file and contains metadata about an audio resource.
 
