@@ -1,4 +1,4 @@
-## [Sound Files](Sound-File-Overview) > Wave File (FWAV)
+## [NW4F](Home#nw4f) > [Sound Files](Sound-File-Overview) > Wave File (FWAV)
 
 This file contains wave sound data. It is always stored in a [wave archive](BFWAR-File-Format).
 
