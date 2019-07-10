@@ -1,4 +1,4 @@
-## [AGL](Home#agl) &gt; AAMP
+## [AGL](Home#agl) &gt; Graphics Parameters (AAMP)
 
 An AAMP file contains parameters for various graphical effects.
 
