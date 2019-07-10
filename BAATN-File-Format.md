@@ -1,4 +1,4 @@
-## [AAL](Home#aal) &gt; BAATN
+## [AAL](Home#aal) &gt; Audio Attenuator (BAATN)
 
 This is an audio attenuator file.
 
