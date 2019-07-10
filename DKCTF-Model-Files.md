@@ -1,3 +1,5 @@
+## [DKC:TF](Home#donkey-kong-country-tropical-freeze-wii-u) > Model File (CMDL/SMDL/WMDL)
+
 Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 
 | Type | Description |
