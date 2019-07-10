@@ -1,3 +1,5 @@
+## [AAL](Home#aal) &gt; BAGST
+
 This is an audio group file.
 
 | Offset | Size | Description |
