@@ -1,3 +1,5 @@
+## [NSMBU](Home#new-super-mario-bros-u) > Level Files
+
 NSMBU levels are Yaz0 compressed SARC archives. They contain another SARC archive with the same name as the outer archive, and optionally some actor and tileset files. If an actor file isn't found in the level archive it is loaded from the 'actor' folder. Tileset files are loaded from the 'unit' folder if they aren't found in the level archive.
 
 The internal SARC archive contains a 'course' folder with a `course[X].bin` file for each area and a `course[X]_bgdatL[Y].bin` file for each tile layer.
