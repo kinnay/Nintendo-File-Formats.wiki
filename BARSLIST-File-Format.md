@@ -1,3 +1,5 @@
+## [AAL]() &gt; BARSLIST
+
 A .barslist file contains an audio resource list.
 
 | Offset | Type | Description |
