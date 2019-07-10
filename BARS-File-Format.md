@@ -1,4 +1,4 @@
-## [AAL](Home#aal) &gt; BARS
+## [AAL](Home#aal) &gt; Audio Resource (BARS)
 
 A BARS file is an audio resource. BARS files are referenced by [BARSLIST files](BARSLIST-File-Format).
 
