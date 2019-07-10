@@ -66,4 +66,9 @@ The header is not encrypted.
 | 0xB | 1 | Creation day |
 | 0xC | 1 | Creation hour |
 | 0xD | 1 | Creation minute |
-| 0xE | 0x5BFB2 | Unknown |
+| 0xE | 2 | Unknown |
+| 0x10 | 0x14 | Unknown |
+| 0x24 | 4 | Random number seed |
+| 0x28 | 0xCC | Unknown |
+| 0xF4 | 0x20 | Level name (utf16) |
+| 0x104 | 0x5BEBC | Unknown |
