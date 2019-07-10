@@ -1,3 +1,5 @@
+## [AGL](Home#agl) &gt; AAMP
+
 An AAMP file contains parameters for various graphical effects.
 
 | File structure |
