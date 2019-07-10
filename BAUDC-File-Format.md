@@ -1,4 +1,4 @@
-## [AAL](Home#aal) &gt; Audio Unit Distance Curve (BAUDC)
+## [AAL](Home#aal) > Unit Distance Curve (BAUDC)
 
 This file is referenced by an [audio attenuator](BAATN-File-Format) and contains a unit distance curve.
 
