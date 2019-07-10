@@ -1,3 +1,5 @@
+## [AAL](Home#aal) &gt; BAUDC
+
 This file is referenced by an [audio attenuator](BAATN-File-Format) and contains a unit distance curve.
 
 | Offset | Size | Description |
