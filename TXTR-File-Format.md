@@ -1,3 +1,5 @@
+## [DKC:TF](Home#donkey-kong-country-tropical-freeze-wii-u) > Texture File (TXTR)
+
 Meta data: [NTextureFormat::SMetaData](#ntextureformatsmetadata)
 
 | Type | Description |
