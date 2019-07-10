@@ -15,7 +15,7 @@ The [file body](#file-body) is encrypted with AES-CBC. The following structure i
 | --- | --- | --- |
 | 0x0 | 16 | Initialization vector |
 | 0x10 | 4 x 4 | Random number generator state |
-| 0x20 | 16 | AES-CMAC of decrypted file |
+| 0x20 | 16 | AES-CMAC of decrypted data |
 
 The [ENL key generation algorithm](https://github.com/Kinnay/NintendoClients/wiki/ENL-Key-Generation) is used to generate the keys. However, instead of initializing the random number generator by seed, its internal state is initialized directly with the values from the structure above. Two keys are generated (with the same random number generator):
 1. A 16-byte key to decrypt the [file body](#file-body)
