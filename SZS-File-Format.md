@@ -1,3 +1,5 @@
+## [SEAD](Home#sead) > Yaz0 Compression (SZS)
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("Yaz0") |
