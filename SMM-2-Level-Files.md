@@ -58,7 +58,9 @@ The header is not encrypted.
 ## File Body
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | Unknown |
+| 0x0 | 4 | Unknown |
+| 0x4 | 2 | Time limit |
+| 0x6 | 2 | Unknown |
 | 0x8 | 2 | Creation year |
 | 0xA | 1 | Creation month |
 | 0xB | 1 | Creation day |
