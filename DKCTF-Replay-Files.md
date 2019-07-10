@@ -1,3 +1,5 @@
+## [DKC:TF](Home#donkey-kong-country-tropical-freeze-wii-u) > Replay File
+
 ## Header
 | Type | Description |
 | --- | --- |
