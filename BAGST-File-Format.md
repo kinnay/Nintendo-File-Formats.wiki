@@ -1,4 +1,4 @@
-## [AAL](Home#aal) &gt; BAGST
+## [AAL](Home#aal) > Audio Group (BAGST)
 
 This is an audio group file.
 
