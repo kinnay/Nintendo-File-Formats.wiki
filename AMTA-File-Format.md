@@ -1,3 +1,5 @@
+## [AAL](Home#aal) &gt; AMTA
+
 This file is part of a [BARS](BARS-File-Format) file and contains metadata about an audio resource.
 
 | Offset | Size | Description |
