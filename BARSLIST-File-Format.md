@@ -1,4 +1,4 @@
-## [AAL]() &gt; BARSLIST
+## [AAL](Home) &gt; BARSLIST
 
 A .barslist file contains an audio resource list.
 
