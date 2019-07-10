@@ -1,3 +1,5 @@
+## [NSMBU](Home#new-super-mario-bros-u) > Save Data (rp_savedata.dat)
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 0x10 | [Header](#header) |
