@@ -223,7 +223,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | [CColor4f] | field_10 |
 | [CColor4f] | field_20 |
 | [CColor4f] | field_30 |
-| Uint8 | field_40 |
+| Uint8 | Flags |
 | [CObjectId] | Texture 1 |
 | [STextureUsageInfo](#stextureusageinfo) | Usage info 1. *Only present if the `CObjectId` of this texture is nonzero.* |
 | [CObjectId] | Texture 2 |
