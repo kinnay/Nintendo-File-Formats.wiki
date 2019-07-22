@@ -130,7 +130,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 #### CMaterialData
 | Type | Description |
 | --- | --- |
-| [CFourCC] | [Data id](#material-data-id) |
+| [CFourCC] | [Data id](#ematerialdataid) |
 | Uint32 | Type |
 | | Data |
 
@@ -142,8 +142,8 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 4 | [CLayeredTextureData](#clayeredtexturedata) |
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
 
-#### Material Data ID
-| ID | EMaterialDataId | Type | Uniform name |
+#### EMaterialDataId
+| FourCC | ID | Type | Uniform name |
 | --- | --- | --- | --- |
 | `GBUF` | 0 | Texture | |
 | `DIFT` | 1 | Texture | uc_diffuseMap<br>uc_diffuseMapTexCoordIndex |
