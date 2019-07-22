@@ -143,7 +143,7 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | 5 | [CMaterialInt4Data](#cmaterialint4data) |
 
 #### Material Data ID
-| ID | EMaterialDataId | Type | Uniform or class name |
+| ID | EMaterialDataId | Type | Uniform name |
 | --- | --- | --- | --- |
 | `GBUF` | 0 | Texture | |
 | `DIFT` | 1 | Texture | uc_diffuseMap<br>uc_diffuseMapTexCoordIndex |
@@ -192,23 +192,23 @@ Meta data: [NModelFormat::SMetaData](#nmodelformatsmetadata)
 | `CONH` | 44 | Scalar | uc_constraintHeight |
 | `CONE` | 45 | Scalar | uc_constraintEllipseRatioSqr |
 | `FRBP` | 46 | Scalar | uc_furBendPower |
-| `SHDD` | 47 | Complex | CShaderModule_SpotShadowMap<br>CShaderModule_OmniShadowMap<br>CShaderModule_CascadedShadowMap<br>CShaderModule_SimpleShadowData<br>CShaderModule_ProjectedSimpleShadowData |
-| `SKIN` | 48 | Complex | CShaderModule_Skinned |
-| `DIMD` | 49 | Complex | CShaderModule_DIMScaleSample<br>CShaderModule_DIMTextureSizeSample<br>CShaderModule_DirectionalIrradianceMap |
-| `PDTA` | 50 | Complex | CShaderModule_Particle |
-| `LIT ` | 51 | Complex | CShaderModule_Lit<br>CShaderModule_OverflowLights |
-| `AUXF` | 52 | Complex | CShaderModule_AnimatedUvTransforms |
-| `WIND` | 53 | Complex | CShaderModule_WindAnimationData |
-| `WATR` | 54 | Complex | CShaderModule_WaterSurface<br>CShaderModule_WaterCurtain<br>CShaderModule_WaterUnderFullyFogged |
-| `DFXS` | 55 | Complex | CShaderModule_DepthFX |
-| `DFXN` | 56 | Complex | CShaderModule_DepthFX |
-| `CAUS` | 57 | Complex | CShaderModule_CausticData |
-| `FURC` | 58 | Complex | CShaderModule_FurData |
-| `INST` | 59 | Complex | CShaderModule_InstancedRender |
-| `DIFL` | 60 | Complex | CShaderModule_LayeredTexture (uc_diffuseMap) |
-| `SPCL` | 61 | Complex | CShaderModule_LayeredTexture (uc_specularMap) |
-| `ICNL` | 62 | Complex | |
-| `NRML` | 63 | Complex | CShaderModule_LayeredTexture (uc_normalMap) |
+| `SHDD` | 47 | CSimpleShadowMaterialData<br>CProjectedSimpleShaderMaterialData | |
+| `SKIN` | 48 | CSkinningMaterialData | |
+| `DIMD` | 49 | NBakedLighting::CDIMMaterialData | |
+| `PDTA` | 50 | CParticleMaterialData | |
+| `LIT ` | 51 | CLightMaterialData | |
+| `AUXF` | 52 | CAnimatedUVMaterialData | |
+| `WIND` | 53 | CWindAnimMaterialData | |
+| `WATR` | 54 | CWaterMaterialData | |
+| `DFXS` | 55 | CDepthFxSceneMaterialData | |
+| `DFXN` | 56 | CDepthFXNodeMaterialData | |
+| `CAUS` | 57 | CCausticMaterialData | |
+| `FURC` | 58 | CFurMaterialData | |
+| `INST` | 59 | CInstanceMaterialData | |
+| `DIFL` | 60 | CLayeredTextureData | uc_diffuseMap |
+| `SPCL` | 61 | CLayeredTextureData | uc_specularMap |
+| `ICNL` | 62 | CLayeredTextureData | |
+| `NRML` | 63 | CLayeredTextureData | uc_normalMap |
 
 #### CMaterialTextureTokenData
 | Type | Description |
