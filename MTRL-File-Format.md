@@ -80,10 +80,14 @@ A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader
 | Uint32 | Total length of shader define strings |
 
 #### Additional Shader Data
-All offsets described here are relative to the start of the data buffer at the end of the additional shader data.
-
 | Type | Description |
 | --- | --- |
+| [NShaderCore::SAdditionalDataHeader](#nshadercoresadditionaldataheader) | Header |
+| ... | Data buffer |
+
+#### NShaderCore::SAdditionalDataHeader
+All offsets described here are relative to the start of the data buffer behind this header.
+
 | Uint32 | Offset to string table |
 | Uint32 | Size of string table |
 | Uint32 | Offset to [serialized uniform table](#nshadercoresserializeduniform) |
@@ -104,7 +108,6 @@ All offsets described here are relative to the start of the data buffer at the e
 | Uint32 | Unknown |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
-| ... | Data buffer |
 
 #### NShaderCore::SSerializedUniform
 | Type | Description |
