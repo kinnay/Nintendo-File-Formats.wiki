@@ -94,10 +94,10 @@ All offsets described here are relative to the start of the data buffer behind t
 | Uint32 | Size of string table |
 | Uint32 | Offset to [serialized uniform table](#nshadercoresserializeduniform) |
 | Uint32 | Number of [serialized uniforms](#nshadercoresserializeduniform) |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
+| Uint32 | Offset of [uniform block data table](#cshaderuniformblockdata) |
+| Uint32 | Number of [uniform block data entries](#cshaderuniformblockdata) |
+| Uint32 | Offset to [shader vertex layout entries](#sshadervertexlayoutentry) |
+| Uint32 | Number of [shader vertex layout entries](#sshadervertexlayoutentry) |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
@@ -115,8 +115,20 @@ All offsets described here are relative to the start of the data buffer behind t
 | Type | Description |
 | --- | --- |
 | Uint32 | Offset into string table |
+| Uint32 | Uniform block data index |
+| Uint32 | Offset into uniform block data divided by 4 |
+
+#### CShaderUniformBlockData
+| Type | Description |
+| --- | --- |
+| Uint32 | Size |
+| Uint32 | Flags |
+
+#### SShaderVertexLayoutEntry
+| Type | Description |
+| --- | --- |
+| Uint32 | [Vertex component](DKCTF-Enums#vertex-component) |
 | Uint32 | Unknown |
-| Uint32 | Uniform index |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
