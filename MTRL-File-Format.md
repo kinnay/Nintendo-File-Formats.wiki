@@ -98,8 +98,8 @@ All offsets described here are relative to the start of the data buffer behind t
 | Uint32 | Number of [uniform block data entries](#cshaderuniformblockdata) |
 | Uint32 | Offset to [shader vertex layout entries](#sshadervertexlayoutentry) |
 | Uint32 | Number of [shader vertex layout entries](#sshadervertexlayoutentry) |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
+| Uint32 | Offset to bitmask (uint32) indicating [which matrices](#ecachedgraphicstransform) are used by this shader |
+| Uint32 | Always 1 |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
@@ -129,6 +129,19 @@ All offsets described here are relative to the start of the data buffer behind t
 | --- | --- |
 | Uint32 | [Vertex component](DKCTF-Enums#vertex-component) |
 | Uint32 | Unknown |
+
+#### ECachedGraphicsTransform
+| Value | Name |
+| --- | --- |
+| 0 | uc_modelToWorldMatrix |
+| 1 | uc_worldToModelMatrix |
+| 2 | uc_worldToViewMatrix |
+| 3 | uc_projectionMatrix |
+| 4 | uc_modelViewMatrix |
+| 5 | uc_modelViewProjectionMatrix |
+| 6 | uc_projectionInverseMatrix |
+| 7 | uc_normalMatrix |
+| 8 | uc_customMatrix0 |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
