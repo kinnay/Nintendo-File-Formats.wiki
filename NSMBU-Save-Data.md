@@ -50,7 +50,8 @@
 | 0x30 | 4 | Score |
 | 0x34 | 16 | Unknown |
 | 0x44 | 2 | Credits highscore (coins) |
-| 0x46 | 3 | Airship location ([world map location](#world-map-location) | 0x49 | 1 | Nabbit world number |
+| 0x46 | 3 | Airship location ([world map location](#world-map-location))
+| 0x49 | 1 | Nabbit world number |
 | 0x4A | 1 | Nabbit world number |
 | 0x4B | 1 | Unknown |
 | 0x4C | 1 | Unknown |
