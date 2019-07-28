@@ -18,6 +18,10 @@ This is a first-party library that mostly deals with shaders and textures.
 This is a tiny library that loads textures and shaders from gtx/gsh files.
 * [Gfx2 files (GX2 shaders and textures)](Gfx2-File-Format)
 
+## LMS
+This is a tiny library that reads message files.
+* [MSBT files (messages)](MSBT-File-Format)
+
 ## NW4F
 This is a middleware library for audio, ui, and model rendering.
 
