@@ -9,7 +9,7 @@ This page describes the general structure of files loaded by the LMS library. Th
 | 0x8 | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
 | 0xA | 2 | Unknown (always 0?) |
 | 0xC | 1 | Message encoding (0=UTF-8, 1=UTF-16, 2=UTF-32) |
-| 0xD | 1 | Unknown (always 3?) |
+| 0xD | 1 | Version number (always 3) |
 | 0xE | 2 | Number of blocks |
 | 0x10 | 2 | Unknown (always 0?) |
 | 0x12 | 4 | Filesize |
