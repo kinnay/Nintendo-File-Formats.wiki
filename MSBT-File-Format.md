@@ -1,6 +1,6 @@
 ## [LMS](Home#lms) > [Overview](LMS-File-Format) > Message File (MSBT)
 
-This file is identified by the magic number `MsgStdBn`. This file contains text strings that are looked by by label.
+This file is identified by the magic number `MsgStdBn`. This file contains text strings that are looked up by label.
 
 | Type | Description |
 | --- | --- |
