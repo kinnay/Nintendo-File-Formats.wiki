@@ -2,7 +2,7 @@
 
 A .barslist file contains an audio resource list.
 
-| Offset | Type | Description |
+| Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("ARSL") |
 | 0x4 | 2 | Endianness (0xFFFE for little endian) |
