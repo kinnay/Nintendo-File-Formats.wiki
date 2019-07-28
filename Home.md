@@ -21,6 +21,7 @@ This is a tiny library that loads textures and shaders from gtx/gsh files.
 ## LMS
 This is a tiny library that reads message files.
 * [MSBT files (messages)](MSBT-File-Format)
+* [MSBP files (projects)](MSBP-File-Format)
 
 ## NW4F
 This is a middleware library for audio, ui, and model rendering.
