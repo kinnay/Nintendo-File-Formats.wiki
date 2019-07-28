@@ -26,6 +26,9 @@ This is a tiny library that reads message files.
 ## NW4F
 This is a middleware library for audio, ui, and model rendering.
 
+`nw::g3d` / `nn::g3d`:
+* [BFRES files (model archives)](http://mk8.tockdom.com/wiki/BFRES_(File_Format))
+
 `nw::lyt` / `nn::ui2d`:
 * [BFFNT files (fonts)](BFFNT-File-Format)
 
