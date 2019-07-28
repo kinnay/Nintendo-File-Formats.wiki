@@ -31,4 +31,4 @@ This block contains the actual text strings.
 ## TSY1 Block
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 per message | Style index in MSBP file |
+| 0x0 | 4 per message | Style index in [MSBP file](MSBP-File-Format) |
