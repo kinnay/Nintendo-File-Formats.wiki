@@ -22,3 +22,37 @@ This page describes the general structure of files loaded by the LMS library. Th
 | 0x4 | 4 | Block size (without header) |
 | 0x8 | 8 | Padding |
 | 0x10 | | Block data |
+
+## Hash Tables
+Many items (such as messages in [msbt files](MSBT-File-Format) or colors in [msbp files](MSBP-File-Format)) are looked up by label. The labels are looked up with a hash table and are stored in a different block than the items themselves. In official files the hash table always has a fixed number of slots (101 in [msbt files](MSBT-File-Format), 29 in [msbp files](MSBP-File-Format)), even if it contains only a few labels.
+
+The following hash algorithm is used:
+
+```python
+def calc_hash(label, num_slots):
+    hash = 0
+    for char in label:
+        hash = hash * 0x492 + ord(char)
+    return (hash & 0xFFFFFFFF) % num_slots
+```
+
+The block with the labels contains the following data:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of slots |
+| 0x4 | 8 per slot | [Hash table slots](#hash-table-slot) |
+| | Labels |
+
+### Hash Table Slot
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of labels |
+| 0x4 | 4 | Offset to [labels](#label) |
+
+### Label
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Length of label string |
+| 0x1 | | Label string (without null terminator) |
+| | 4 | Item index |
