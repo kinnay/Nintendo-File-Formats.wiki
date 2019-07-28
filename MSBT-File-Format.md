@@ -6,8 +6,8 @@ This file is identified by the magic number `MsgStdBn`. This file contains text 
 | --- | --- |
 | LBL1 | [Message labels](#message-labels) |
 | TXT2 | [Message strings](#txt2-block) |
-| ATR1 | Attributes |
-| TSY1 | Text style |
+| ATR1 | [Attributes](#atr1-block) |
+| TSY1 | [Text style](#tsy1-block) |
 
 ## LBL1 Block
 Labels are looked up with a hash table. In official files, the hash table always has 101 slots, even if it contains only a few labels. The following hash algorithm is used:
@@ -53,6 +53,11 @@ This block contains the actual text strings.
 ## ATR1 Block
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Unknown |
-| 0x4 | 4 | Attribute size |
+| 0x0 | 4 | Number of attributes |
+| 0x4 | 4 | Bytes per attribute |
 | 0x8 | | Attributes |
+
+## TSY1 Block
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 per message | Style index in MSBP file |
