@@ -6,7 +6,7 @@ This page describes the general structure of files loaded by the LMS library. Th
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 8 | Magic number |
-| 0x8 | 2 | Endianness (0xFEFF) |
+| 0x8 | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
 | 0xA | 2 | Unknown (always 0?) |
 | 0xC | 1 | Encoding (0=UTF-8, 1=UTF-16, 2=UTF-32) |
 | 0xD | 1 | Unknown (always 3?) |
