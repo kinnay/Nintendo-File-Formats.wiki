@@ -102,12 +102,12 @@ All offsets described here are relative to the start of the data buffer behind t
 | Uint32 | Always 1 |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
+| Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for vertex shader |
+| Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for vertex shader |
+| Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for pixel shader |
+| Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for pixel shader |
+| Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for geometry shader |
+| Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for geometry shader |
 | Uint32 | Unknown |
 | Uint32 | Unknown |
 
@@ -142,6 +142,12 @@ All offsets described here are relative to the start of the data buffer behind t
 | 6 | uc_projectionInverseMatrix |
 | 7 | uc_normalMatrix |
 | 8 | uc_customMatrix0 |
+
+#### NShaderCore::SConstantBufferRef
+| Type | Description |
+| --- | --- |
+| 0x0 | Uniform block index |
+| 0x4 | Uniform block location |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
