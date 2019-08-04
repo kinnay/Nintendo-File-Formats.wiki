@@ -86,7 +86,7 @@ A shader part contains a Gfx2 shader. Shader parts are referenced by the [shader
 | ... | Data buffer |
 
 #### NShaderCore::SAdditionalDataHeader
-All offsets described here are relative to the start of the data buffer behind this header.
+The first 6 offsets in the table below are relative to the start of the data buffer behind this header. The remaining offsets are relative to the start of the constant buffer.
 
 | Type | Description |
 | --- | --- |
@@ -100,16 +100,16 @@ All offsets described here are relative to the start of the data buffer behind t
 | Uint32 | Number of [shader vertex layout entries](#sshadervertexlayoutentry) |
 | Uint32 | Offset to bitmask (uint32) indicating [which matrices](#ecachedgraphicstransform) are used by this shader |
 | Uint32 | Always 1 |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
+| Uint32 | Offset to constant buffer |
+| Uint32 | Size of constant buffer |
 | Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for vertex shader |
 | Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for vertex shader |
 | Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for pixel shader |
 | Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for pixel shader |
 | Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for geometry shader |
 | Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for geometry shader |
-| Uint32 | Unknown |
-| Uint32 | Unknown |
+| Uint32 | Offset to [serialized shader bindings](nshadercoresserializedshaderbinding) |
+| Uint32 | Number of [serialized shader bindings](nshadercoresserializedshaderbinding) |
 
 #### NShaderCore::SSerializedUniform
 | Type | Description |
@@ -146,8 +146,15 @@ All offsets described here are relative to the start of the data buffer behind t
 #### NShaderCore::SConstantBufferRef
 | Type | Description |
 | --- | --- |
-| 0x0 | Uniform block index |
-| 0x4 | Uniform block location |
+| Uint32 | Uniform block location |
+| Uint32 | Uniform block index |
+
+#### NShaderCore::SSerializedShaderBinding
+| Type | Description |
+| --- | --- |
+| Uint32 | Offset into string table |
+| Uint32 | Unknown |
+| Uint32 | Unknown |
 
 ## NMaterialFormat::SMetaData
 | Type | Description |
