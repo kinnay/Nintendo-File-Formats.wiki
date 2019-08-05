@@ -122,7 +122,7 @@ The first 6 offsets in the table below are relative to the start of the data buf
 | Type | Description |
 | --- | --- |
 | Uint32 | Size |
-| Uint32 | Flags |
+| Uint32 | Flags:<br>`0x1`: This block uses the global transform cache |
 
 #### SShaderVertexLayoutEntry
 | Type | Description |
