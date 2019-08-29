@@ -19,7 +19,7 @@ This is a tiny library that loads textures and shaders from gtx/gsh files.
 * [Gfx2 files (GX2 shaders and textures)](Gfx2-File-Format)
 
 ## LMS
-LMS (LibMessageStudio) is a tiny library that reads message files.
+LMS/LibMessageStudio is a tiny library that loads message files.
 * [MSBT files (messages)](MSBT-File-Format)
 * [MSBP files (projects)](MSBP-File-Format)
 
