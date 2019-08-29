@@ -141,7 +141,7 @@ If type is 9:
 This block contains [labels](LMS-File-Format#hash-tables) for the SYL3 block.
 
 ## CTI1 Block
-This block contains a bunch of mstxt filenames.
+This block contains the names of the source files that the [MSBT files](MSBT-File-Format) were generated from. The source files have the .mstxt extension.
 
 | Offset | Size | Description |
 | --- | --- | --- |
