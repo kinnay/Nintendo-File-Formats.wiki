@@ -108,8 +108,8 @@ The first 6 offsets in the table below are relative to the start of the data buf
 | Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for pixel shader |
 | Uint32 | Offset to [constant buffer refs](#nshadercoresconstantbufferref) for geometry shader |
 | Uint32 | Number of [constant buffer refs](#nshadercoresconstantbufferref) for geometry shader |
-| Uint32 | Offset to [serialized shader bindings](nshadercoresserializedshaderbinding) |
-| Uint32 | Number of [serialized shader bindings](nshadercoresserializedshaderbinding) |
+| Uint32 | Offset to [serialized shader bindings](#nshadercoresserializedshaderbinding) |
+| Uint32 | Number of [serialized shader bindings](#nshadercoresserializedshaderbinding) |
 
 #### NShaderCore::SSerializedUniform
 | Type | Description |
