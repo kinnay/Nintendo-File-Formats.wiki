@@ -58,6 +58,7 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 
 ## Super Mario Maker 2
 * [Level files](SMM-2-Level-Files)
+* [Ninji ghost files](SMM-2-Ninji-Ghosts)
 
 ## Donkey Kong Country: Tropical Freeze (Wii U)
 * [PAK files (archives)](PAK-File-Format)
