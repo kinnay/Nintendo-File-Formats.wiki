@@ -40,22 +40,20 @@ Replay data is stored in little endian byte order. The replay frames are stored 
 | 0x0 | 1 | `0xAB`<br>`A`: Flags<br>`B`: [Player state](#player-state) |
 | 0x1 | 2 | X position |
 | 0x3 | 2 | Y position |
-| 0x5 | | Parameters (depend on flags) |
 
-### Parameters
-If flags & 4:
+If `flags & 4`:
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x5 | 1 | Unknown |
 
-If flags & 2 but not flags & 4:
+If `flags & 2` but not `flags & 4`:
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x5 | 1 | Unknown (`X`) |
 
-If X & 7 != 1:
+If `X & 7 != 1`:
 
 | Offset | Size | Description |
 | --- | --- | --- |
