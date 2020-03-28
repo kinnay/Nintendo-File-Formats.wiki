@@ -7,7 +7,7 @@ A decompressed ghost always uses exactly 0x24A36 bytes:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 0x3C | [File header](#file-header) |
-| 0x3C | 0x249FA | [Replay frames](#replay-frames) |
+| 0x3C | 0x249FA | [Replay frames](#replay-frame) |
 
 ## File Header
 The header is stored in big endian byte order.
