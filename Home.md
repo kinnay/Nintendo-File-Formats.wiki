@@ -74,4 +74,4 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 
 ## Tomorrow Corporation
 This company has developed Switch games such as Human Resource Machine and 7 Billion Humans.
-* [PAK files (archives)](PAK-File-Format)
+* [PAK files (archives)](PAK-File-Format-(Tomorrow-Corporation))
