@@ -71,3 +71,7 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 * [MTRL files (materials)](MTRL-File-Format)
 * [LDTA files (loose data)](LDTA-File-Format)
 * [Super guide / replay files](DKCTF-Replay-Files)
+
+## Tomorrow Corporation
+This company has developed Switch games such as Human Resource Machine and 7 Billion Humans.
+* [PAK files (archives)](PAK-File-Format)
