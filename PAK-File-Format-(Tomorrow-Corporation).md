@@ -1,3 +1,5 @@
+## [Tomorrow Corporation](Home#tomorrow-corporation) > Archive (PAK)
+
 This is a simple archive file. It uses little endian byte order.
 
 All files are aligned to 0x40 bytes and are padded like this: PADPADPADPA...
