@@ -35,7 +35,7 @@ This file describes the collision behavior of the tile. It contains one instance
 | C | Extra parameters |
 | D | [Collision parameters](#collision-parameters-rails) |
 | E | [Collision type](#collision-type) |
-| `.` | Unused |
+| `.` | Unknown or unused |
 
 ### Collision Type
 | Value | Description |
