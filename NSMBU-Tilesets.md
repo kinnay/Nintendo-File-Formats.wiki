@@ -26,14 +26,16 @@ This file describes the collision behavior of the tile. It contains one instance
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | `.......A..BBCCCC` |
+| 0x0 | 8 | `....AA.BCCDDEEEE` |
 
 | Field | Description |
 | --- | --- |
 | A | Terrain type |
-| B | [Collision parameter](#collision-parameters) |
-| C | [Collision type](#collision-type) |
-| `.` | Unknown or padding |
+| B | Solidity |
+| C | Extra parameters |
+| D | [Collision parameters](#collision-parameters-rails) |
+| E | [Collision type](#collision-type) |
+| `.` | Unused |
 
 ### Collision Type
 | Value | Description |
