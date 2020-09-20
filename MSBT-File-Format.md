@@ -21,7 +21,9 @@ This block contains the actual text strings.
 | 0x4 | 4 per message | Offsets to message strings | 
 | | | Null-terminated message strings |
 
-A message string may contain tags, which contain control information about the text. A tag is indicated by character 0xE or 0xF. Character 0xE is always followed by the following data:
+A message string may contain tags, which contain control information about the text. A tag is indicated by character 0xE or 0xF.
+
+Character 0xE is always followed by the following data:
 
 | Offset | Size | Description |
 | --- | --- | --- |
