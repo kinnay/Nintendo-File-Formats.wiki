@@ -36,6 +36,17 @@ Note that the size of this tag depends on both the message encoding (which defin
 
 Character 0xF is a bit different. It always takes up exactly 6 bytes (including the 0xF character). Its purpose is unknown.
 
+Command type 0 seems to contain predefined commands, while all other command types are game-specific. The following subcommands seem to be defined under command type 0:
+
+| ID | Description | Parameters |
+| --- | --- | --- |
+| 0 | Ruby |
+| 1 | Font |
+| 2 | Size | 16-bit integer (font size) |
+| 3 | Color | 4 8-bit integers (RGBA) |
+
+However, it's up to the game to implement these commands, so they are not necessarily supported by every game.
+
 ## ATR1 Block
 This block contains attributes for each message. The format of the attributes is game-specific. Depending on the game, the attributes may contain offsets to strings that are stored behind the attribute table.
 
