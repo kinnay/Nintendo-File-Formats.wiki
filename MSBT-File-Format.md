@@ -10,7 +10,7 @@ This file is identified by the magic number `MsgStdBn`. It contains text strings
 | TSY1 | [Text style](#tsy1-block) |
 
 ## LBL1 Block
-This block contains [labels](LMS-File-Format#hash-tables) for the TXT2 and TSY1 blocks.
+This block contains [labels](LMS-File-Format#hash-tables) for the TXT2, ATR1 and TSY1 blocks.
 
 ## TXT2 Block
 This block contains the actual text strings.
