@@ -38,14 +38,14 @@ Character 0xF is a bit different. It always takes up exactly 6 bytes (including 
 
 Command type 0 seems to contain predefined commands, while all other command types are game-specific. The following subcommands seem to be defined under command type 0:
 
-| ID | Description | Parameters |
-| --- | --- | --- |
+| ID | Description |
+| --- | --- |
 | 0 | Ruby |
 | 1 | Font |
-| 2 | Size | 16-bit integer (font size) |
-| 3 | Color | 4 8-bit integers (RGBA) |
+| 2 | Size |
+| 3 | Color |
 
-However, it's up to the game to implement these commands, so they are not necessarily supported by every game.
+However, it's up to the game to implement these commands. The parameters are game-specific and not all subcommands may be supported.
 
 ## ATR1 Block
 This block contains attributes for each message. The format of the attributes is game-specific. Depending on the game, the attributes may contain offsets to strings that are stored behind the attribute table.
