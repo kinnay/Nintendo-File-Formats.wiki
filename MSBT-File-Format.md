@@ -22,13 +22,14 @@ This block contains the actual text strings.
 | | | Null-terminated message strings |
 
 ## ATR1 Block
-This block contains attributes for each message. The format of the attributes is game-specific.
+This block contains attributes for each message. The format of the attributes is game-specific. Depending on the game, the attributes may contain offsets to strings that are stored behind the attribute table.
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Number of attributes |
 | 0x4 | 4 | Bytes per attribute |
 | 0x8 | | Attributes |
+| | | Strings |
 
 ## TSY1 Block
 | Offset | Size | Description |
