@@ -22,6 +22,8 @@ This block contains the actual text strings.
 | | | Null-terminated message strings |
 
 ## ATR1 Block
+This block contains attributes for each message. The format of the attributes is game-specific.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Number of attributes |
