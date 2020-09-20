@@ -34,7 +34,7 @@ Character 0xE is always followed by the following data:
 
 Note that the size of this tag depends on both the message encoding (which defines the size of the 0xE character) and on the size of the parameters.
 
-Character 0xF is a bit different, as it always has a fixed size. The command type is stored right after the 0xF character. Then it is padded until the whole tag (including the 0xF character) takes up exactly 6 bytes. It's not possible for this tag to have additional parameters besides the command type.
+Character 0xF is a bit different. It always takes up exactly 6 bytes (including the 0xF character). Its purpose is unknown.
 
 ## ATR1 Block
 This block contains attributes for each message. The format of the attributes is game-specific. Depending on the game, the attributes may contain offsets to strings that are stored behind the attribute table.
