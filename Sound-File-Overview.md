@@ -1,6 +1,6 @@
 ## [NW4F](Home#nw4f) > Sound File Overview
 
-This page describes some general data structures seen in a BFSAR file and its subfiles. Each sound file is divided into one or more blocks, which are all aligned to 32 bytes.
+This page describes some general data structures seen in a [BFSAR file](BFSAR-File-Format) and its subfiles. Each sound file is divided into one or more blocks, which are all aligned to 32 bytes.
 
 ## File Header
 The header is padded with null bytes until it contains a multiple of 32 bytes.
