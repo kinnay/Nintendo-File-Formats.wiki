@@ -138,7 +138,7 @@ Every optional field takes up exactly 4 bytes (if present). The user param field
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Number of entries (up to 2) |
-| 0x4 | | One byte per entry |
+| 0x4 | | Unknown (one byte per entry) |
 
 #### Wave Sound Info
 | Offset | Size | Description |
