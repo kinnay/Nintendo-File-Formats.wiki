@@ -27,8 +27,6 @@ Blocks are looked up by id, so their order doesn't matter.
 | 0x8 | 4 | Size |
 
 ### Section Reference
-Offsets to sections within a block often have a type id as well, but in this case the order usually does matter.
-
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Type id |
