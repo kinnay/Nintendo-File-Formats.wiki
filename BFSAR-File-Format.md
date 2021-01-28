@@ -132,7 +132,13 @@ Every optional field takes up exactly 4 bytes (if present). The user param field
 | 0x1 | 1 | Unknown |
 | 0x2 | 1 | Unknown |
 | 0x3 | 1 | Unknown |
-| 0x4 | 8 | Unknown [reference] (0x0100) |
+| 0x4 | 8 | [Reference] to [track channel info](#track-channel-info) (0x0100) |
+
+#### Track Channel Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of entries (up to 2) |
+| 0x4 | | One byte per entry |
 
 #### Wave Sound Info
 | Offset | Size | Description |
