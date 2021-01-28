@@ -132,7 +132,7 @@ Every optional field takes up exactly 4 bytes (if present). The user param field
 | 0x1 | 1 | Unknown |
 | 0x2 | 1 | Unknown |
 | 0x3 | 1 | Unknown |
-| 0x4 | 8 | Unknown [reference] |
+| 0x4 | 8 | Unknown [reference] (0x0100) |
 
 #### Wave Sound Info
 | Offset | Size | Description |
