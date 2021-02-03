@@ -66,7 +66,7 @@ This section contains named shader programs that reference shaders from the shad
 ### Shader Variation Section
 A single shader program may have different variations. Variations are defined by a set of macros, each of which can be set to a predefined set of values. Every possible combination of macro values has its own shader binaries, so the number of shader binaries in a program grows exponentially with its number of variation macros. This is why some sharcfb files are much bigger than others.
 
-Each shader program has two shader variation sections. The first one defines the possible values of each shader macro. In this section, the symbol name is an empty string. The second section only has one value per macro: its default value. In the first section, the symbol name is always an empty string.
+Each shader program has two shader variation sections. The first one defines the possible values of each shader macro. The second section only has one value per macro: its default value. In the first section, the symbol name is always an empty string.
 
 | Offset | Size | Description |
 | --- | --- | --- |
