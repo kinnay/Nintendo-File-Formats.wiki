@@ -37,7 +37,7 @@ In little endian mode, the whole header is swapped (even the magic number).
 | aglshpp | Shadow pre pass |
 | aglofx | Occluded effect |
 
-## AAMP Body
+## PMAA Body
 The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list.
 
 ### Parameter List
