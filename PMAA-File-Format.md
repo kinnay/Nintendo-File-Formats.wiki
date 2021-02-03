@@ -1,20 +1,22 @@
-## [AGL](Home#agl) &gt; Graphics Parameters (AAMP)
+## [AGL](Home#agl) &gt; Graphics Parameters (PMAA)
 
-An AAMP file contains parameters for various graphical effects.
+A PMAA file contains parameters for various graphical effects.
 
 | File structure |
 | --- |
-| [AAMP Header](#aamp-header) |
-| [AAMP Body](#aamp-body) |
+| [PMAA Header](#pmaa-header) |
+| [PMAA Body](#pmaa-body) |
 
-## AAMP Header
+## PMAA Header
+In little endian mode, the whole header is swapped (even the magic number).
+
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Magic number ("AAMP") |
-| 0x4 | 4 | Unknown, always 0x01000000 |
-| 0x8 | 4 | Endianness: 0x01000000 indicates little endian |
+| 0x0 | 4 | Magic number (`PMAA`) |
+| 0x4 | 4 | Version number |
+| 0x8 | 4 | Always 1. This value is used to detect the endianess of the file. |
 | 0xC | 4 | Filesize |
-| 0x10 | 4 | Version |
+| 0x10 | 4 | Effect version |
 | 0x14 | 4 | Length of null-terminated effect name |
 | 0x18 | | Null-terminated effect name |
 
