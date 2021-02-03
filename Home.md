@@ -11,7 +11,7 @@ This is a first-party audio framework that uses [nw::snd / nn::atk](#NW4F) inter
 
 ## AGL
 This is a first-party library that mostly deals with shaders and textures.
-* [AAMP files (graphics parameters)](AAMP-File-Format)
+* [PMAA files (graphics parameters)](PMAA-File-Format)
 * [SHARCFB files (binary shader archives)](SHARCFB-File-Format)
 
 ## GFD
