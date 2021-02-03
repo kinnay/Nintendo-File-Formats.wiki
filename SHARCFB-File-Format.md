@@ -55,7 +55,8 @@ This section contains named shader programs that reference shaders from the shad
 | 0x4 | 4 | Length of name string (including null terminator) |
 | 0x8 | 4 | A bitfield defining the kind of shaders in this program:<br>`0x1`: Vertex shader<br>`0x2`: Pixel shader<br>`0x4`: Geometry shader<br><br>A shader program must contain a vertex and a pixel shader and may optionally contain a geometry shader. |
 | 0xC | 4 | Index of first shader binary (`base_index`) |
-| 0x10 | | Shader variation section |
+| 0x10 | | Null-terminated name string |
+| | | Shader variation section |
 | | | Variation symbol section |
 | | | Shader symbol section (uniform vars) |
 | | | Shader symbol section (uniform blocks) |
