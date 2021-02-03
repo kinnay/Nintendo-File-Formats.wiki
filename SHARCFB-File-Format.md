@@ -11,8 +11,8 @@ A SHARCFB file contains compiled shaders.
 ## Header
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Magic number ("BAHS") |
-| 0x4 | 4 | Unknown (always 8) |
+| 0x0 | 4 | Magic number:<br>- Big endian: `SHAB`<br>- Little endian: `BAHS` |
+| 0x4 | 4 | Version number |
 | 0x8 | 4 | Filesize |
 | 0xC | 4 | Endianness: 0x01000000 indicates little endian |
 | 0x10 | 4 | Unknown (always 0) |
