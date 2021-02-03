@@ -9,12 +9,14 @@ A SHARCFB file contains compiled shaders.
 | [Shader program section](#shader-program-section) |
 
 ## Header
+In little endian mode, the whole header is swapped (even the magic number).
+
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Magic number:<br>- Big endian: `SHAB`<br>- Little endian: `BAHS` |
+| 0x0 | 4 | Magic number: `SHAB` |
 | 0x4 | 4 | Version number |
 | 0x8 | 4 | Filesize |
-| 0xC | 4 | Endianness: 0x01000000 indicates little endian |
+| 0xC | 4 | Always 1. This value is used to detect the endianness of the file. |
 | 0x10 | 4 | Unknown (always 0) |
 | 0x14 | 4 | Length of filename string (including null terminator) |
 | 0x18 | | Filename string (null-terminated) |
