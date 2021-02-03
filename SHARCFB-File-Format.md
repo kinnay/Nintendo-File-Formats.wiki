@@ -34,7 +34,7 @@ This section contains the compiled shader binaries.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Size (or offset to next shader binary) |
-| 0x4 | 4 | Type: 0=GX2VertexShader, 1=GX2PixelShader, 2=GX2GeometryShader |
+| 0x4 | 4 | Type:<br>0 = GX2VertexShader<br>1 = GX2PixelShader<br>2 = GX2GeometryShader |
 | 0x8 | 4 | Offset to shader data |
 | 0xC | 4 | Size of shader data |
 | 0x10 | | Shader data. This uses the same format as the GX2 structures, but pointers are stored as offsets relative to the start of the shader data. |
