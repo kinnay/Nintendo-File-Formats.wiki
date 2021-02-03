@@ -56,15 +56,17 @@ This section contains named shader programs that reference shaders from the shad
 | 0x8 | 4 | A bitfield defining the kind of shaders in this program:<br>`0x1`: Vertex shader<br>`0x2`: Pixel shader<br>`0x4`: Geometry shader<br><br>A shader program must contain a vertex and a pixel shader and may optionally contain a geometry shader. |
 | 0xC | 4 | Index of first shader binary (`base_index`) |
 | 0x10 | | Null-terminated name string |
-| | | Shader variation section |
-| | | Variation symbol section |
+| | | Shader variation section (possible values) |
+| | | Shader variation section (symbols / default values) |
 | | | Shader symbol section (uniform vars) |
 | | | Shader symbol section (uniform blocks) |
-| | | Shader symbol section (Sampler vars) |
-| | | Shader symbol section (Attrib vars) |
+| | | Shader symbol section (sampler vars) |
+| | | Shader symbol section (attrib vars) |
 
 ### Shader Variation Section
 A single shader program may have different variations. Variations are defined by a set of macros, each of which can be set to a predefined set of values. Every possible combination of macro values has its own shader binaries, so the number of shader binaries in a program grows exponentially with its number of variation macros. This is why some sharcfb files are much bigger than others.
+
+Each shader program has two shader variation sections. The first one defines the possible values of each shader macro. In this section, the symbol name is an empty string. The second section only has one value per macro: its default value. In the first section, the symbol name is always an empty string.
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -90,29 +92,12 @@ Now load the vertex shader from `variation_index`, the pixel shader from `variat
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Size (or offset to next variation macro) |
-| 0x4 | 4 | Length of name string (including null terminator) |
-| 0x8 | 4 | Number of possible values |
-| 0xC | 4 | Unknown (always 1?) |
-| 0x10 | | Null-terminated name string |
-| | | List of possible values. These are null-terminated strings stored directly after each other (without padding) |
-
-### Variation Symbol Section
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0 | 4 | Size of this section |
-| 0x4 | 4 | Number of variation symbols |
-| 0x8 | | Variation symbols |
-
-#### Variation Symbol
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0 | 4 | Size (or offset to next variation symbol) |
-| 0x4 | 4 | Length of variation macro name |
-| 0x8 | 4 | Length of default value |
+| 0x4 | 4 | Length of macro name |
+| 0x8 | 4 | Number of values |
 | 0xC | 4 | Length of symbol name |
 | 0x10 | | Variation macro name (null-terminated) |
-| | | Default value string (null-terminated) |
-| | | Symbol name string (null-terminated) |
+| | | List of values. These are null-terminated strings stored directly after each other (without padding) |
+| | | Symbol name (null-terminated) |
 
 ### Shader Symbol Section
 | Offset | Size | Description |
