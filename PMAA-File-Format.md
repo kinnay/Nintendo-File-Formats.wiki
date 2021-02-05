@@ -14,7 +14,7 @@ In little endian mode, the whole header is swapped (even the magic number).
 | --- | --- | --- |
 | 0x0 | 4 | Magic number (`PMAA`) |
 | 0x4 | 4 | Version number |
-| 0x8 | 4 | Always 1. This value is used to detect the endianess of the file. |
+| 0x8 | 4 | Endianness (0=big, 1=little) |
 | 0xC | 4 | Filesize |
 | 0x10 | 4 | Effect version |
 | 0x14 | 4 | Length of null-terminated effect name |
