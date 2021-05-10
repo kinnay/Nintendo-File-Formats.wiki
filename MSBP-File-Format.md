@@ -1,6 +1,6 @@
 ## [LMS](Home#lms) > [Overview](LMS-File-Format) > Project File (MSBP)
 
-This file is identified by the magic number `MsgPrjBn`. This file contains style information for text messages.
+This file is identified by the magic number `MsgPrjBn`. This file defines various metadata for [MSBT files](MSBT-File-Format), such as control tags.
 
 | Type | Description |
 | --- | --- |
