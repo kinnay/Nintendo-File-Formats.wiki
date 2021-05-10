@@ -57,7 +57,8 @@ Every string is null-terminated. If the string contains an odd number of bytes, 
 | 0x4 | 4 | Offset of relocation table (see [file header](#file-header)) |
 | 0x8 | 4 | Number of sections |
 | 0xC | 4 | Padding |
-| 0x10 | | [Sections](#relocation-section)
+| 0x10 | | [Sections](#relocation-section) |
+| | | [Relocations](#relocation-entry) |
 
 ### Relocation Section
 | Offset | Size | Description |
@@ -65,8 +66,8 @@ Every string is null-terminated. If the string contains an odd number of bytes, 
 | 0x0 | 8 | Memory address |
 | 0x8 | 4 | File offset |
 | 0xC | 4 | File size |
-| 0x10 | 4 | Number of relocations (1) |
-| 0x14 | 4 | Number of relocations (2) |
+| 0x10 | 4 | Index of first relocation |
+| 0x14 | 4 | Number of relocations |
 
 ### Relocation Entry
 | Offset | Size | Description |
