@@ -16,8 +16,21 @@ The subfiles are stored compressed behind the relocation table. The filesize in 
 | 0x38 | 8 | Unknown |
 | 0x40 | 8 | Address of archive name |
 | 0x48 | | File info pointers |
+| | | 40 unknown bytes per subfile (all 0?) |
+| | | [Dictionary section](#dictionary-section) |
 
 ### File Info Pointer
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | Address of ASST0 block |
+| 0x0 | 8 | Address of [ASST block](#asst-block) |
+
+## ASST Block
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 16 | [Block header](#block-header) (`ASST`) |
+| 0x10 | 1 | Unknown |
+| 0x11 | 1 | Unknown |
+| 0x12 | 2 | Unknown |
+| 0x14 | 4 | Unknown |
+| 0x18 | 4 | Unknown |
+| 0x1C | 20 | Unknown |
