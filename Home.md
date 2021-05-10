@@ -44,6 +44,7 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFSEQ files (sequence sounds)](BFSEQ-File-Format)
 
 `nn::bezel`:
+* [Overview](Bezel-File-Format)
 * [BEA files (bezel archives)](BEA-File-Format)
 
 ## SEAD
