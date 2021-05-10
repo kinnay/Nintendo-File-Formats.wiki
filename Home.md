@@ -35,6 +35,7 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFFNT files (fonts)](BFFNT-File-Format)
 
 `nw::snd` / `nn::atk`:
+* [Overview](Sound-File-Overview)
 * [BFSAR files (sound archives)](BFSAR-File-Format)
 * [BFGRP files (sound groups)](BFGRP-File-Format)
 * [BFBNK files (instrument banks)](BFBNK-File-Format)
