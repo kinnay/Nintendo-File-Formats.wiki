@@ -1,5 +1,5 @@
 ## AAL
-This is a first-party audio framework that uses [nw::snd / nn::atk](#NW4F) internally.
+This is a first-party audio framework that uses [nw::snd / nn::atk](#nintendoware) internally.
 
 * [BARSLIST files (audio resource lists)](BARSLIST-File-Format)
 * [BARS files (audio resources)](BARS-File-Format)
@@ -23,8 +23,9 @@ LMS/LibMessageStudio is a tiny library that loads message files.
 * [Overview](LMS-File-Format)
 * [MSBT files (messages)](MSBT-File-Format)
 * [MSBP files (projects)](MSBP-File-Format)
+* MSBF files (flow charts)
 
-## NW4F
+## NintendoWare
 This is a middleware library for audio, ui, and model rendering.
 
 `nw::g3d` / `nn::g3d`:
