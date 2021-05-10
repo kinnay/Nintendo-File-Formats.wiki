@@ -1,6 +1,6 @@
 ## [NintendoWare](Home#nintendoware) > Bezel
 
-This pages describes the file format that used by the Bezel engine.
+This pages describes the file format that is used by the Bezel engine.
 
 In general, files used by the Bezel engine have the following structure:
 
