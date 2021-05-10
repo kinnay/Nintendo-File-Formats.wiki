@@ -32,16 +32,18 @@ A message string may contain control tags, which may for example change the styl
 
 Character 0xF marks the end of a region that is affected by a control tag. This character always takes up exactly 6 bytes (including the 0xF character), regardless of the character encoding.
 
+All tags and their parameters are defined in the [TGG2 block](MSBP-File-Format#tgg2-block) of the MSBP file.
+
+### Predefined Tags
 Tag group 0 (called 'System') contains predefined tags, while all other tag groups are game-specific. The following tags are defined under tag group 0:
 
-| ID | Description |
-| --- | --- |
-| 0 | Ruby |
-| 1 | Font |
-| 2 | Size |
-| 3 | Color |
-
-All tags and their parameters are defined in the [TGG2 block](MSBP-File-Format#tgg2-block) of the MSBP file.
+| Tag | Name | Parameters |
+| --- | --- | --- |
+| 0 | Ruby | `rt` |
+| 1 | Font | `face` |
+| 2 | Size | `percent` |
+| 3 | Color | `r`, `g`, `b` and `a` |
+| 4 | PageBreak | None |
 
 ## ATR1 Block
 This block contains attributes for each message. The format of the attributes is game-specific. Depending on the game, the attributes may contain offsets to strings that are stored behind the attribute table.
