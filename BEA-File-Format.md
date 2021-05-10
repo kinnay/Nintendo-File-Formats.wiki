@@ -22,18 +22,24 @@ The subfiles are stored compressed behind the relocation table. The filesize in 
 ### File Info Pointer
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 8 | Address of [ASST block](#asst-block) |
+| 0x0 | 8 | Address of [file info block](#file-info-block) |
 
-## ASST Block
+## File Info Block
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 16 | [Block header](#block-header) (`ASST`) |
-| 0x10 | 1 | Unknown |
-| 0x11 | 1 | Unknown |
-| 0x12 | 2 | Unknown |
+| 0x10 | 1 | Compression algorithm |
+| 0x11 | 1 | Padding |
+| 0x12 | 2 | Alignment bits |
 | 0x14 | 4 | Unknown |
-| 0x18 | 4 | Unknown |
+| 0x18 | 4 | Decompressed size |
 | 0x1C | 20 | Unknown |
+
+| Algorithm | Description |
+| --- | --- |
+| 0 | No compression |
+| 1 | Deflate |
+| 2 | Unknown |
 
 ## Dictionary Section
 | Offset | Size | Description |
