@@ -41,7 +41,7 @@ The compressed subfiles are stored behind the relocation table. The filesize in 
 | --- | --- |
 | 0 | None |
 | 1 | Zlib |
-| 2 | Unknown |
+| 2 | Zstandard |
 
 ## Dictionary Section
 | Offset | Size | Description |
