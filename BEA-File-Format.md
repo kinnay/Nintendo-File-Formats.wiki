@@ -2,6 +2,7 @@
 
 This is an archive format used by the Bezel engine.
 
+## File Header
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 8 | Magic number ("SCNE") |
@@ -15,4 +16,13 @@ This is an archive format used by the Bezel engine.
 | 0x14 | 2 | Flags:<br>1 - Is relocated |
 | 0x16 | 2 | First block offset |
 | 0x18 | 4 | Relocation table offset |
-| 0x1C | 4 | Filesize |
+| 0x1C | 4 | Filesize without subfiles |
+
+## Block Header
+The block size is usually the same as the offset to the next block.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Block type |
+| 0x4 | 4 | Offset to next block |
+| 0x8 | 4 | Block size |
