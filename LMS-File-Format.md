@@ -2,6 +2,11 @@
 
 This page describes the general structure of files loaded by the LMS library. The files start with a [header](#file-header) which is followed by different kinds of [blocks](#block-header). All blocks are aligned to 16 bytes. The space between two blocks is padded with 0xAB bytes.
 
+The following file formats are used by LMS:
+* [MSBT files (messages)](MSBT-File-Format)
+* [MSBP files (projects)](MSBP-File-Format)
+* [MSBF files (flow charts)](MSBF-File-Format)
+
 ## File Header
 | Offset | Size | Description |
 | --- | --- | --- |
