@@ -1,4 +1,4 @@
-## [NW4F](Home#nw4f) > [Sound Files](Sound-File-Overview) > Sequence Sound (FSEQ)
+## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Sequence Sound (FSEQ)
 
 This file contains a sequence sound. A sequence sound specifies which notes should be played at what time using instruments from a [bank file](BFBNK-File-Format).
 
