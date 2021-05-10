@@ -33,7 +33,9 @@ The subfiles are stored compressed behind the relocation table. The filesize in 
 | 0x12 | 2 | Alignment bits |
 | 0x14 | 4 | Compressed size |
 | 0x18 | 4 | Decompressed size |
-| 0x1C | 20 | Unknown |
+| 0x1C | 4 | Unknown |
+| 0x20 | 8 | Address of compressed file |
+| 0x28 | 8 | Unknown |
 
 | ID | Algorithm |
 | --- | --- |
