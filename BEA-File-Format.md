@@ -4,8 +4,9 @@ This is an archive format used by the Bezel engine.
 
 File structure:
 
-* File Header
-* One or more blocks
+* File header
+* Archive info
+* File blocks
 * Relocation table
 * Encrypted files
 
@@ -24,6 +25,15 @@ File structure:
 | 0x16 | 2 | First block offset |
 | 0x18 | 4 | Relocation table offset |
 | 0x1C | 4 | Filesize without encrypted subfiles |
+
+## Scene Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 2 | Number of subfiles |
+| 0x2 | 2 | Unknown |
+| 0x4 | 4 | Unknown |
+| 0x8 | 8 | Unknown |
+| 0x10 | 8 | Unknown |
 
 ## Block Header
 The block size is usually the same as the offset to the next block, but in the last block the offset is set to 0.
