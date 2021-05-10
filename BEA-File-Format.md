@@ -35,9 +35,9 @@ The subfiles are stored compressed behind the relocation table. The filesize in 
 | 0x18 | 4 | Decompressed size |
 | 0x1C | 20 | Unknown |
 
-| ID | Compression algorithm |
+| ID | Algorithm |
 | --- | --- |
-| 0 | No compression |
+| 0 | None |
 | 1 | Zlib |
 | 2 | Unknown |
 
