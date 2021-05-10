@@ -23,7 +23,7 @@ LMS/LibMessageStudio is a tiny library that loads message files.
 * [Overview](LMS-File-Format)
 * [MSBT files (messages)](MSBT-File-Format)
 * [MSBP files (projects)](MSBP-File-Format)
-* MSBF files (flow charts)
+* [MSBF files (flow charts)](MSBF-File-Format)
 
 ## NintendoWare
 This is a middleware library for audio, ui, and model rendering.
