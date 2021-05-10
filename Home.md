@@ -41,6 +41,9 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFWAV files (wave files)](BFWAV-File-Format)
 * [BFSEQ files (sequence sounds)](BFSEQ-File-Format)
 
+`nn::bezel`:
+* [BEA files (bezel archives)](BEA-File-Format)
+
 ## SEAD
 This is Nintendo's first-party standard library. This library is used by many first-party games like Mario and Splatoon, and most other first-party libraries (like [AAL](#aal)) use this library internally as well.
 
