@@ -1,4 +1,4 @@
-## [NW4F](Home#nw4f) > Font File (FFNT)
+## [NintendoWare](Home#nintendoware) > Font File (FFNT)
 
 | Offset | Size | Description |
 | --- | --- | --- |
