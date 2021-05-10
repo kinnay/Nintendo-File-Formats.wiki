@@ -72,3 +72,7 @@ Every string is null-terminated. If the string contains an odd number of bytes, 
 ### Relocation Entry
 | Offset | Size | Description |
 | --- | --- | --- |
+| 0x0 | 4 | File offset |
+| 0x4 | 2 | Number of chunks |
+| 0x6 | 1 | Relocated words per chunk |
+| 0x7 | 1 | Non-relocated words per chunk |
