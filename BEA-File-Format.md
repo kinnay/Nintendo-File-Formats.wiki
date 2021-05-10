@@ -34,7 +34,7 @@ File structure:
 | 0x2 | 2 | Unknown |
 | 0x4 | 4 | Unknown |
 | 0x8 | 8 | Address of file info pointers |
-| 0x10 | 8 | Unknown |
+| 0x10 | 8 | Address of dictionary section |
 | 0x18 | 8 | Unknown |
 | 0x20 | 8 | Address of archive name |
 | 0x28 | | File info pointers |
