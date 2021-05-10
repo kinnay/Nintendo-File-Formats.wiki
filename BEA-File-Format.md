@@ -2,7 +2,7 @@
 
 This is an archive format used by the Bezel engine.
 
-The subfiles are stored compressed behind the relocation table. The filesize in the file header also does not include the compressed subfiles.
+The compressed subfiles are stored behind the relocation table. The filesize in the file header also does not include the compressed subfiles.
 
 ## File Header
 | Offset | Size | Description |
