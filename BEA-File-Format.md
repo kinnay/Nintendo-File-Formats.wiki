@@ -4,8 +4,8 @@ This is an archive format used by the Bezel engine.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Magic number ("SCNE") |
-| 0x4 | 5 | Unknown |
+| 0x0 | 8 | Magic number ("SCNE") |
+| 0x8 | 1 | Micro version |
 | 0x9 | 1 | Minor version |
 | 0xA | 2 | Major version |
 | 0xC | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
