@@ -22,7 +22,7 @@ In general, files used by the Bezel engine have the following structure:
 | 0x14 | 2 | Flags:<br>1 - Is relocated |
 | 0x16 | 2 | First block offset |
 | 0x18 | 4 | [Relocation table](#relocation-table) offset |
-| 0x1C | 4 | Filesize without compressed subfiles |
+| 0x1C | 4 | Filesize |
 | 0x20 | | Depends on file format |
 
 ## Block Header
