@@ -21,22 +21,18 @@ This block contains the actual text strings.
 | 0x4 | 4 per message | Offsets to message strings | 
 | | | Null-terminated message strings |
 
-A message string may contain control tags, which may for example change the style of the text. A control tag always starts with character 0xE or 0xF.
-
-Character 0xE is always followed by the following data:
+A message string may contain control tags, which may for example change the style of the text. A control tag always starts with character 0xE, which is followed by:
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 2 | Command type |
-| 0x2 | 2 | Subcommand type |
+| 0x0 | 2 | Tag group |
+| 0x2 | 2 | Tag type |
 | 0x4 | 2 | Size of parameters |
 | 0x6 | | Parameters |
 
-Note that the size of this tag depends on both the message encoding (which defines the size of the 0xE character) and on the size of the parameters.
+Character 0xF marks the end of a region that is affected by a control tag. This character always takes up exactly 6 bytes (including the 0xF character), regardless of the character encoding.
 
-Character 0xF is a bit different. It always takes up exactly 6 bytes (including the 0xF character). Its purpose is unknown.
-
-Command type 0 seems to contain predefined commands, while all other command types are game-specific. The following subcommands seem to be defined under command type 0:
+Tag group 0 (called 'System') contains predefined tags, while all other tag groups are game-specific. The following tags are defined under tag group 0:
 
 | ID | Description |
 | --- | --- |
@@ -45,7 +41,7 @@ Command type 0 seems to contain predefined commands, while all other command typ
 | 2 | Size |
 | 3 | Color |
 
-However, it's up to the game to implement these commands. The parameters are game-specific and not all subcommands may be supported.
+All tags and their parameters are defined in the [TGG2 block](MSBP-File-Format#tgg2-block) of the MSBP file.
 
 ## ATR1 Block
 This block contains attributes for each message. The format of the attributes is game-specific. Depending on the game, the attributes may contain offsets to strings that are stored behind the attribute table.
