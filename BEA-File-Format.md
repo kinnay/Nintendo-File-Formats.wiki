@@ -31,14 +31,14 @@ The subfiles are stored compressed behind the relocation table. The filesize in 
 | 0x10 | 1 | Compression algorithm |
 | 0x11 | 1 | Padding |
 | 0x12 | 2 | Alignment bits |
-| 0x14 | 4 | Unknown |
+| 0x14 | 4 | Compressed size |
 | 0x18 | 4 | Decompressed size |
 | 0x1C | 20 | Unknown |
 
-| Algorithm | Description |
+| ID | Compression algorithm |
 | --- | --- |
 | 0 | No compression |
-| 1 | Deflate |
+| 1 | Zlib |
 | 2 | Unknown |
 
 ## Dictionary Section
