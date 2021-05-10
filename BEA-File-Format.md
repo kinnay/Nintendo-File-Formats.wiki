@@ -9,7 +9,7 @@ File structure:
 * ASST0 blocks
 * String pool block
 * Relocation table
-* Encrypted files
+* Compressed files
 
 ## File Header
 | Offset | Size | Description |
@@ -25,7 +25,7 @@ File structure:
 | 0x14 | 2 | Flags:<br>1 - Is relocated |
 | 0x16 | 2 | First block offset |
 | 0x18 | 4 | Relocation table offset |
-| 0x1C | 4 | Filesize without encrypted subfiles |
+| 0x1C | 4 | Filesize without compressed subfiles |
 
 ## Archive Info
 | Offset | Size | Description |
