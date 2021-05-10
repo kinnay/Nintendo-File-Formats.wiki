@@ -1,4 +1,4 @@
-## [NW4F](Home#nw4f) > [Sound Files](Sound-File-Overview) > Group File (FGRP)
+## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Group File (FGRP)
 
 This file contains a group of subfiles in a [BFSAR archive](BFSAR-File-Format). When a file isn't stored in the [file block](BFSAR-File-Format#file-block) of the [BFSAR file](BFSAR-File-Format) or externally, the group files are scanned until it is found (or not found anywhere).
 
