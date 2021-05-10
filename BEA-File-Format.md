@@ -6,7 +6,8 @@ File structure:
 
 * File header
 * Archive info
-* File blocks
+* ASST0 blocks
+* String pool block
 * Relocation table
 * Encrypted files
 
@@ -32,8 +33,16 @@ File structure:
 | 0x0 | 2 | Number of subfiles |
 | 0x2 | 2 | Unknown |
 | 0x4 | 4 | Unknown |
-| 0x8 | 8 | Unknown |
+| 0x8 | 8 | Address of file info pointers |
 | 0x10 | 8 | Unknown |
+| 0x18 | 8 | Unknown |
+| 0x20 | 8 | Address of archive name |
+| 0x28 | | File info pointers |
+
+### File Info Pointer
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 | Address of ASST0 block |
 
 ## Block Header
 The block size is usually the same as the offset to the next block, but in the last block the offset is set to 0.
