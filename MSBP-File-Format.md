@@ -60,6 +60,8 @@ This block contains [labels](LMS-File-Format#hash-tables) for the ATI2 block.
 | | | Null-terminated list item names |
 
 ## TGG2 Block
+This block defines control tags for [MSBT files](MSBT-File-Format).
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Number of tag groups |
