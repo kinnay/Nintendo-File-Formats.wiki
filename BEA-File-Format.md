@@ -34,3 +34,9 @@ The subfiles are stored compressed behind the relocation table. The filesize in 
 | 0x14 | 4 | Unknown |
 | 0x18 | 4 | Unknown |
 | 0x1C | 20 | Unknown |
+
+## Dictionary Section
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Signature (`_DIC`) |
+| 0x4 | | Unknown |
