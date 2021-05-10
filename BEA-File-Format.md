@@ -26,7 +26,7 @@ File structure:
 | 0x18 | 4 | Relocation table offset |
 | 0x1C | 4 | Filesize without encrypted subfiles |
 
-## Scene Info
+## Archive Info
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Number of subfiles |
