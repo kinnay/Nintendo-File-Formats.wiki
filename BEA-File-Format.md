@@ -2,6 +2,13 @@
 
 This is an archive format used by the Bezel engine.
 
+File structure:
+
+* File Header
+* One or more blocks
+* Relocation table
+* Encrypted files
+
 ## File Header
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -16,14 +23,14 @@ This is an archive format used by the Bezel engine.
 | 0x14 | 2 | Flags:<br>1 - Is relocated |
 | 0x16 | 2 | First block offset |
 | 0x18 | 4 | Relocation table offset |
-| 0x1C | 4 | Filesize without subfiles |
+| 0x1C | 4 | Filesize without encrypted subfiles |
 
 ## Block Header
-The block size is usually the same as the offset to the next block.
+The block size is usually the same as the offset to the next block, but in the last block the offset is set to 0.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Block type |
+| 0x0 | 4 | Signature |
 | 0x4 | 4 | Offset to next block |
 | 0x8 | 4 | Block size |
 | 0xC | 4 | Padding |
@@ -42,3 +49,25 @@ Every string is null-terminated. If the string contains an odd number of bytes, 
 | --- | --- | --- |
 | 0x0 | 2 | Size without null terminator |
 | 0x2 | | Null-terminated string |
+
+## Relocation Table
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Signature (`_RLT`) |
+| 0x4 | 4 | Offset of relocation table (see [file header](#file-header)) |
+| 0x8 | 4 | Number of sections |
+| 0xC | 4 | Padding |
+| 0x10 | | [Sections](#relocation-section)
+
+### Relocation Section
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 8 | Memory address |
+| 0x8 | 4 | File offset |
+| 0xC | 4 | File size |
+| 0x10 | 4 | Number of relocations (1) |
+| 0x14 | 4 | Number of relocations (2) |
+
+### Relocation Entry
+| Offset | Size | Description |
+| --- | --- | --- |
