@@ -21,17 +21,17 @@ The offsets are absolute.
 | 0x4 | 4 | Version number |
 | 0x8 | 4 | Number of effects |
 | 0xC | 4 | Unknown |
-| 0x10 | 4 | Offset to string table |
-| 0x14 | 4 | Texture section offset |
-| 0x18 | 4 | Texture section size |
-| 0x1C | 4 | Shader section offset |
-| 0x20 | 4 | Shader section size |
+| 0x10 | 4 | Offset to [string table](#string-table) |
+| 0x14 | 4 | [Texture section](#texture-section) offset |
+| 0x18 | 4 | [Texture section](#texture-section) size |
+| 0x1C | 4 | [Shader section](#shader-section) offset |
+| 0x20 | 4 | [Shader section](#shader-section) size |
 | 0x24 | 4 | `KEYA` section offset |
 | 0x28 | 4 | `KEYA` section size |
-| 0x2C | 4 | Primitive section offset |
-| 0x30 | 4 | Primitive section size |
-| 0x34 | 4 | Unknown offset |
-| 0x38 | 4 | Unknown size |
+| 0x2C | 4 | [Primitive section](#primitive-section) offset |
+| 0x30 | 4 | [Primitive section](#primitive-section) size |
+| 0x34 | 4 | Unknown section offset |
+| 0x38 | 4 | Unknown section size |
 | 0x3C | 4 | Unknown |
 | 0x40 | 4 | Unknown |
 | 0x44 | 4 | Unknown |
