@@ -88,7 +88,20 @@ Only present if type is complex:
 #### Texture Res
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 0xD8 | Unknown |
+| 0x0 | 2 | Width |
+| 0x2 | 2 | Height |
+| 0x4 | 4 | Tile mode |
+| 0x8 | 4 | Swizzle |
+| 0xC | 1 | Wrap mode |
+| 0xD | 1 | Filter mode |
+| 0xE | 1 | Unknown |
+| 0xF | 1 | Unknown |
+| 0x10 | 4 | Mipmap count |
+| 0x14 | 4 | Unknown |
+| 0x18 | 4 | LOD max (float) |
+| 0x1C | 4 | LOD bias (float) |
+| 0x20 | 0x1C | Unknown |
+| 0x3C | 0x9C | GX2Texture structure |
 
 #### Texture Emitter Data
 | Offset | Size | Description |
