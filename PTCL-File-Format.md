@@ -26,8 +26,8 @@ The offsets are absolute.
 | 0x18 | 4 | [Texture section](#texture-section) size |
 | 0x1C | 4 | [Shader section](#shader-section) offset |
 | 0x20 | 4 | [Shader section](#shader-section) size |
-| 0x24 | 4 | `KEYA` section offset |
-| 0x28 | 4 | `KEYA` section size |
+| 0x24 | 4 | [Keyframe animation section](#keyframe-animation-section) offset |
+| 0x28 | 4 | [Keyframe animation section](#keyframe-animation-section) size |
 | 0x2C | 4 | [Primitive section](#primitive-section) offset |
 | 0x30 | 4 | [Primitive section](#primitive-section) size |
 | 0x34 | 4 | Unknown section offset |
