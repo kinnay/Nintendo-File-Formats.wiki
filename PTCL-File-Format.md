@@ -70,8 +70,10 @@ The offsets are absolute.
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
 | 0x2C8 | 4 | Pointer to keyframe animations (filled in at runtime) |
 | 0x2CC | 4 | Offset into keyframe animation section |
-| 0x2D0 | 0x18 | Unknown |
-| 0x2E8 | 4 | Primitive index |
+| 0x2D0 | 12 | Unknown |
+| 0x2DC | 4 | Primitive index |
+| 0x2E0 | 8 | Unknown |
+| 0x2E8 | 4 | Primitive index 2 |
 | 0x2EC | 4 | Unknown |
 | 0x2F0 | 4 | Offset into  unknown section |
 | 0x2F4 | 4 | Pointer into unknown section (filled in at runtime) |
@@ -79,7 +81,11 @@ The offsets are absolute.
 | 0x320 | 4 | Display side type |
 | 0x324 | 4 | Blend type |
 | 0x328 | 4 | ZBuf A test type |
-| 0x32C | 0x1A8 | Unknown |
+| 0x32C | 0x14 | Unknown |
+| 0x340 | 4 | [Emit function type](#emit-functions) |
+| 0x344 | 0x174 | Unknown |
+| 0x4B8 | 4 | Mesh type |
+| 0x4BC | 0x18 | Unknown |
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
@@ -96,6 +102,26 @@ Only present if type is complex:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x8BC | ? | Unknown |
+
+#### Emit Functions
+| ID | Function |
+| --- | --- |
+| 0 | Point |
+| 1 | Circle |
+| 2 | Circle same divide |
+| 3 | Fill circle |
+| 4 | Sphere |
+| 5 | Sphere same divide |
+| 6 | Sphere same divide 64 |
+| 7 | Fill sphere |
+| 8 | Cylinder |
+| 9 | Fill cylinder |
+| 10 | Box |
+| 11 | Fill box |
+| 12 | Line |
+| 13 | Line same divide |
+| 14 | Rectangle |
+| 15 | Primitive |
 
 #### Texture Res
 | Offset | Size | Description |
@@ -137,8 +163,11 @@ The offsets are relative to the start of the shader section.
 | 0x4 | 4 | Shader section size |
 | 0x8 | 4 | Unknown |
 | 0xC | 4 | Unknown |
-| 0x10 | 4 | Offset to [shader files](Gfx2-File-Format) |
+| 0x10 | 4 | Offset to [shader files](#shader-files) |
 | 0x14 | 4 | Offset to [shader info](#shader-info) list |
+
+### Shader Files
+This section simply contains a bunch of [GSH files](Gfx2-File-Format).
 
 ### Shader Info
 One per shader. The shader file offset is relative to the first shader file.
@@ -211,7 +240,7 @@ Offset is relative to start of vertex buffers in [primitive section](#primitive-
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Unknown |
-| 0x4 | 4 | Type |
+| 0x0 | 4 | Number of words (size / 4) |
+| 0x4 | 4 | Unknown |
 | 0x8 | 4 | Offset |
 | 0xC | 4 | Size |
