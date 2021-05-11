@@ -70,7 +70,9 @@ The offsets are absolute.
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
-| 0x648 | 0x274 | Unknown |
+| 0x648 | 0x1E9 | Unknown |
+| 0x831 | 1 | Custom shader callback id |
+| 0x832 | 0x8A | Unknown |
 
 Only present if type is complex:
 
