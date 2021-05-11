@@ -1,13 +1,13 @@
 ## [NintendoWare](Home#nintendoware) > Particle File
 
-This file contains resources for particle effects.
+This file contains resources for particle effects. In newer versions of the file format (`EFTF`) the first string in the string table is the name of the particle set.
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number (`SPBD` or `EFTF`) |
 | 0x4 | 4 | Version number |
 | 0x8 | 4 | Number of effects |
-| 0xC | 4 | Offset to resource name |
+| 0xC | 4 | Unknown |
 | 0x10 | 4 | Offset to string table |
 | 0x14 | 4 | Texture section offset |
 | 0x18 | 4 | Texture section size |
