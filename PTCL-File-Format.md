@@ -67,7 +67,9 @@ The offsets are absolute.
 | 0x40 | 0xD8 | [Texture res 1](#texture-res) |
 | 0x118 | 0xD8 | [Texture res 2](#texture-res) |
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
-| 0x2C8 | 0x58 | Unknown |
+| 0x2C8 | 0x20 | Unknown |
+| 0x2E8 | 4 | Primitive index |
+| 0x2EC | 0x34 | Unknown |
 | 0x320 | 4 | Display side type |
 | 0x324 | 4 | Blend type |
 | 0x328 | 4 | ZBuf A test type |
@@ -77,7 +79,11 @@ The offsets are absolute.
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
 | 0x648 | 0x1E9 | Unknown |
 | 0x831 | 1 | Custom shader callback id |
-| 0x832 | 0x8A | Unknown |
+| 0x832 | 0x12 | Unknown |
+| 0x844 | 4 | Shader index 1 |
+| 0x848 | 4 | Shader index 2 |
+| 0x84C | 4 | Shader index 3 |
+| 0x850 | 0x6C | Unknown |
 
 Only present if type is complex:
 
