@@ -60,7 +60,8 @@ The offsets are absolute.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Type (0=Simple, 1=Complex) |
-| 0x4 | 0x34 | Unknown |
+| 0x4 | 4 | Flags |
+| 0x8 | 0x30 | Unknown |
 | 0x38 | 4 | Name offset (into string table) |
 | 0x3C | 4 | Name address (filled in at runtime) |
 | 0x40 | 0xD8 | [Texture res 1](#texture-res) |
