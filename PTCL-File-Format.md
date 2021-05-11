@@ -4,7 +4,7 @@ This file contains resources for particle effects. This page describes version 0
 
 The file is structured as follows:
 
-* [File header](#file-header) and effects
+* [File header and effects](#file-header)
 * [Texture section](#texture-section)
 * [String table](#string-table)
 * [Shader section](#shader-section)
