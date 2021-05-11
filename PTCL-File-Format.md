@@ -14,6 +14,8 @@ The file is structured as follows:
 * Unknown section
 
 ## File Header
+The offsets are absolute.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number (`EFTF`) |
@@ -37,18 +39,26 @@ The file is structured as follows:
 The string table simply contains a bunch of null-terminated strings. The first string in the string table is the name of the particle set.
 
 ## Shader Section
+The offsets are relative to the start of the shader section.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Number of shaders |
 | 0x4 | 4 | Shader section size |
 | 0x8 | 4 | Unknown |
 | 0xC | 4 | Unknown |
-| 0x10 | 4 | Offset to gsh files |
+| 0x10 | 4 | Offset to [shader files](Gfx2-File-Format) |
 | 0x14 | 4 | Offset to [shader info](#shader-info) list |
 
 ### Shader Info
-One per shader.
+One per shader. The shader file offset is relative to the first shader file.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 0x78 | Unknown |
+| 0x0 | 5 x 2 x 4 | Unknown |
+| 0x28 | 5 x 3 x 4 | Unknown |
+| 0x64 | 4 | Unknown |
+| 0x68 | 4 | Shader file size |
+| 0x6C | 4 | Shader file offset |
+| 0x70 | 4 | Unknown |
+| 0x74 | 4 | Unknown |
