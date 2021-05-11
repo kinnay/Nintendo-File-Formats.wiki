@@ -111,13 +111,23 @@ One per shader. The shader file offset is relative to the first shader file.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 5 x 2 x 4 | Unknown |
-| 0x28 | 5 x 3 x 4 | Unknown |
+| 0x0 | 0x28 | Unknown |
+| 0x28 | 0x3C | [Texture sampler info](#texture-sampler-info) |
 | 0x64 | 4 | Unknown |
 | 0x68 | 4 | Shader file size |
 | 0x6C | 4 | Shader file offset |
 | 0x70 | 4 | Unknown |
 | 0x74 | 4 | Unknown |
+
+#### Texture sampler info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | Unknown |
+| 0x1 | 1 | Number of texture samplers |
+| 0x2 | 17 | Unknown |
+| 0x13 | 1 | Is texture sampler 0 an array |
+| 0x14 | 1 | Is texture sampler 1 an array |
+| 0x15 | 0x27 | Unknown |
 
 ## Primitive Section
 The offset is relative to the start of the primitive section.
