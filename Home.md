@@ -28,6 +28,9 @@ LMS/LibMessageStudio is a tiny library that loads message files.
 ## NintendoWare
 This is a middleware library for audio, ui, and model rendering.
 
+`nw::eft` / `nn::vfx`:
+* [PTCL files (particle effects)](PTCL-File-Format)
+
 `nw::g3d` / `nn::g3d`:
 * [BFRES files (model archives)](http://mk8.tockdom.com/wiki/BFRES_(File_Format))
 
@@ -42,9 +45,6 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFWAR files (wave archives)](BFWAR-File-Format)
 * [BFWAV files (wave files)](BFWAV-File-Format)
 * [BFSEQ files (sequence sounds)](BFSEQ-File-Format)
-
-`nw::eft` / `nn::vfx`:
-* [PTCL files (particle effects)](PTCL-File-Format)
 
 `nn::bezel`:
 * [BEA files (bezel archives)](BEA-File-Format)
