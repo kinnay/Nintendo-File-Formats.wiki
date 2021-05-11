@@ -4,8 +4,7 @@ This file contains resources for particle effects.
 
 The file is structured as follows:
 
-* [File header](#file-header)
-* Unknown
+* [File header](#file-header) and effects
 * Texture section
 * [String table](#string-table)
 * [Shader section](#shader-section)
@@ -45,9 +44,25 @@ The offsets are absolute.
 | 0x4 | 4 | Unknown |
 | 0x8 | 4 | Name offset (into string table) |
 | 0xC | 4 | Name address (filled in at runtime) |
-| 0x10 | 4 | Unknown |
-| 0x14 | 4 | Unknown |
+| 0x10 | 4 | Emitter count |
+| 0x14 | 4 | Emitter offset (absolute) |
 | 0x18 | 4 | Unknown |
+
+### Emitter
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Offset to [emitter info](#emitter-info) (absolute) |
+| 0x4 | 4 | Pointer to emitter info (filled in at runtime) |
+| 0x8 | 4 | Pointer to static uniform block 1 (filled in at runtime) |
+| 0xC | 4 | Pointer to static uniform block 2 (filled in at runtime) |
+
+#### Emitter Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Type (0=Simple, 1=Complex) |
+| 0x4 | 0x34 | Unknown |
+| 0x38 | 4 | Name offset (into string table) |
+| 0x3C | 4 | Name address (filled in at runtime) |
 
 ## String Table
 The string table simply contains a bunch of null-terminated strings. The first string in the string table is the name of the particle set.
