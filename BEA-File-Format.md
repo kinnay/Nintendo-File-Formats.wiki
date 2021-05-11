@@ -1,13 +1,13 @@
-## [NintendoWare](Home#nintendoware) > [Bezel](Bezel-File-Format) > Bezel Archive (BEA)
+## [NintendoWare](Home#nintendoware) > Bezel Archive (BEA)
 
-This is an archive format used by the Bezel engine.
+This is an archive format used by the Bezel engine, based on [`nn::util::BinaryFile`](Binary-Files-(Switch)).
 
 The compressed subfiles are stored behind the relocation table. The filesize in the file header also does not include the compressed subfiles.
 
 ## File Header
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 32 | [Bezel header](Bezel-File-Format#file-header) (`SCNE`) |
+| 0x0 | 32 | [Binary file header](Binary-Files-(Switch)#file-header) (`SCNE`) |
 | 0x20 | 2 | Number of subfiles |
 | 0x22 | 2 | Unknown |
 | 0x24 | 4 | Unknown |
@@ -27,7 +27,7 @@ The compressed subfiles are stored behind the relocation table. The filesize in 
 ## File Info Block
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 16 | [Block header](#block-header) (`ASST`) |
+| 0x0 | 16 | [Block header](Binary-Files-(Switch)#block-header) (`ASST`) |
 | 0x10 | 1 | Compression algorithm |
 | 0x11 | 1 | Padding |
 | 0x12 | 2 | Alignment bits |
