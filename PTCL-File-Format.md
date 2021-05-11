@@ -1,6 +1,6 @@
 ## [NintendoWare](Home#nintendoware) > Particle File
 
-This file contains resources for particle effects.
+This file contains resources for particle effects. This page describes version 0x41 of the file format.
 
 The file is structured as follows:
 
@@ -63,6 +63,13 @@ The offsets are absolute.
 | 0x4 | 0x34 | Unknown |
 | 0x38 | 4 | Name offset (into string table) |
 | 0x3C | 4 | Name address (filled in at runtime) |
+| 0x40 | 0x87C | Unknown |
+
+Only present if type is complex:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x8BC | ? | Unknown |
 
 ## String Table
 The string table simply contains a bunch of null-terminated strings. The first string in the string table is the name of the particle set.
