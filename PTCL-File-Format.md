@@ -88,7 +88,7 @@ Offset is relative to start of vertex buffers in [primitive section](#primitive-
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Type |
-| 0x4 | 4 | Unknown |
+| 0x0 | 4 | Unknown |
+| 0x4 | 4 | Type |
 | 0x8 | 4 | Offset |
 | 0xC | 4 | Size |
