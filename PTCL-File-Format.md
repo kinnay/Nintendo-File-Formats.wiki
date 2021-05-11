@@ -61,7 +61,8 @@ The offsets are absolute.
 | --- | --- | --- |
 | 0x0 | 4 | Type (0=Simple, 1=Complex) |
 | 0x4 | 4 | Flags |
-| 0x8 | 0x30 | Unknown |
+| 0x8 | 0x2C | Unknown |
+| 0x34 | 4 | Custom action callback id |
 | 0x38 | 4 | Name offset (into string table) |
 | 0x3C | 4 | Name address (filled in at runtime) |
 | 0x40 | 0xD8 | [Texture res 1](#texture-res) |
@@ -151,7 +152,7 @@ One per shader. The shader file offset is relative to the first shader file.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Unknown |
-| 0x4 | 4 | Flags |
+| 0x4 | 4 | Flags:<br>0x02000000 - Use GPU calc for emitter |
 | 0x8 | 32 | Unknown |
 
 #### Texture sampler info
