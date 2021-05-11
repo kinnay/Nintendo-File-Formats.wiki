@@ -94,13 +94,15 @@ Only present if type is complex:
 | 0x8 | 4 | Swizzle |
 | 0xC | 1 | Wrap mode |
 | 0xD | 1 | Filter mode |
-| 0xE | 1 | Unknown |
+| 0xE | 1 | Is array |
 | 0xF | 1 | Unknown |
 | 0x10 | 4 | Mipmap count |
 | 0x14 | 4 | Unknown |
 | 0x18 | 4 | LOD max (float) |
 | 0x1C | 4 | LOD bias (float) |
-| 0x20 | 0x1C | Unknown |
+| 0x20 | 12 | Unknown |
+| 0x2C | 4 | Format |
+| 0x30 | 12 | Unknown |
 | 0x3C | 0x9C | GX2Texture structure |
 
 #### Texture Emitter Data
