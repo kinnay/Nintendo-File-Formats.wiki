@@ -34,6 +34,20 @@ The offsets are absolute.
 | 0x34 | 4 | Unknown offset |
 | 0x38 | 4 | Unknown size |
 | 0x3C | 4 | Unknown |
+| 0x40 | 4 | Unknown |
+| 0x44 | 4 | Unknown |
+| 0x48 | | [Effects](#effect) |
+
+### Effect
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Unknown |
+| 0x4 | 4 | Unknown |
+| 0x8 | 4 | Name offset (into string table) |
+| 0xC | 4 | Name address (filled in at runtime) |
+| 0x10 | 4 | Unknown |
+| 0x14 | 4 | Unknown |
+| 0x18 | 4 | Unknown |
 
 ## String Table
 The string table simply contains a bunch of null-terminated strings. The first string in the string table is the name of the particle set.
