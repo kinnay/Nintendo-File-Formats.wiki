@@ -1,6 +1,6 @@
 ## [NintendoWare](Home#nintendoware) > Particle File
 
-This file contains resources for particle effects. In newer versions of the file format (`EFTF`) the first string in the string table is the name of the particle set.
+This file contains resources for particle effects.
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -20,3 +20,16 @@ This file contains resources for particle effects. In newer versions of the file
 | 0x34 | 4 | Unknown offset |
 | 0x38 | 4 | Unknown size |
 | 0x3C | 4 | Unknown |
+
+## String Table
+The string table simply contains a bunch of null-terminated strings. In newer versions of the file format (`EFTF`) the first string in the string table is the name of the particle set.
+
+## Shader Section
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of shaders |
+| 0x4 | 4 | Shader section size |
+| 0x8 | 4 | Unknown |
+| 0xC | 4 | Unknown |
+| 0x10 | 4 | Offset to gsh files |
+| 0x14 | 4 | Unknown offset |
