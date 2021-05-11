@@ -15,8 +15,8 @@ This file contains resources for particle effects.
 | 0x20 | 4 | Size of shader section |
 | 0x24 | 4 | Offset to `KEYA` section |
 | 0x28 | 4 | Size of `KEYA` section |
-| 0x2C | 4 | Offset to `VBUF` section |
-| 0x30 | 4 | Size of `VBUF` section |
+| 0x2C | 4 | Offset to vbuf section |
+| 0x30 | 4 | Size of vbuf section |
 | 0x34 | 4 | Unknown  |
 | 0x38 | 4 | Unknown  |
 | 0x3C | 4 | Unknown  |
