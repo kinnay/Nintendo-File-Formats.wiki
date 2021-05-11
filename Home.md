@@ -54,7 +54,7 @@ This is Nintendo's first-party standard library. This library is used by many fi
 * [SZS files (yaz0 compression)](SZS-File-Format)
 
 ## XLINK2
-A first-party library that controls particle and sound effects. It uses [AAL](#aal) and [nw::eft / nn::vfx](#nw4f) internally.
+A first-party library that controls particle and sound effects. It uses [AAL](#aal) and [nw::eft / nn::vfx](#nintendoware) internally.
 
 * [BSLNK / BELNK files (sound/effect links)](XLINK-File-Format)
 
