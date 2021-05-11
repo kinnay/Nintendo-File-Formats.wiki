@@ -1,6 +1,6 @@
 ## [NintendoWare](Home#nintendoware) > Bezel Archive (BEA)
 
-This is an archive format used by the Bezel engine, based on [`nn::util::BinaryFile`](Binary-Files-(Switch)).
+This is an archive format used by the Bezel engine. The file format is based on [[Binary Files (Switch)]].
 
 The compressed subfiles are stored behind the relocation table. The filesize in the file header also does not include the compressed subfiles.
 
