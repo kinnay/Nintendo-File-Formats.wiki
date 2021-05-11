@@ -63,13 +63,30 @@ The offsets are absolute.
 | 0x4 | 0x34 | Unknown |
 | 0x38 | 4 | Name offset (into string table) |
 | 0x3C | 4 | Name address (filled in at runtime) |
-| 0x40 | 0x87C | Unknown |
+| 0x40 | 0xD8 | [Texture res 1](#texture-res) |
+| 0x118 | 0xD8 | [Texture res 2](#texture-res) |
+| 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
+| 0x2C8 | 0x20C | Unknown |
+| 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
+| 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
+| 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
+| 0x648 | 0x274 | Unknown |
 
 Only present if type is complex:
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x8BC | ? | Unknown |
+
+#### Texture Res
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 0xD8 | Unknown |
+
+#### Texture Emitter Data
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 0x7C | Unknown |
 
 ## Texture Section
 This section contains raw image data that may be referenced by [emitters](#emitter-data).
