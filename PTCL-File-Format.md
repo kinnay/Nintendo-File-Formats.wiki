@@ -119,7 +119,7 @@ One per shader. The shader file offset is relative to the first shader file.
 | 0x70 | 4 | Unknown |
 | 0x74 | 4 | Unknown |
 
-#### Shader Resource Info |
+#### Shader Resource Info
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Unknown |
