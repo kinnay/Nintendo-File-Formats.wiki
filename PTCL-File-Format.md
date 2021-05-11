@@ -4,7 +4,7 @@ This file contains resources for particle effects.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Magic number (`SPBD` or `EFTF`) |
+| 0x0 | 4 | Magic number (`EFTF`) |
 | 0x4 | 4 | Version number |
 | 0x8 | 4 | Number of effects |
 | 0xC | 4 | Unknown |
@@ -22,7 +22,7 @@ This file contains resources for particle effects.
 | 0x3C | 4 | Unknown |
 
 ## String Table
-The string table simply contains a bunch of null-terminated strings. In newer versions of the file format (`EFTF`) the first string in the string table is the name of the particle set.
+The string table simply contains a bunch of null-terminated strings. The first string in the string table is the name of the particle set.
 
 ## Shader Section
 | Offset | Size | Description |
@@ -32,4 +32,11 @@ The string table simply contains a bunch of null-terminated strings. In newer ve
 | 0x8 | 4 | Unknown |
 | 0xC | 4 | Unknown |
 | 0x10 | 4 | Offset to gsh files |
-| 0x14 | 4 | Unknown offset |
+| 0x14 | 4 | Offset to [shader info](#shader-info) list |
+
+### Shader Info
+One per shader.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 0x78 | Unknown |
