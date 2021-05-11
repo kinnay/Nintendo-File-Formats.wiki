@@ -111,13 +111,20 @@ One per shader. The shader file offset is relative to the first shader file.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 0x28 | Unknown |
+| 0x0 | 0x28 | [Shader resource info](#shader-resource-info) |
 | 0x28 | 0x3C | [Texture sampler info](#texture-sampler-info) |
 | 0x64 | 4 | Unknown |
 | 0x68 | 4 | Shader file size |
 | 0x6C | 4 | Shader file offset |
 | 0x70 | 4 | Unknown |
 | 0x74 | 4 | Unknown |
+
+#### Shader Resource Info |
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Unknown |
+| 0x4 | 4 | Flags |
+| 0x8 | 32 | Unknown |
 
 #### Texture sampler info
 | Offset | Size | Description |
