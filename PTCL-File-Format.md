@@ -5,7 +5,7 @@ This file contains resources for particle effects. This page describes version 0
 The file is structured as follows:
 
 * [File header](#file-header) and effects
-* Texture section
+* [Texture section](#texture-section)
 * [String table](#string-table)
 * [Shader section](#shader-section)
 * `KEYA` section
@@ -51,12 +51,12 @@ The offsets are absolute.
 ### Emitter
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Offset to [emitter info](#emitter-info) (absolute) |
-| 0x4 | 4 | Pointer to emitter info (filled in at runtime) |
+| 0x0 | 4 | Offset to [emitter data](#emitter-data) (absolute) |
+| 0x4 | 4 | Pointer to emitter data (filled in at runtime) |
 | 0x8 | 4 | Pointer to static uniform block 1 (filled in at runtime) |
 | 0xC | 4 | Pointer to static uniform block 2 (filled in at runtime) |
 
-#### Emitter Info
+#### Emitter Data
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Type (0=Simple, 1=Complex) |
@@ -70,6 +70,9 @@ Only present if type is complex:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x8BC | ? | Unknown |
+
+## Texture Section
+This section contains raw image data that may be referenced by [emitters](#emitter-data).
 
 ## String Table
 The string table simply contains a bunch of null-terminated strings. The first string in the string table is the name of the particle set.
