@@ -1,8 +1,6 @@
-## [NintendoWare](Home#nintendoware) > Bezel
+The Nintendo Switch SDK provides basic binary file parsing functions under the `nn::util` namespace. This is used by various Switch libraries, such as the [Bezel engine](Home#nintendoware).
 
-This pages describes the file format that is used by the Bezel engine.
-
-In general, files used by the Bezel engine have the following structure:
+In general, the files have the following structure:
 
 * [File header](#file-header)
 * [File blocks](#block-header)
