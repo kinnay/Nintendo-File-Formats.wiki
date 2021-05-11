@@ -10,7 +10,7 @@ The file is structured as follows:
 * [String table](#string-table)
 * [Shader section](#shader-section)
 * `KEYA` section
-* VBuf section
+* [Primitive section](#primitive-section)
 * Unknown section
 
 ## File Header
@@ -29,8 +29,8 @@ The offsets are absolute.
 | 0x20 | 4 | Shader section size |
 | 0x24 | 4 | `KEYA` section offset |
 | 0x28 | 4 | `KEYA` section size |
-| 0x2C | 4 | Vbuf section offset |
-| 0x30 | 4 | Vbuf section size |
+| 0x2C | 4 | Primitive section offset |
+| 0x30 | 4 | Primitive section size |
 | 0x34 | 4 | Unknown offset |
 | 0x38 | 4 | Unknown size |
 | 0x3C | 4 | Unknown |
@@ -62,3 +62,33 @@ One per shader. The shader file offset is relative to the first shader file.
 | 0x6C | 4 | Shader file offset |
 | 0x70 | 4 | Unknown |
 | 0x74 | 4 | Unknown |
+
+## Primitive Section
+The offset is relative to the start of the primitive section.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Number of primitives |
+| 0x4 | 4 | Size of primitive section |
+| 0x8 | 4 | Offset to primitives (0xC) |
+| 0xC | | [Primitives](#primitive) |
+| | | Vertex buffers |
+
+### Primitive
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 16 | [Buffer info 1](#buffer-info) |
+| 0x10 | 16 | [Buffer info 2](#buffer-info) |
+| 0x20 | 16 | [Buffer info 3](#buffer-info) |
+| 0x30 | 16 | [Buffer info 4](#buffer-info) |
+| 0x40 | 16 | [Buffer info 5](#buffer-info) |
+
+#### Buffer Info
+Offset is relative to start of vertex buffers in [primitive section](#primitive-section).
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Type |
+| 0x4 | 4 | Unknown |
+| 0x8 | 4 | Offset |
+| 0xC | 4 | Size |
