@@ -43,6 +43,9 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFWAV files (wave files)](BFWAV-File-Format)
 * [BFSEQ files (sequence sounds)](BFSEQ-File-Format)
 
+`nw::eft` / `nn::vfx`:
+* [PTCL files (particle effects)](PTCL-File-Format)
+
 `nn::bezel`:
 * [BEA files (bezel archives)](BEA-File-Format)
 
