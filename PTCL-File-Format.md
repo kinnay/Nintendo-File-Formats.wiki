@@ -8,7 +8,7 @@ The file is structured as follows:
 * [Texture section](#texture-section)
 * [String table](#string-table)
 * [Shader section](#shader-section)
-* `KEYA` section
+* [Keyframe animation section](#keyframe-animation-section)
 * [Primitive section](#primitive-section)
 * Unknown section
 
@@ -68,9 +68,14 @@ The offsets are absolute.
 | 0x40 | 0xD8 | [Texture res 1](#texture-res) |
 | 0x118 | 0xD8 | [Texture res 2](#texture-res) |
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
-| 0x2C8 | 0x20 | Unknown |
+| 0x2C8 | 4 | Pointer to keyframe animations (filled in at runtime) |
+| 0x2CC | 4 | Offset into keyframe animation section |
+| 0x2D0 | 0x18 | Unknown |
 | 0x2E8 | 4 | Primitive index |
-| 0x2EC | 0x34 | Unknown |
+| 0x2EC | 4 | Unknown |
+| 0x2F0 | 4 | Offset into  unknown section |
+| 0x2F4 | 4 | Pointer into unknown section (filled in at runtime) |
+| 0x2F8 | 0x28 | Unknown |
 | 0x320 | 4 | Display side type |
 | 0x324 | 4 | Blend type |
 | 0x328 | 4 | ZBuf A test type |
@@ -164,6 +169,9 @@ One per shader. The shader file offset is relative to the first shader file.
 | 0x13 | 1 | Is texture sampler 0 an array |
 | 0x14 | 1 | Is texture sampler 1 an array |
 | 0x15 | 0x27 | Unknown |
+
+## Keyframe Animation Section
+This section contains keyframe animations that may be used by [emitters](#emitter-data).
 
 ## Primitive Section
 The offset is relative to the start of the primitive section.
