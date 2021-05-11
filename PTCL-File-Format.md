@@ -2,6 +2,18 @@
 
 This file contains resources for particle effects.
 
+The file is structured as follows:
+
+* [File header](#file-header)
+* Unknown
+* Texture section
+* [String table](#string-table)
+* [Shader section](#shader-section)
+* `KEYA` section
+* VBuf section
+* Unknown section
+
+## File Header
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number (`EFTF`) |
