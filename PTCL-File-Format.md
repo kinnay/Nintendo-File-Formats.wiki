@@ -123,7 +123,7 @@ One per shader. The shader file offset is relative to the first shader file.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 1 | Unknown |
-| 0x1 | 1 | Number of texture samplers |
+| 0x1 | 1 | Number of texture samplers (0, 1 or 2) |
 | 0x2 | 17 | Unknown |
 | 0x13 | 1 | Is texture sampler 0 an array |
 | 0x14 | 1 | Is texture sampler 1 an array |
