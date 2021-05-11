@@ -67,7 +67,11 @@ The offsets are absolute.
 | 0x40 | 0xD8 | [Texture res 1](#texture-res) |
 | 0x118 | 0xD8 | [Texture res 2](#texture-res) |
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
-| 0x2C8 | 0x20C | Unknown |
+| 0x2C8 | 0x58 | Unknown |
+| 0x320 | 4 | Display side type |
+| 0x324 | 4 | Blend type |
+| 0x328 | 4 | ZBuf A test type |
+| 0x32C | 0x1A8 | Unknown |
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
