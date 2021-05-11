@@ -171,7 +171,20 @@ One per shader. The shader file offset is relative to the first shader file.
 | 0x15 | 0x27 | Unknown |
 
 ## Keyframe Animation Section
-This section contains keyframe animations that may be used by [emitters](#emitter-data).
+This section contains keyframe animations that may be used by [emitters](#emitter-data). It contains zero or more copies of the following structure:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Identifier (`KEYA`) |
+| 0x4 | 4 | Number of animations |
+| 0x8 | | [Animations](#keyframe-animation) |
+
+### Keyframe Animation
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 0x18 | Unknown |
+| 0x18 | 4 | Size of this structure |
+| 0x1C | | Unknown |
 
 ## Primitive Section
 The offset is relative to the start of the primitive section.
