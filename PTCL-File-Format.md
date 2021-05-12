@@ -240,7 +240,7 @@ Offset is relative to start of vertex buffers in [primitive section](#primitive-
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Number of words (size / 4) |
-| 0x4 | 4 | Unknown |
-| 0x8 | 4 | Offset |
-| 0xC | 4 | Size |
+| 0x0 | 4 | Number of elements |
+| 0x4 | 4 | Stride (number of elements) |
+| 0x8 | 4 | Buffer offset |
+| 0xC | 4 | Buffer size |
