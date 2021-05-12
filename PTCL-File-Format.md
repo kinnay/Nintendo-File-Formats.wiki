@@ -84,7 +84,7 @@ The offsets are absolute.
 | 0x32C | 0x14 | Unknown |
 | 0x340 | 4 | [Emit function type](#emit-functions) |
 | 0x344 | 0x174 | Unknown |
-| 0x4B8 | 4 | Mesh type |
+| 0x4B8 | 4 | Mesh type (0=Square, 1=[Primitive](#primitive-section)) |
 | 0x4BC | 0x18 | Unknown |
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
