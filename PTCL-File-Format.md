@@ -60,7 +60,7 @@ The offsets are absolute.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Type (0=Simple, 1=Complex) |
-| 0x4 | 4 | Flags |
+| 0x4 | 4 | Flags:<br>0x0010000 - Emission rate is limited (can't be sped up) |
 | 0x8 | 0x2C | Unknown |
 | 0x34 | 4 | Custom action callback id |
 | 0x38 | 4 | Name offset (into string table) |
