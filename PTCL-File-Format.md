@@ -81,7 +81,11 @@ The offsets are absolute.
 | 0x320 | 4 | Display side type |
 | 0x324 | 4 | Blend type |
 | 0x328 | 4 | ZBuf A test type |
-| 0x32C | 0x14 | Unknown |
+| 0x32C | 4 | [Animation function](#animation-functions) scale |
+| 0x330 | 4 | [Animation function](#animation-functions) color 0 |
+| 0x334 | 4 | [Animation function](#animation-functions) color 1|
+| 0x338 | 4 | [Animation function](#animation-functions) alpha 0 |
+| 0x33C | 4 | [Animation function](#animation-functions) alpha 1 |
 | 0x340 | 4 | [Emit function type](#emit-functions) |
 | 0x344 | 0x100 | Unknown |
 | 0x444 | 4 | Base emission ratio (float) |
@@ -105,6 +109,13 @@ Only present if type is complex:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x8BC | ? | Unknown |
+
+#### Animation Functions
+| ID | Function |
+| --- | --- |
+| 0 | None |
+| 1 | 4k3v |
+| 2 | 8key |
 
 #### Emit Functions
 | ID | Function |
