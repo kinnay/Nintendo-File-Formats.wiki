@@ -229,11 +229,15 @@ The offset is relative to the start of the primitive section.
 ### Primitive
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 16 | [Position buffer](#buffer-info) |
-| 0x10 | 16 | [Normal buffer](#buffer-info) |
-| 0x20 | 16 | [Color buffer](#buffer-info) |
-| 0x30 | 16 | [Tex coord buffer](#buffer-info) |
-| 0x40 | 16 | [Unknown buffer](#buffer-info) |
+| 0x0 | 5 x 16 | [Buffer info](#buffer-info) |
+
+| Index | Name | Type |
+| --- | --- | --- |
+| 0 | v_inPos | Vec3 |
+| 1 | v_inNormal | Vec3 |
+| 2 | v_inColor | Vec4 |
+| 3 | v_inTexCoord | Vec4 |
+| 4 | v_inIndex | Uint32 |
 
 #### Buffer Info
 Offset is relative to start of vertex buffers in [primitive section](#primitive-section).
