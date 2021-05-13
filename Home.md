@@ -52,7 +52,7 @@ This is a middleware library for audio, ui, and model rendering.
 ## SEAD
 This is Nintendo's first-party standard library. This library is used by many first-party games like Mario and Splatoon, and most other first-party libraries (like [AAL](#aal)) use this library internally as well.
 
-* [SARC files (archives)](http://mk8.tockdom.com/wiki/SARC_(File_Format))
+* [SARC files (archives)](SARC-File-Format)
 * [SZS files (yaz0 compression)](SZS-File-Format)
 
 ## XLINK2
