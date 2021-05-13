@@ -154,9 +154,9 @@ Only present if type is complex:
 | 0x1C | 4 | LOD bias (float) |
 | 0x20 | 4 | Alpha mode |
 | 0x24 | 4 | Offset into [texture section](#texture-section) for original texture data |
-| 0x28 | 4 | Unknown |
+| 0x28 | 4 | Size of original texture data |
 | 0x2C | 4 | Format |
-| 0x30 | 4 | Unknown |
+| 0x30 | 4 | Size of ftexb texture data |
 | 0x34 | 4 | Offset into [texture section](#texture-section) for ftexb texture data |
 | 0x38 | 4 | Is GX2Texture initialized (must be 0, updated at runtime) |
 | 0x3C | 0x9C | GX2Texture structure |
