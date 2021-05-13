@@ -98,11 +98,16 @@ The offsets are absolute.
 | 0x4AC | 4 | Z acceleration (float) |
 | 0x4B0 | 8 | Unknown |
 | 0x4B8 | 4 | Mesh type (0=Square, 1=[Primitive](#primitive-section)) |
-| 0x4BC | 0x18 | Unknown |
+| 0x4BC | 4 | Unknown |
+| 0x4C0 | 4 | Base speed randomness (float) |
+| 0x4C4 | 0x10 | Unknown |
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
-| 0x648 | 0x1E0 | Unknown |
+| 0x648 | 0x13C | Unknown |
+| 0x784 | 0x14 | [3v4k animation key](#animation-key) alpha 0 |
+| 0x798 | 0x14 | [3v4k animation key](#animation-key) alpha 1 |
+| 0x7AC | 0x7C | Unknown |
 | 0x828 | 4 | Rotation acceleration (float) |
 | 0x82C | 5 | Unknown |
 | 0x831 | 1 | Custom shader callback id |
@@ -144,6 +149,11 @@ Only present if type is complex:
 | 13 | Line same divide |
 | 14 | Rectangle |
 | 15 | Primitive |
+
+#### Animation Key
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 0x14 | Unknown |
 
 #### Texture Res
 | Offset | Size | Description |
