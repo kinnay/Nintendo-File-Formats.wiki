@@ -60,7 +60,7 @@ The offsets are absolute.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Type (0=Simple, 1=Complex) |
-| 0x4 | 4 | Flags:<br>0x0010000 - Emission rate is limited (can't be sped up) |
+| 0x4 | 4 | Flags:<br>0x0000400 - Reverse particle order<br>0x0010000 - Emission rate is limited (can't be sped up) |
 | 0x8 | 0x2C | Unknown |
 | 0x34 | 4 | Custom action callback id |
 | 0x38 | 4 | Name offset (into string table) |
@@ -90,13 +90,17 @@ The offsets are absolute.
 | 0x344 | 0x100 | Unknown |
 | 0x444 | 4 | Base emission ratio (float) |
 | 0x448 | 4 | Emission ratio randomness |
-| 0x448 | 0x70 | Unknown |
+| 0x448 | 0x3C | Unknown |
+| 0x484 | 4 | Speed acceleration (float) |
+| 0x488 | 0x30 | Unknown |
 | 0x4B8 | 4 | Mesh type (0=Square, 1=[Primitive](#primitive-section)) |
 | 0x4BC | 0x18 | Unknown |
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
-| 0x648 | 0x1E9 | Unknown |
+| 0x648 | 0x1E0 | Unknown |
+| 0x828 | 4 | Rotation acceleration (float) |
+| 0x82C | 5 | Unknown |
 | 0x831 | 1 | Custom shader callback id |
 | 0x832 | 0x12 | Unknown |
 | 0x844 | 4 | Shader index 1 |
