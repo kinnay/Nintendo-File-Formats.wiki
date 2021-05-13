@@ -46,7 +46,7 @@ def calculate_hash(filename, multiplier):
 ```
 
 ### Filename Offset
-This integer is stored as `0xAABBBBBB`. If `AA` is non-zero, then `BBBBBB` is an offset into the [filename table](#filename-table).
+This integer is stored as `0xAABBBBBB`. If `AA` is non-zero, then `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
 
 ### Filename Table Section
 | Offset | Size | Description |
