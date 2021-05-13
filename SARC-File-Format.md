@@ -30,8 +30,7 @@ The hash multiplier is always 101 in official files.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | [Filename hash](#filename-hash) |
-| 0x4 | 1 | Has filename (bool) |
-| 0x5 | 3 | If it has a filename, offset into [filename table](#filename-table-section) |
+| 0x4 | 4 | [Filename offset](#filename-offset) |
 | 0x8 | 4 | Offset into data section (start of file) |
 | 0xC | 4 | Offset into data section (end of file) |
 
@@ -45,6 +44,9 @@ def calculate_hash(filename, multiplier):
         hash = hash * multiplier + ord(char)
     return hash & 0xFFFFFFFF
 ```
+
+### Filename Offset
+This integer is stored as `0xAABBBBBB`. If `AA` is non-zero, then `BBBBBB` is an offset into the [filename table](#filename-table).
 
 ### Filename Table Section
 | Offset | Size | Description |
