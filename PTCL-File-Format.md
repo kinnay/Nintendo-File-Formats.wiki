@@ -156,12 +156,12 @@ Only present if type is complex:
 | 0x24 | 4 | Offset into [texture section](#texture-section) for original texture data |
 | 0x28 | 4 | Size of original texture data |
 | 0x2C | 4 | Format |
-| 0x30 | 4 | Size of ftexb texture data |
-| 0x34 | 4 | Offset into [texture section](#texture-section) for ftexb texture data |
+| 0x30 | 4 | Size of FTX texture data |
+| 0x34 | 4 | Offset into [texture section](#texture-section) for FTX texture data |
 | 0x38 | 4 | Is GX2Texture initialized (must be 0, updated at runtime) |
 | 0x3C | 0x9C | GX2Texture structure |
 
-If alpha mode is set to 2, the texture data contains 4 bytes per pixel. Otherwise, it contains 3 bytes per pixel and the 4th byte is always set to 255.
+If alpha mode is set to 2, the original texture data contains 4 bytes per pixel. Otherwise, it contains 3 bytes per pixel and the 4th byte is always set to 255.
 
 #### Texture Emitter Data
 | Offset | Size | Description |
