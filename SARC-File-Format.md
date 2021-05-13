@@ -1,0 +1,55 @@
+## [SEAD](Home#sead) > Archives (SARC)
+
+This page describes version 0x100 of the file format.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Magic number (`SARC`) |
+| 0x4 | 2 | Header size (must be 0x14) |
+| 0x6 | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
+| 0x8 | 4 | Filesize |
+| 0xC | 4 | Offset to data section |
+| 0x10 | 2 | Version number |
+| 0x12 | 2 | Padding |
+| 0x14 | | [File table section](#file-table-section) |
+| | | Data section |
+
+## File Table Section
+The hash multiplier is always 101 in official files.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Identifier (`SFAT`) |
+| 0x4 | 2 | Header size (must be 0xC) |
+| 0x6 | 2 | Number of files (up to 0x3FFF) |
+| 0x8 | 4 | Hash multiplier |
+| 0xC | | [File info](#file-info) (one per file) |
+| | | [Filename table section](#filename-table-section) |
+
+### File Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | [Filename hash](#filename-hash) |
+| 0x4 | 1 | Has filename (bool) |
+| 0x5 | 3 | If it has a filename, offset into [filename table](#filename-table-section) |
+| 0x8 | 4 | Offset into data section (start of file) |
+| 0xC | 4 | Offset into data section (end of file) |
+
+### Filename Hash
+The filename hash is calculated as follows, using the hash multiplier from the [SFAT header](#file-table-header):
+
+```python
+def calculate_hash(filename, multiplier):
+    hash = 0
+    for char in filename:
+        hash = hash * multiplier + ord(char)
+    return hash & 0xFFFFFFFF
+```
+
+### Filename Table Section
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Identifier (`SFNT`) |
+| 0x4 | 2 | Header size (must be 8) |
+| 0x6 | 2 | Padding |
+| 0x8 | | Filename table |
