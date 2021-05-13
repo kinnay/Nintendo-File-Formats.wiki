@@ -149,7 +149,7 @@ Only present if type is complex:
 | 0xE | 1 | Is array |
 | 0xF | 1 | Unknown |
 | 0x10 | 4 | Mipmap count |
-| 0x14 | 4 | Unknown |
+| 0x14 | 4 | Components selector |
 | 0x18 | 4 | LOD max (float) |
 | 0x1C | 4 | LOD bias (float) |
 | 0x20 | 12 | Unknown |
