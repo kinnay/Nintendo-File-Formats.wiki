@@ -154,7 +154,8 @@ Only present if type is complex:
 | 0x1C | 4 | LOD bias (float) |
 | 0x20 | 12 | Unknown |
 | 0x2C | 4 | Format |
-| 0x30 | 12 | Unknown |
+| 0x30 | 8 | Unknown |
+| 0x38 | 4 | Is GX2Texture initialized (should be 0, updated at runtime) |
 | 0x3C | 0x9C | GX2Texture structure |
 
 #### Texture Emitter Data
