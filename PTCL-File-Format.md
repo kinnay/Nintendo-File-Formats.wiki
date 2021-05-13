@@ -92,7 +92,11 @@ The offsets are absolute.
 | 0x448 | 4 | Emission ratio randomness |
 | 0x448 | 0x3C | Unknown |
 | 0x484 | 4 | Speed acceleration (float) |
-| 0x488 | 0x30 | Unknown |
+| 0x488 | 0x1C | Unknown |
+| 0x4A4 | 4 | X acceleration (float) |
+| 0x4A8 | 4 | Y acceleration (float) |
+| 0x4AC | 4 | Z acceleration (float) |
+| 0x4B0 | 8 | Unknown |
 | 0x4B8 | 4 | Mesh type (0=Square, 1=[Primitive](#primitive-section)) |
 | 0x4BC | 0x18 | Unknown |
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
