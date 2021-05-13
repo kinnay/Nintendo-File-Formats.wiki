@@ -104,7 +104,10 @@ The offsets are absolute.
 | 0x4D4 | 0x7C | [Texture emitter data 1](#texture-emitter-data) |
 | 0x550 | 0x7C | [Texture emitter data 2](#texture-emitter-data) |
 | 0x5CC | 0x7C | [Texture emitter data 3](#texture-emitter-data) |
-| 0x648 | 0x13C | Unknown |
+| 0x648 | 8 | Unknown |
+| 0x650 | 8 x 16 | Color table 0 |
+| 0x6D0 | 8 x 16 | Color table 1 |
+| 0x750 | 0x34 | Unknown |
 | 0x784 | 0x14 | [3v4k animation key](#animation-key) alpha 0 |
 | 0x798 | 0x14 | [3v4k animation key](#animation-key) alpha 1 |
 | 0x7AC | 0x7C | Unknown |
