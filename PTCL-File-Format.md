@@ -147,16 +147,21 @@ Only present if type is complex:
 | 0xC | 1 | Wrap mode |
 | 0xD | 1 | Filter mode |
 | 0xE | 1 | Is array |
-| 0xF | 1 | Unknown |
+| 0xF | 1 | Padding |
 | 0x10 | 4 | Mipmap count |
 | 0x14 | 4 | Components selector |
 | 0x18 | 4 | LOD max (float) |
 | 0x1C | 4 | LOD bias (float) |
-| 0x20 | 12 | Unknown |
+| 0x20 | 4 | Alpha mode |
+| 0x24 | 4 | Offset into [texture section](#texture-section) for original texture data |
+| 0x28 | 4 | Unknown |
 | 0x2C | 4 | Format |
-| 0x30 | 8 | Unknown |
+| 0x30 | 4 | Unknown |
+| 0x34 | 4 | Offset into [texture section](#texture-section) for ftexb texture data |
 | 0x38 | 4 | Is GX2Texture initialized (must be 0, updated at runtime) |
 | 0x3C | 0x9C | GX2Texture structure |
+
+If alpha mode is set to 2, the texture data contains 4 bytes per pixel. Otherwise, it contains 3 bytes per pixel and the 4th byte is always set to 255.
 
 #### Texture Emitter Data
 | Offset | Size | Description |
