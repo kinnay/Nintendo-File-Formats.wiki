@@ -1,5 +1,7 @@
 ## [SEAD](Home#sead) > Yaz0 Compression (SZS)
 
+This file always uses big endian byte order, even on little endian platforms.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("Yaz0") |
