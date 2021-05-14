@@ -74,7 +74,7 @@ The offsets are absolute.
 | 0x2DC | 4 | Primitive index |
 | 0x2E0 | 8 | Unknown |
 | 0x2E8 | 4 | Primitive index 2 |
-| 0x2EC | 4 | Unknown |
+| 0x2EC | 4 | Number of parameters |
 | 0x2F0 | 4 | Offset into parameter section |
 | 0x2F4 | 4 | Pointer into parameter section (filled in at runtime) |
 | 0x2F8 | 0x28 | Unknown |
