@@ -14,9 +14,26 @@ This file contains stream sound data. Instead of embedding them in the [BFSAR fi
 | --- | --- | --- |
 | 0x0 | 4 | Identifier (`INFO`) |
 | 0x4 | 4 | Block size |
-| 0x8 | 8 | [Reference] to stream sound info (`0x4100`) |
+| 0x8 | 8 | [Reference] to [stream sound info](#stream-sound-info) (`0x4100`) |
 | 0x10 | 8 | [Reference] to track info table (`0x0101`) |
 | 0x18 | 8 | [Reference] to channel info table (`0x0101`) |
+
+### Stream Sound Info
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | [Sample format](#sample-format) |
+| 0x1 | 0x33 | Unknown |
+| 0x34 | 4 | Offset into [data block](#data-block) |
+| 0x38 | 2 | Unknown |
+| 0x3A | 6 | Unknown |
+| 0x40 | 4 | Offset into [region block](#region-block) |
+
+#### Sample Format
+| Value | Description |
+| --- | --- |
+| 0 | 8-bit |
+| 1 | 16-bit |
+| 2 | ADPCM |
 
 ## Data Block
 This block contains raw stream sound data.
