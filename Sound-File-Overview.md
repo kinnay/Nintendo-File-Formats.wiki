@@ -9,14 +9,14 @@ The header is padded with null bytes until it contains a multiple of 32 bytes.
 | --- | --- | --- |
 | 0x0 | 4 | Magic number |
 | 0x4 | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
-| 0x6 | 2 | Header size |
+| 0x6 | 2 | Header size, including block references |
 | 0x8 | 4 | Version number |
 | 0xC | 4 | Filesize |
 | 0x10 | 2 | Number of blocks |
 | 0x12 | 2 | Padding |
 | 0x14 | | [Block references](#block-reference) |
 
-### Block Reference
+## Block Reference
 Blocks are looked up by id, so their order doesn't matter.
 
 | Offset | Size | Description |
@@ -26,7 +26,7 @@ Blocks are looked up by id, so their order doesn't matter.
 | 0x4 | 4 | Offset, relative to start of file |
 | 0x8 | 4 | Size |
 
-### Section Reference
+## Section Reference
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Type id |
