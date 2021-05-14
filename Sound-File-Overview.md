@@ -27,6 +27,8 @@ Blocks are looked up by id, so their order doesn't matter.
 | 0x8 | 4 | Size |
 
 ## Section Reference
+If a section is not present, the type id is set to 0 and the offset is set to -1.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Type id |
