@@ -8,7 +8,7 @@ The header is padded with null bytes until it contains a multiple of 32 bytes.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number |
-| 0x4 | 2 | Endianness (0xFEFF) |
+| 0x4 | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
 | 0x6 | 2 | Header size |
 | 0x8 | 4 | Version number |
 | 0xC | 4 | Filesize |
