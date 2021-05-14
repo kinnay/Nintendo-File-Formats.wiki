@@ -10,7 +10,7 @@ The file is structured as follows:
 * [Shader section](#shader-section)
 * [Keyframe animation section](#keyframe-animation-section)
 * [Primitive section](#primitive-section)
-* Unknown section
+* Parameter section
 
 ## File Header
 The offsets are absolute.
@@ -30,8 +30,8 @@ The offsets are absolute.
 | 0x28 | 4 | [Keyframe animation section](#keyframe-animation-section) size |
 | 0x2C | 4 | [Primitive section](#primitive-section) offset |
 | 0x30 | 4 | [Primitive section](#primitive-section) size |
-| 0x34 | 4 | Unknown section offset |
-| 0x38 | 4 | Unknown section size |
+| 0x34 | 4 | Parameter section offset |
+| 0x38 | 4 | Parameter section size |
 | 0x3C | 4 | Unknown |
 | 0x40 | 4 | Unknown |
 | 0x44 | 4 | Unknown |
@@ -75,8 +75,8 @@ The offsets are absolute.
 | 0x2E0 | 8 | Unknown |
 | 0x2E8 | 4 | Primitive index 2 |
 | 0x2EC | 4 | Unknown |
-| 0x2F0 | 4 | Offset into  unknown section |
-| 0x2F4 | 4 | Pointer into unknown section (filled in at runtime) |
+| 0x2F0 | 4 | Offset into parameter section |
+| 0x2F4 | 4 | Pointer into parameter section (filled in at runtime) |
 | 0x2F8 | 0x28 | Unknown |
 | 0x320 | 4 | Display side type |
 | 0x324 | 4 | Blend type |
