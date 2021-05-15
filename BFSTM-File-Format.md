@@ -22,7 +22,18 @@ This file contains stream sound data. Instead of embedding them in the [BFSAR fi
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 1 | [Sample format](#sample-format) |
-| 0x1 | 0x33 | Unknown |
+| 0x1 | 1 | Unknown |
+| 0x2 | 2 | Unknown |
+| 0x4 | 4 | Unknown |
+| 0x8 | 4 | Unknown |
+| 0xC | 4 | Unknown |
+| 0x10 | 4 | Unknown |
+| 0x14 | 4 | Unknown |
+| 0x18 | 4 | Unknown |
+| 0x1C | 4 | Unknown |
+| 0x20 | 4 | Unknown |
+| 0x24 | 4 | Unknown |
+| 0x28 | 12 | Unknown |
 | 0x34 | 4 | Offset into [data block](#data-block) |
 | 0x38 | 2 | Unknown |
 | 0x3A | 6 | Unknown |
