@@ -24,7 +24,7 @@ This file contains stream sound data. Instead of embedding them in the [BFSAR fi
 | 0x0 | 1 | [Sample format](#sample-format) |
 | 0x1 | 1 | Unknown |
 | 0x2 | 2 | Unknown |
-| 0x4 | 4 | Unknown |
+| 0x4 | 4 | Sample rate |
 | 0x8 | 4 | Unknown |
 | 0xC | 4 | Unknown |
 | 0x10 | 4 | Unknown |
