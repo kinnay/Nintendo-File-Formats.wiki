@@ -70,7 +70,8 @@ The offsets are absolute.
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
 | 0x2C8 | 4 | Pointer to keyframe animations (filled in at runtime) |
 | 0x2CC | 4 | Offset into keyframe animation section |
-| 0x2D0 | 12 | Unknown |
+| 0x2D0 | 4 | Size of keyframe animation data |
+| 0x2D0 | 8 | Unknown |
 | 0x2DC | 4 | Primitive index |
 | 0x2E0 | 8 | Unknown |
 | 0x2E8 | 4 | Primitive index 2 |
@@ -90,7 +91,7 @@ The offsets are absolute.
 | 0x344 | 0x100 | Unknown |
 | 0x444 | 4 | Base emission ratio (float) |
 | 0x448 | 4 | Emission ratio randomness |
-| 0x448 | 0x3C | Unknown |
+| 0x44C | 0x38 | Unknown |
 | 0x484 | 4 | Speed acceleration (float) |
 | 0x488 | 0x1C | Unknown |
 | 0x4A4 | 4 | X acceleration (float) |
@@ -252,9 +253,20 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 ### Keyframe Animation
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 0x18 | Unknown |
+| 0x0 | 4 | Number of keys |
+| 0x4 | 4 | Unknown |
+| 0x8 | 4 | Type |
+| 0xC | 4 | Unknown |
+| 0x10 | 4 | Number of frames |
+| 0x14 | 4 | Unknown |
 | 0x18 | 4 | Size of this structure |
-| 0x1C | | Unknown |
+| 0x1C | | [Keyframes](#keyframe) |
+
+#### Keyframe
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 4 | Frame |
+| 0x4 | 4 | Value |
 
 ## Primitive Section
 The offset is relative to the start of the primitive section.
