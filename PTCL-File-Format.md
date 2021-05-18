@@ -68,9 +68,9 @@ The offsets are absolute.
 | 0x40 | 0xD8 | [Texture res 1](#texture-res) |
 | 0x118 | 0xD8 | [Texture res 2](#texture-res) |
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
-| 0x2C8 | 4 | Pointer to keyframe animations (filled in at runtime) |
-| 0x2CC | 4 | Offset into keyframe animation section |
-| 0x2D0 | 4 | Size of keyframe animation data |
+| 0x2C8 | 4 | Pointer to [keyframe animations](#keyframe-animation-section) (filled in at runtime) |
+| 0x2CC | 4 | Offset into [keyframe animation section]](#keyframe-animation-section) |
+| 0x2D0 | 4 | Size of [keyframe animation](#keyframe-animation-section) data |
 | 0x2D0 | 8 | Unknown |
 | 0x2DC | 4 | Primitive index |
 | 0x2E0 | 8 | Unknown |
@@ -91,7 +91,9 @@ The offsets are absolute.
 | 0x344 | 0x100 | Unknown |
 | 0x444 | 4 | Base emission ratio (float) |
 | 0x448 | 4 | Emission ratio randomness |
-| 0x44C | 0x38 | Unknown |
+| 0x44C | 0x10 | Unknown |
+| 0x45C | 4 | Initial particle speed |
+| 0x460 | 0x24 | Unknown |
 | 0x484 | 4 | Speed acceleration (float) |
 | 0x488 | 0x1C | Unknown |
 | 0x4A4 | 4 | X acceleration (float) |
@@ -253,9 +255,9 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 ### Keyframe Animation
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Number of keys |
+| 0x0 | 4 | Number of [keyframes](#keyframe) |
 | 0x4 | 4 | Unknown |
-| 0x8 | 4 | Type |
+| 0x8 | 4 | Animated [attribute](#attribute) |
 | 0xC | 4 | Unknown |
 | 0x10 | 4 | Number of frames |
 | 0x14 | 4 | Unknown |
@@ -265,8 +267,50 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 #### Keyframe
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Frame |
-| 0x4 | 4 | Value |
+| 0x0 | 4 | Frame (float) |
+| 0x4 | 4 | Value (float) |
+
+#### Attribute
+| ID | Description |
+| --- | -- |
+| 0 | Emission ratio |
+| 1 | Random |
+| 2 | Scale X |
+| 3 | Scale Y |
+| 4 | Scale Z |
+| 5 | Rotation X |
+| 6 | Rotation Y |
+| 7 | Rotation Z |
+| 8 | Position X |
+| 9 | Position Y |
+| 10 | Position Z |
+| 15 | Particle speed |
+| 17 | Size X |
+| 18 | Size Y |
+| 25 | Particle acceleration |
+
+| ID | Description |
+| --- | --- |
+| 28 | Random X |
+| 29 | Random Y |
+| 30 | Random Z |
+| 31 | Magnet |
+| 32 | Spin 1 |
+| 33 | Spin 2 |
+| 34 | Convergencew |
+| 35 | Position X |
+| 36 | Position Y |
+| 37 | Position Z |
+| 38 | Color 0 Red |
+| 39 | Color 0 Green |
+| 40 | Color 0 Blue |
+| 41 | Color 1 Red |
+| 42 | Color 1 Green |
+| 43 | Color 2 Blue |
+| 44 | Alpha 0 |
+| 45 | Alpha 1 |
+| 46 | Scale X |
+| 47 | Scale Y |
 
 ## Primitive Section
 The offset is relative to the start of the primitive section.
