@@ -297,7 +297,7 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 | 31 | Magnet |
 | 32 | Spin 1 |
 | 33 | Spin 2 |
-| 34 | Convergencew |
+| 34 | Convergence |
 | 35 | Position X |
 | 36 | Position Y |
 | 37 | Position Z |
