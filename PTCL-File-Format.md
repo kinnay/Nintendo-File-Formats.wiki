@@ -275,9 +275,9 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 | --- | -- |
 | 0 | Emission ratio |
 | 1 | Random |
-| 2 | Scale X |
-| 3 | Scale Y |
-| 4 | Scale Z |
+| 2 | Matrix scale X |
+| 3 | Matrix scale Y |
+| 4 | Matrix scale Z |
 | 5 | Rotation X |
 | 6 | Rotation Y |
 | 7 | Rotation Z |
@@ -285,8 +285,8 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 | 9 | Position Y |
 | 10 | Position Z |
 | 15 | Particle speed |
-| 17 | Size X |
-| 18 | Size Y |
+| 17 | Scale X |
+| 18 | Scale Y |
 | 25 | Particle acceleration |
 
 | ID | Description |
