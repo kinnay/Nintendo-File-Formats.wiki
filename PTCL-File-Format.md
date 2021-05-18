@@ -256,7 +256,7 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Number of [keyframes](#keyframe) |
-| 0x4 | 4 | Initial value (float) |
+| 0x4 | 4 | Unknown |
 | 0x8 | 4 | [Animated attribute](#attribute) |
 | 0xC | 4 | Unknown |
 | 0x10 | 4 | Number of frames |
