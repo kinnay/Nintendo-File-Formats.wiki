@@ -306,7 +306,7 @@ This section contains keyframe animations that may be used by [emitters](#emitte
 | 40 | Color 0 Blue |
 | 41 | Color 1 Red |
 | 42 | Color 1 Green |
-| 43 | Color 2 Blue |
+| 43 | Color 1 Blue |
 | 44 | Alpha 0 |
 | 45 | Alpha 1 |
 | 46 | Scale X |
