@@ -40,10 +40,12 @@ The filename hash is calculated as follows, using the hash multiplier from the [
 ```python
 def calculate_hash(filename, multiplier):
     hash = 0
-    for char in filename:
-        hash = hash * multiplier + ord(char)
+    for byte in filename:
+        hash = hash * multiplier + byte
     return hash & 0xFFFFFFFF
 ```
+
+In Switch games, each byte of the filename is sign extended. This is important if the filename uses non-ascii characters.
 
 ### Filename Offset
 This integer is stored as `0xAABBBBBB`. If `AA` is non-zero, then `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
