@@ -213,7 +213,7 @@ Only present if type is complex:
 | 23 | RG32 FLOAT |
 | 24 | RGBA32 FLOAT |
 | 25 | R5G6B5 UNORM |
-| 26 | RGB5A1 | UNORM |
+| 26 | RGB5A1 UNORM |
 
 #### Texture Emitter Data
 | Offset | Size | Description |
