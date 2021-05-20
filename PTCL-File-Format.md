@@ -170,7 +170,7 @@ Only present if type is complex:
 | 0x8 | 4 | Swizzle |
 | 0xC | 1 | Wrap mode |
 | 0xD | 1 | Filter mode |
-| 0xE | 1 | Is array |
+| 0xE | 1 | Depth |
 | 0xF | 1 | Padding |
 | 0x10 | 4 | Mipmap count |
 | 0x14 | 4 | Components selector |
