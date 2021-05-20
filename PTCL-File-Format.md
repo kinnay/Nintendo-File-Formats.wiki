@@ -176,16 +176,44 @@ Only present if type is complex:
 | 0x14 | 4 | Components selector |
 | 0x18 | 4 | LOD max (float) |
 | 0x1C | 4 | LOD bias (float) |
-| 0x20 | 4 | Alpha mode |
+| 0x20 | 4 | Original [texture format](#texture-format) |
 | 0x24 | 4 | Offset into [texture section](#texture-section) for original texture data |
 | 0x28 | 4 | Size of original texture data |
-| 0x2C | 4 | Format |
+| 0x2C | 4 | FTX [texture format](#texture-format) |
 | 0x30 | 4 | Size of FTX texture data |
 | 0x34 | 4 | Offset into [texture section](#texture-section) for FTX texture data |
 | 0x38 | 4 | Is GX2Texture initialized (must be 0, updated at runtime) |
 | 0x3C | 0x9C | GX2Texture structure |
 
-If alpha mode is set to 2, the original texture data contains 4 bytes per pixel. Otherwise, it contains 3 bytes per pixel and the 4th byte is always set to 255.
+#### Texture Format
+| ID | Description |
+| --- | --- |
+| 1 | RGBA8 UNORM |
+| 2 | RGB8 UNORM |
+| 3 | BC1 UNORM |
+| 4 | BC1 SRGB |
+| 5 | BC2 UNORM |
+| 6 | BC2 SRGB |
+| 7 | BC3 UNORM |
+| 8 | BC3 SRGB |
+| 9 | BC4 UNORM |
+| 10 | BC4 SNORM |
+| 11 | BC5 UNORM |
+| 12 | BC5 SNORM|
+| 13 | R8 UNORM |
+| 14 | RG8 UNORM |
+| 15 | RGBA8 SRGB |
+| 16 | R8 SNORM |
+| 17 | RG4 UNORM |
+| 18 | RG11B10 FLOAT |
+| 19 | R16 FLOAT |
+| 20 | RG16 FLOAT |
+| 21 | RGBA16 FLOAT |
+| 22 | R32 FLOAT |
+| 23 | RG32 FLOAT |
+| 24 | RGBA32 FLOAT |
+| 25 | R5G6B5 UNORM |
+| 26 | RGB5A1 | UNORM |
 
 #### Texture Emitter Data
 | Offset | Size | Description |
