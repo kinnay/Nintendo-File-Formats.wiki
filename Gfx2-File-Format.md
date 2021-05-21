@@ -10,7 +10,7 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | 0x8 | 4 | Major version (should be 7) |
 | 0xC | 4 | Minor version (should be 1) |
 | 0x10 | 4 | GPU version (should be 2) |
-| 0x14 | 4 | Align mode (always 1) |
+| 0x14 | 4 | Alignment mode (always 1) |
 | 0x18 | 8 | Padding |
 
 ## Block
@@ -26,43 +26,60 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | 0x20 | | Data |
 
 ### Block Types
-| Value | Type | Content |
-| --- | --- | --- |
-| 1 | End of file | Nothing |
-| 3 | Vertex shader header | GX2VertexShader struct and [relocation info](#relocation) |
-| 5 | Vertex shader program | Raw shader binary |
-| 6 | Pixel shader header | GX2PixelShader struct and [relocation info](#relocation) |
-| 7 | Pixel shader program | Raw shader binary |
-| 8 | Geometry shader header | GX2GeometryShader struct and [relocation info](#relocation) |
-| 9 | Geometry shader program | Raw shader binary |
-| 10 | Geometry shader copy program | Raw shader binary |
-| 11 | Texture header | GX2Surface struct |
-| 12 | Texture image | Raw texture data |
-| 13 | Texture mipmaps | Raw texture data (mipmaps) |
+| Value | Type |
+| --- | --- |
+| 1 | End of file |
+| 3 | Vertex [shader header](#shader-blocks) |
+| 5 | Vertex [shader program](#shader-blocks) |
+| 6 | Pixel [shader header](#shader-blocks) |
+| 7 | Pixel [shader program](#shader-blocks) |
+| 8 | Geometry [shader header](#shader-blocks) |
+| 9 | Geometry [shader program](#shader-blocks) |
+| 10 | Geometry [shader copy program](#shader-blocks) |
+| 11 | [Texture header](#texture-blocks) |
+| 12 | [Texture image data](#texture-blocks) |
+| 13 | [Texture mipmap data](#texture-blocks) |
 
-### Relocation
-Because it's impossible to store raw pointers in a file, the pointers in the GX2 structures are stored as offsets, but in a weirdly complicated way. The shader binaries and texture data are stored in a separate block. These blocks must immediately follow the block with the structure that they belong to. 
+### Texture Blocks
+The texture header block contains a `GX2Surface` structure. The image and mipmap data blocks contain raw texture data, and must be stored immediately behind the texture header block that they belong to.
 
-The shader header block ends with a struct containing relocation info:
+### Shader Blocks
+The shader program blocks contain raw shader data and must be stored immediately behind the shader header block that they belong to.
+
+The shader header block is a bit complicated. In essence, it contains a `GX2VertexShader`, `GX2PixelShader` or `GX2GeometryShader` structure (depending on the block type). However, these structure contain several pointers, and, for obvious reasons, it is impossible to store raw pointers in a file.
+
+The shader header block is layed out as follows:
+
+* Main shader structure
+* Other structures that are required by main structure
+* String table
+* [Relocation table](#relocation-table)
+* [Relocation info](#relocation-info)
+
+Each pointer in a structure is stored as `0xAAABBBBB`, where `AAA` is a tag that specifies the type of offset, and `BBBBB` is the actual offset (relative to the start of the shader header block body).
+
+The following tags are used:
+
+| Tag | Description |
+| --- | --- |
+| 0xCA7 | String |
+| 0xD06 | Data |
+
+### Relocation Info
+The relocation info is always stored at the end of the shader header block and makes it possible to convert offsets to pointers without knowing anything about the shader structures.
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number (`}BLK`) |
 | 0x4 | 4 | Size (always 0x28) |
 | 0x8 | 4 | Always 0 |
-| 0xC | 4 | Size of shader data (structures and string table) |
-| 0x10 | 4 | Offset to shader data (normally 0) |
+| 0xC | 4 | Total size of shader structures and string table |
+| 0x10 | 4 | Offset to shader structures and string table (always 0) |
 | 0x14 | 4 | Size of string table |
-| 0x18 | 4 | Offset to string table (normally right behind the structs in the shader data) |
+| 0x18 | 4 | Offset to string table |
 | 0x1C | 4 | Always 0 |
 | 0x20 | 4 | Number of relocations |
-| 0x24 | 4 | Offset to relocation table (normally right behind the shader data) |
+| 0x24 | 4 | Offset to relocation table |
 
-All offsets are stored as 0xAAABBBBB, where AAA is a tag indicating the type of the offset and BBBBB is the actual offset (relative to the start of the shader header block data).
-
-| Tag | Description |
-| --- | --- |
-| 0xCA7 | This offset points to a string in the string table |
-| 0xD06 | This offset points to other data |
-
-The pointers in the shader structures are stored as offsets with tag as well. After the block has been loaded into memory, these offsets are turned into real pointers. The relocation table tells the loader which fields are offsets that need fixing. It contains a list of offsets (with tag) that point to the offsets that should be relocated.
+### Relocation Table
+The relocation table tells the loader which fields are offsets that need fixing. It contains a list of offsets (with tag) that point to the offsets that should be relocated.
