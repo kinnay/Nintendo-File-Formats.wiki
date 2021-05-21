@@ -77,7 +77,7 @@ The relocation info is always stored at the end of the shader header block and m
 | 0x10 | 4 | Offset to shader structures and string table (always 0) |
 | 0x14 | 4 | Size of string table |
 | 0x18 | 4 | Offset to string table |
-| 0x1C | 4 | Must be 0 (filled in at runtime) |
+| 0x1C | 4 | Must be 0 (updated at runtime) |
 | 0x20 | 4 | Number of relocations |
 | 0x24 | 4 | Offset to relocation table |
 
