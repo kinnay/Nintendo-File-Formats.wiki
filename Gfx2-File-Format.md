@@ -10,7 +10,7 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | 0x8 | 4 | Major version (should be 7) |
 | 0xC | 4 | Minor version (should be 1) |
 | 0x10 | 4 | GPU version (should be 2) |
-| 0x14 | 4 | Align mode |
+| 0x14 | 4 | Align mode (always 1) |
 | 0x18 | 8 | Padding |
 
 ## Block
@@ -29,11 +29,11 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | Value | Type | Content |
 | --- | --- | --- |
 | 1 | End of file | Nothing |
-| 3 | Vertex shader header | GX2VertexShader struct and more |
+| 3 | Vertex shader header | GX2VertexShader struct and [relocation info](#relocation) |
 | 5 | Vertex shader program | Raw shader binary |
-| 6 | Pixel shader header | GX2PixelShader struct and more |
+| 6 | Pixel shader header | GX2PixelShader struct and [relocation info](#relocation) |
 | 7 | Pixel shader program | Raw shader binary |
-| 8 | Geometry shader header | GX2GeometryShader struct and more |
+| 8 | Geometry shader header | GX2GeometryShader struct and [relocation info](#relocation) |
 | 9 | Geometry shader program | Raw shader binary |
 | 10 | Geometry shader copy program | Raw shader binary |
 | 11 | Texture header | GX2Surface struct |
@@ -41,7 +41,7 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | 13 | Texture mipmaps | Raw texture data (mipmaps) |
 
 ### Relocation
-Because it's impossible to store raw pointers in a file, the pointers in the GX2 structures are given special treatment. The shader binaries and texture data are stored in a separate block. These blocks must immediately follow the block with the structure that they belong to. The GX2Surface structs don't have any other pointers, but the shader structs have various pointer fields (e.g. a pointer to a list of GX2UniformVar structs). These are stored in the gsh file in a weirdly complicated way.
+Because it's impossible to store raw pointers in a file, the pointers in the GX2 structures are stored as offsets, but in a weirdly complicated way. The shader binaries and texture data are stored in a separate block. These blocks must immediately follow the block with the structure that they belong to. 
 
 The shader header block ends with a struct containing relocation info:
 
