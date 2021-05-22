@@ -29,7 +29,7 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | Value | Type |
 | --- | --- |
 | 1 | End of file |
-| 2 | Padding (for image data alignment) |
+| 2 | Padding (for alignment) |
 | 3 | Vertex [shader header](#shader-blocks) |
 | 5 | Vertex [shader program](#shader-blocks) |
 | 6 | Pixel [shader header](#shader-blocks) |
