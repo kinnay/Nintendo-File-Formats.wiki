@@ -10,7 +10,7 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | 0x8 | 4 | Major version (should be 7) |
 | 0xC | 4 | Minor version (should be 1) |
 | 0x10 | 4 | GPU version (should be 2) |
-| 0x14 | 4 | Alignment mode (always 1) |
+| 0x14 | 4 | Alignment mode (0 or 1). If enabled, padding blocks are added to align shader and texture data. |
 | 0x18 | 8 | Padding |
 
 ## Block
