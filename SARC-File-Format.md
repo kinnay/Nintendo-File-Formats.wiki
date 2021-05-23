@@ -32,7 +32,7 @@ These must be sorted by filename hash, because they are looked up with a binary 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | [Filename hash](#filename-hash) |
-| 0x4 | 4 | [Filename offset](#filename-offset) |
+| 0x4 | 4 | [Filename offset](#filename-offset) (see below) |
 | 0x8 | 4 | Offset into data section (start of file) |
 | 0xC | 4 | Offset into data section (end of file) |
 
