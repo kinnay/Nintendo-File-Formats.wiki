@@ -27,6 +27,8 @@ The hash multiplier is always 101 in official files.
 | | | [Filename table section](#filename-table-section) |
 
 ### File Info
+These must be sorted by filename hash, because they are looked up with a binary search algorithm.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | [Filename hash](#filename-hash) |
