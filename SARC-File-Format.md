@@ -11,10 +11,11 @@ This page describes version 0x100 of the file format.
 | 0xC | 4 | Offset to data section |
 | 0x10 | 2 | Version number |
 | 0x12 | 2 | Padding |
-| 0x14 | | [File table section](#file-table-section) |
+| 0x14 | | [SFAT section](#sfat-section) |
+| | | [SFNT section](#sfnt-section) |
 | | | Data section |
 
-## File Table Section
+## SFAT Section
 The hash multiplier is always 101 in official files.
 
 | Offset | Size | Description |
@@ -24,7 +25,6 @@ The hash multiplier is always 101 in official files.
 | 0x6 | 2 | Number of files (up to 0x3FFF) |
 | 0x8 | 4 | Hash multiplier |
 | 0xC | | [FAT entries](#fat-entry) (one per file) |
-| | | [Filename table section](#filename-table-section) |
 
 ### FAT entry
 These must be sorted by filename hash, because they are looked up with a binary search algorithm.
@@ -54,7 +54,9 @@ If this field is zero, the archive contains exactly one file with the given hash
 
 Otherwise, this field is stored as `0xAABBBBBB`. For a given hash, `AA` starts at 1 and is incremented on every FAT entry that has the same hash. In practice, `AA` is almost always 1 because the probability of hash collisions is quite low. `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
 
-### Filename Table Section
+## SFNT Section
+This section simply contains an array of filenames. Each filename is a null-terminated string, and must be aligned on 4 bytes.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Identifier (`SFNT`) |
