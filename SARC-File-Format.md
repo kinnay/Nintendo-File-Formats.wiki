@@ -23,16 +23,16 @@ The hash multiplier is always 101 in official files.
 | 0x4 | 2 | Header size (must be 0xC) |
 | 0x6 | 2 | Number of files (up to 0x3FFF) |
 | 0x8 | 4 | Hash multiplier |
-| 0xC | | [File info](#file-info) (one per file) |
+| 0xC | | [FAT entries](#fat-entry) (one per file) |
 | | | [Filename table section](#filename-table-section) |
 
-### File Info
+### FAT entry
 These must be sorted by filename hash, because they are looked up with a binary search algorithm.
 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | [Filename hash](#filename-hash) |
-| 0x4 | 4 | [Filename offset](#filename-offset) (see below) |
+| 0x4 | 4 | [Filename attributes](#filename-attributes) (see below) |
 | 0x8 | 4 | Offset into data section (start of file) |
 | 0xC | 4 | Offset into data section (end of file) |
 
@@ -49,8 +49,10 @@ def calculate_hash(filename, multiplier):
 
 In Switch games, each byte of the filename is sign extended. This is important if the filename uses non-ascii characters.
 
-### Filename Offset
-This integer is stored as `0xAABBBBBB`. If `AA` is non-zero, then `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
+### Filename Attributes
+If this field is zero, the archive contains exactly one file with the given hash and no filename is stored.
+
+Otherwise, this field is stored as `0xAABBBBBB`. For a given hash, `AA` starts at 1 and is incremented on every FAT entry as long as they have the same hash. In practice, `AA` is almost always 1 because the probability of hash collisions is quite low. `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
 
 ### Filename Table Section
 | Offset | Size | Description |
