@@ -157,9 +157,28 @@ Only present if type is complex:
 | 15 | Primitive |
 
 #### Animation Key
+This animation uses four keys and three values (3v4k).
+
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 0x14 | Unknown |
+| 0x0 | 4 | First key value |
+| 0x4 | 4 | Difference between first and second key value |
+| 0x8 | 4 | Difference between second and last key value |
+| 0xC | 4 | Time of second key value |
+| 0x10 | 4 | Time of third key value |
+
+The animation is constructed as follows:
+
+```
+float value1 = StartValue;
+float value2 = StartValue + StartDifference;
+float value3 = value2 + EndDifference;
+
+KeyFrame(0, value1)
+KeyFrame(Time2, value2)
+KeyFrame(Time3, value2)
+KeyFrame(1, value3 )
+```
 
 #### Texture Res
 | Offset | Size | Description |
