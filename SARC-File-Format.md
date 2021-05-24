@@ -52,7 +52,7 @@ In Switch games, each byte of the filename is sign extended. This is important i
 ### Filename Attributes
 If this field is zero, the archive contains exactly one file with the given hash and no filename is stored.
 
-Otherwise, this field is stored as `0xAABBBBBB`. For a given hash, `AA` starts at 1 and is incremented on every FAT entry as long as they have the same hash. In practice, `AA` is almost always 1 because the probability of hash collisions is quite low. `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
+Otherwise, this field is stored as `0xAABBBBBB`. For a given hash, `AA` starts at 1 and is incremented on every FAT entry that has the same hash. In practice, `AA` is almost always 1 because the probability of hash collisions is quite low. `BBBBBB` is an offset into the [filename table](#filename-table) divided by 4.
 
 ### Filename Table Section
 | Offset | Size | Description |
