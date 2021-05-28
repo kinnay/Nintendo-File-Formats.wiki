@@ -42,7 +42,7 @@ This file contains GX2 textures or shaders and usually has the filename extensio
 | 13 | [Texture mipmap data](#texture-blocks) |
 
 ### Texture Blocks
-The texture header block contains a `GX2Surface` structure. The image and mipmap data blocks contain raw texture data, and are stored immediately behind the texture header block that they belong to. The mipmap block is optional.
+The texture header block contains a `GX2Texture` structure. The image and mipmap data blocks contain raw texture data, and are stored immediately behind the texture header block that they belong to. The mipmap block is optional.
 
 ### Shader Blocks
 The shader program blocks contain raw shader data and are stored immediately behind the shader header block that they belong to.
