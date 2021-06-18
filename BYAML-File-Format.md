@@ -12,7 +12,7 @@ Offsets in the header are absolute.
 | 0x2 | 2 | Version number |
 | 0x4 | 4 | Offset to [dictionary key table](#string-table) |
 | 0x8 | 4 | Offset to [string table](#string-table) |
-| 0xC | 4 | Unknown |
+| 0xC | 4 | Offset to [binary data table](#binary-table) |
 | 0x10 | 4 | Offset to [root node](#node) (array or dictionary) |
 
 ## Node
@@ -23,6 +23,19 @@ A node starts with a single byte that indicates its type.
 | 0xC0 | [Array](#array) |
 | 0xC1 | [Dictionary](#dictionary) |
 | 0xC2 | [String table](#string-table) |
+| 0xC3 | [Binary table](#binary-table) |
+
+The following primitive types exist:
+
+| ID | Type | Value |
+| --- | --- | --- |
+| 0xA0 | String | Index into string table |
+| 0xA1 | Binary data | 
+| 0xD0 | Bool |
+| 0xD1 | Integer |
+| 0xD2 | Float |
+
+For strings, the value is an index into the string table (see header).
 
 ## Array
 The type table contains one byte per element that indicates its [node type](#node).
@@ -70,3 +83,5 @@ The address table and strings must both be sorted, because a binary search algor
 | 0x1 | 3 | Number of strings (N) |
 | 0x4 | 4 x (N + 1) | Address table |
 | | | Null-terminated strings |
+
+## Binary Table
