@@ -20,8 +20,8 @@ A node starts with a single byte that indicates its type.
 
 | ID | Type |
 | --- | --- |
-| 0xC0 | Array |
-| 0xC1 | Dictionary |
+| 0xC0 | [Array](#array) |
+| 0xC1 | [Dictionary](#dictionary) |
 | 0xC2 | [String table](#string-table) |
 
 ## Array
@@ -37,6 +37,25 @@ The data table contains either an absolute offset to the node (for container nod
 | 0x1 | 3 | Number of elements (N) |
 | 0x4 | N | Type table |
 | | 4 x N | Data table |
+
+## Dictionary
+A dictionary contains key / value pairs. The pairs must be sorted by their keys, because a binary search algorithm is used to look them up.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | [Node type](#node) (0xC1) |
+| 0x1 | 3 | Number of pairs (N) |
+| 0x4 | 8 x N | Pair table |
+
+Every pair is stored as follows:
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 3 | Index into dictionary key table (see header) |
+| 0x3 | 1 | [Node type](#node) |
+| 0x4 | 4 | Value |
+
+Just like [array elements](#array-elements), the value is either a primitive or an absolute offset to a container node.
 
 ## String Table
 A string table is a special kind of [node](#node).
