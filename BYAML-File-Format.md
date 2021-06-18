@@ -85,3 +85,13 @@ The address table and strings must both be sorted, because a binary search algor
 | | | Null-terminated strings |
 
 ## Binary Table
+The address table contains offsets to the binary data, relative to the start of the binary table node. It also contains an offset that points to the end of the binary table (right behind the last binary blob).
+
+The address table must be sorted, because the size of a binary blob is calculated from the difference between two offsets.
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | [Node type](#node) (0xC3) |
+| 0x1 | 3 | Number of binary blobs (N) |
+| 0x4 | 4 x N | Address table |
+| | | Binary data |
