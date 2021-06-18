@@ -20,22 +20,17 @@ A node starts with a single byte that indicates its type.
 
 | ID | Type |
 | --- | --- |
+| 0xA0 | String |
+| 0xA1 | Binary data | 
 | 0xC0 | [Array](#array) |
 | 0xC1 | [Dictionary](#dictionary) |
 | 0xC2 | [String table](#string-table) |
 | 0xC3 | [Binary table](#binary-table) |
-
-The following primitive types exist:
-
-| ID | Type | Value |
-| --- | --- | --- |
-| 0xA0 | String | Index into string table |
-| 0xA1 | Binary data | 
 | 0xD0 | Bool |
 | 0xD1 | Integer |
 | 0xD2 | Float |
 
-For strings, the value is an index into the string table (see header).
+For string and binary nodes, the value is simply an index into the string or binary table (see header).
 
 ## Array
 The type table contains one byte per element that indicates its [node type](#node).
