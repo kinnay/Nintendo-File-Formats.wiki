@@ -24,13 +24,18 @@ A node starts with a single byte that indicates its type.
 | 0xA1 | Binary data | 
 | 0xC0 | [Array](#array) |
 | 0xC1 | [Dictionary](#dictionary) |
-| 0xC2 | [String table](#string-table) |
-| 0xC3 | [Binary table](#binary-table) |
 | 0xD0 | Bool |
 | 0xD1 | Integer |
 | 0xD2 | Float |
 
-For string and binary nodes, the value is simply an index into the string or binary table (see header).
+For string and binary nodes, the value is simply an index into the string or binary table (see header). For container nodes, the value is an absolute offset to the respective node.
+
+The following node types may not be used in an array or dictionary. They are only used by the header.
+
+| ID | Type |
+| --- | --- |
+| 0xC2 | [String table](#string-table) |
+| 0xC3 | [Binary table](#binary-table) |
 
 ## Array
 The type table contains one byte per element that indicates its [node type](#node).
