@@ -13,11 +13,9 @@ Offsets in the header are absolute.
 | 0x4 | 4 | Offset to [dictionary key table](#string-table) |
 | 0x8 | 4 | Offset to [string table](#string-table) |
 | 0xC | 4 | Offset to [binary data table](#binary-table) |
-| 0x10 | 4 | Offset to [root node](#node) (array or dictionary) |
+| 0x10 | 4 | Offset to root node ([array](#array) or [dictionary](#dictionary)) |
 
-## Node
-A node starts with a single byte that indicates its type.
-
+## Node Types
 | ID | Type |
 | --- | --- |
 | 0xA0 | String |
@@ -38,7 +36,7 @@ The following node types may not be used in an array or dictionary. They are onl
 | 0xC3 | [Binary table](#binary-table) |
 
 ## Array
-The type table contains one byte per element that indicates its [node type](#node).
+The type table contains one byte per element that indicates its [node type](#node-types).
 
 If the number of elements is not a multiple of 4, additional null bytes are inserted between the type table and the data table such that the data table is aligned to 4 bytes.
 
@@ -46,7 +44,7 @@ The data table contains either an absolute offset to the node (for container nod
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | [Node type](#node) (0xC0) |
+| 0x0 | 1 | [Node type](#node-types) (0xC0) |
 | 0x1 | 3 | Number of elements (N) |
 | 0x4 | N | Type table |
 | | 4 x N | Data table |
@@ -56,7 +54,7 @@ A dictionary contains key / value pairs. The pairs must be sorted by their keys,
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | [Node type](#node) (0xC1) |
+| 0x0 | 1 | [Node type](#node-types) (0xC1) |
 | 0x1 | 3 | Number of pairs (N) |
 | 0x4 | 8 x N | Pair table |
 
@@ -65,13 +63,13 @@ Every pair is stored as follows:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 3 | Index into dictionary key table (see header) |
-| 0x3 | 1 | [Node type](#node) |
+| 0x3 | 1 | [Node type](#node-types) |
 | 0x4 | 4 | Value |
 
 Just like [array elements](#array-elements), the value is either a primitive or an absolute offset to a container node.
 
 ## String Table
-A string table is a special kind of [node](#node).
+A string table is a special kind of [node](#node-types).
 
 The address table contains offsets to the strings, relative to the start of the string table node. It also contains an offset that points to the end of the string table (right behind the last string).
 
@@ -79,7 +77,7 @@ The address table and strings must both be sorted, because a binary search algor
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | [Node type](#node) (0xC2) |
+| 0x0 | 1 | [Node type](#node-types) (0xC2) |
 | 0x1 | 3 | Number of strings (N) |
 | 0x4 | 4 x (N + 1) | Address table |
 | | | Null-terminated strings |
@@ -91,7 +89,7 @@ The address table must be sorted, because the size of a binary blob is calculate
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 1 | [Node type](#node) (0xC3) |
+| 0x0 | 1 | [Node type](#node-types) (0xC3) |
 | 0x1 | 3 | Number of binary blobs (N) |
 | 0x4 | 4 x N | Address table |
 | | | Binary data |
