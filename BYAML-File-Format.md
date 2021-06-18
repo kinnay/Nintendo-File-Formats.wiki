@@ -10,10 +10,10 @@ Offsets in the header are absolute.
 | --- | --- | --- |
 | 0x0 | 2 | Magic number / BOM (`BY`: big endian, `YB`: little endian)
 | 0x2 | 2 | Version number |
-| 0x4 | 4 | Offset to [string table](#string-table) 1 |
-| 0x8 | 4 | Offset to [string table](#string-table) 2 |
+| 0x4 | 4 | Offset to [dictionary key table](#string-table) |
+| 0x8 | 4 | Offset to [string table](#string-table) |
 | 0xC | 4 | Unknown |
-| 0x10 | 4 | Offset to [root node](#node) |
+| 0x10 | 4 | Offset to [root node](#node) (array or dictionary) |
 
 ## Node
 A node starts with a single byte that indicates its type.
@@ -21,8 +21,22 @@ A node starts with a single byte that indicates its type.
 | ID | Type |
 | --- | --- |
 | 0xC0 | Array |
-| 0xC1 | Hash |
-| 0xC2 | String table |
+| 0xC1 | Dictionary |
+| 0xC2 | [String table](#string-table) |
+
+## Array
+The type table contains one byte per element that indicates its [node type](#node).
+
+If the number of elements is not a multiple of 4, additional null bytes are inserted between the type table and the data table such that the data table is aligned to 4 bytes.
+
+The data table contains either an absolute offset to the node (for container nodes), or simply the value of the array element (for primitive nodes).
+
+| Offset | Size | Description |
+| --- | --- | --- |
+| 0x0 | 1 | [Node type](#node) (0xC0) |
+| 0x1 | 3 | Number of elements (N) |
+| 0x4 | N | Type table |
+| | 4 x N | Data table |
 
 ## String Table
 A string table is a special kind of [node](#node).
