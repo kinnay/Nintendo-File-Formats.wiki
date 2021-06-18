@@ -14,16 +14,26 @@ This is a first-party library that mostly deals with shaders and textures.
 * [PMAA files (graphics parameters)](PMAA-File-Format)
 * [SHARCFB files (binary shader archives)](SHARCFB-File-Format)
 
+## AL
+This is the engine behind Super Mario 3D World and Super Mario Odyssey. It is the first library that implemented the BYAML file format. Later, the code that implements the BYAML file format was moved into the LunchPack engine.
+
+* [BYAML files (binary yaml)](BYAML-File-Format)
+
 ## GFD
 This is a tiny library that loads textures and shaders from gtx/gsh files.
 * [Gfx2 files (GX2 shaders and textures)](Gfx2-File-Format)
 
 ## LMS
-LMS/LibMessageStudio is a tiny library that loads message files.
+LibMessageStudio is a tiny library that loads message files.
 * [Overview](LMS-File-Format)
 * [MSBT files (messages)](MSBT-File-Format)
 * [MSBP files (projects)](MSBP-File-Format)
 * [MSBF files (flow charts)](MSBF-File-Format)
+
+## LP
+LunchPack is an engine that is used in many modern first-party games, such as Super Mario Maker, Splatoon, and even Nintendo Labo. It was first seen in Nintendo Land, whose code name is 'Lunch'. This is probably where the library got its name.
+
+* [BYAML files (binary yaml)](BYAML-File-Format)
 
 ## NintendoWare
 This is a middleware library for audio, ui, and model rendering.
@@ -51,7 +61,7 @@ This is a middleware library for audio, ui, and model rendering.
 * [BEA files (bezel archives)](BEA-File-Format)
 
 ## SEAD
-This is Nintendo's first-party standard library. This library is used by many first-party games like Mario and Splatoon, and most other first-party libraries (like [AAL](#aal)) use this library internally as well.
+This is Nintendo's private standard library. This library is used by many first-party games like Mario and Splatoon, and most other first-party libraries (like [AAL](#aal)) use this library internally as well.
 
 * [SARC files (archives)](SARC-File-Format)
 * [SZS files (yaz0 compression)](SZS-File-Format)
