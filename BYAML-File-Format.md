@@ -38,7 +38,7 @@ Version 2 - 4:
 | ID | Type | Version |
 | --- | --- | --- |
 | 0xA0 | String | Any |
-| 0xA1 | Binary data | 1 | 
+| 0xA1 | Binary data | 1 and 4 | 
 | 0xC0 | [Array](#array) | Any |
 | 0xC1 | [Dictionary](#dictionary) | Any |
 | 0xD0 | Bool | Any |
