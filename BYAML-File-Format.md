@@ -65,8 +65,6 @@ Arrays and dictionaries reserve 32 bits per element. Because not all node types 
 | 0xD0 - 0xD3 | Simply the value. |
 | 0xD4 - 0xD6 | An absolute offset to the value. |
 
-For string and binary nodes, the value is simply an index into the string or binary table (see [header](#header)). For container nodes, the value is an absolute offset to the respective node.
-
 ## Array
 If the number of elements is not a multiple of 4, additional null bytes are inserted between the type table and the data table such that the data table is aligned to 4 bytes.
 
