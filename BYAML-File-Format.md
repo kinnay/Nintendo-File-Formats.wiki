@@ -18,7 +18,7 @@ Version 1:
 | 0xC | 4 | Offset to [binary data table](#binary-table) |
 | 0x10 | 4 | Offset to root node ([array](#array) or [dictionary](#dictionary)) |
 
-Version 2 and 3:
+Version 2 - 4:
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -32,6 +32,7 @@ Version 2 and 3:
 | v1 | Initial file format |
 | v2 | - Unsigned integers were added (**0xD3**)<br>- Binary data was removed (**0xA1**). Binary data is stored as a string instead (**0xA0**). |
 | v3 | 64-bit values were added (**0xD4 - 0xD6**). |
+| v4 | Binary data was added again (**0xA1**), but without binary data table (**0xC3**). |
 
 ## Node Types
 | ID | Type | Version |
@@ -60,7 +61,7 @@ Arrays and dictionaries reserve 32 bits per element. Because not all node types 
 | Type | Value |
 | --- | --- |
 | 0xA0 | An index into the string table (see [header](#header)). |
-| 0xA1 | An index into the binary data table (see [header](#header)). |
+| 0xA1 | v1: An index into the binary data table (see [header](#header)).<br>v4: An absolute offset to a binary blob. The blob is prefixed by a 32-bit integer that holds its size. |
 | 0xC0 and 0xC1 | An absolute offset to the node. |
 | 0xD0 - 0xD3 | Simply the value. |
 | 0xD4 - 0xD6 | An absolute offset to the value. |
