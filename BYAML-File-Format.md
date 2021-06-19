@@ -31,6 +31,7 @@ Version 2:
 | --- | --- |
 | v1 | Initial file format |
 | v2 | - Unsigned integers were added (**0xD3**)<br>- Binary data was removed (**0xA1**). Binary data is stored as a string instead (**0xA0**). |
+| v3 | 64-bit values were added (**0xD4 - 0xD6**). |
 
 ## Node Types
 | ID | Type | Version |
@@ -43,8 +44,9 @@ Version 2:
 | 0xD1 | Integer | Any |
 | 0xD2 | Float | Any |
 | 0xD3 | Unsigned integer | 2+ |
-
-For string and binary nodes, the value is simply an index into the string or binary table (see [header](#header)). For container nodes, the value is an absolute offset to the respective node.
+| 0xD4 | Integer (64 bits) | 3+ |
+| 0xD5 | Unsigned integer (64 bits) | 3+ |
+| 0xD6 | Double | 3+ |
 
 The following node types may not be used in an array or dictionary. They are only used by the [header](#header).
 
@@ -52,6 +54,18 @@ The following node types may not be used in an array or dictionary. They are onl
 | --- | --- | --- |
 | 0xC2 | [String table](#string-table) | Any |
 | 0xC3 | [Binary table](#binary-table) | Any |
+
+Arrays and dictionaries reserve 32 bits per element. Because not all node types fit into 32 bits, they are stored as follows:
+
+| Type | Value |
+| --- | --- |
+| 0xA0 | An index into the string table (see [header](#header)). |
+| 0xA1 | An index into the binary data table (see [header](#header)). |
+| 0xC0 and 0xC1 | An absolute offset to the node. |
+| 0xD0 - 0xD3 | Simply the value. |
+| 0xD4 - 0xD6 | An absolute offset to the value. |
+
+For string and binary nodes, the value is simply an index into the string or binary table (see [header](#header)). For container nodes, the value is an absolute offset to the respective node.
 
 ## Array
 If the number of elements is not a multiple of 4, additional null bytes are inserted between the type table and the data table such that the data table is aligned to 4 bytes.
@@ -80,7 +94,7 @@ Every pair is stored as follows:
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 3 | Index into dictionary key table (see header) |
+| 0x0 | 3 | Index into dictionary key table (see [header](#header)) |
 | 0x3 | 1 | [Node type](#node-types) |
 | 0x4 | 4 | Value |
 
