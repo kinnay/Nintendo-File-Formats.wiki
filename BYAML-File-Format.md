@@ -91,5 +91,5 @@ The address table must be sorted, because the size of a binary blob is calculate
 | --- | --- | --- |
 | 0x0 | 1 | [Node type](#node-types) (0xC3) |
 | 0x1 | 3 | Number of binary blobs (N) |
-| 0x4 | 4 x N | Address table |
+| 0x4 | 4 x (N + 1) | Address table |
 | | | Binary data |
