@@ -48,6 +48,7 @@ Version 2 - 4:
 | 0xD4 | Integer (64 bits) | 3+ |
 | 0xD5 | Unsigned integer (64 bits) | 3+ |
 | 0xD6 | Double | 3+ |
+| 0xFF | Null | Any |
 
 The following node types may not be used in an array or dictionary. They are only used by the [header](#header).
 
@@ -65,6 +66,7 @@ Arrays and dictionaries reserve 32 bits per element. Because not all node types 
 | 0xC0 and 0xC1 | An absolute offset to the node. |
 | 0xD0 - 0xD3 | Simply the value. |
 | 0xD4 - 0xD6 | An absolute offset to the value. |
+| 0xFF | Doesn't matter, always 0 |
 
 ## Array
 If the number of elements is not a multiple of 4, additional null bytes are inserted between the type table and the data table such that the data table is aligned to 4 bytes.
