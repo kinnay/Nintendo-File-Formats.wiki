@@ -33,24 +33,25 @@ Version 2:
 | v2 | - Unsigned integers were added (**0xD3**)<br>- Binary data was removed (**0xA1**). Binary data is stored as a string instead (**0xA0**). |
 
 ## Node Types
-| ID | Type |
-| --- | --- |
-| 0xA0 | String |
-| 0xA1 | Binary data | 
-| 0xC0 | [Array](#array) |
-| 0xC1 | [Dictionary](#dictionary) |
-| 0xD0 | Bool |
-| 0xD1 | Integer |
-| 0xD2 | Float |
+| ID | Type | Version |
+| --- | --- | --- |
+| 0xA0 | String | Any |
+| 0xA1 | Binary data | 1 | 
+| 0xC0 | [Array](#array) | Any |
+| 0xC1 | [Dictionary](#dictionary) | Any |
+| 0xD0 | Bool | Any |
+| 0xD1 | Integer | Any |
+| 0xD2 | Float | Any |
+| 0xD3 | Unsigned integer | 2+ |
 
 For string and binary nodes, the value is simply an index into the string or binary table (see [header](#header)). For container nodes, the value is an absolute offset to the respective node.
 
 The following node types may not be used in an array or dictionary. They are only used by the [header](#header).
 
-| ID | Type |
-| --- | --- |
-| 0xC2 | [String table](#string-table) |
-| 0xC3 | [Binary table](#binary-table) |
+| ID | Type | Version |
+| --- | --- | --- |
+| 0xC2 | [String table](#string-table) | Any |
+| 0xC3 | [Binary table](#binary-table) | Any |
 
 ## Array
 If the number of elements is not a multiple of 4, additional null bytes are inserted between the type table and the data table such that the data table is aligned to 4 bytes.
