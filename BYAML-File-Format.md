@@ -18,7 +18,7 @@ Version 1:
 | 0xC | 4 | Offset to [binary data table](#binary-table) |
 | 0x10 | 4 | Offset to root node ([array](#array) or [dictionary](#dictionary)) |
 
-Version 2:
+Version 2 and 3:
 
 | Offset | Size | Description |
 | --- | --- | --- |
