@@ -60,7 +60,7 @@ The following node types may not be used in an array or dictionary. They are onl
 | ID | Type | Version |
 | --- | --- | --- |
 | 0xC2 | [String table](#string-table) | Any |
-| 0xC3 | [Binary table](#binary-table) | Any |
+| 0xC3 | [Binary table](#binary-table) | 1 |
 
 Arrays and dictionaries reserve 32 bits per element. Because not all node types fit into 32 bits, they are stored as follows:
 
