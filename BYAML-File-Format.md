@@ -5,6 +5,7 @@ These files are similar to regular YAML files, but are encoded in binary form. T
 Dictionary nodes may contain cycles, i.e. they are not necessarily a tree.
 
 ## Header
+Offsets in the header are 0 if the table that they refer to is empty.
 
 | Offset | Size | Description |
 | --- | --- | --- |
