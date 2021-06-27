@@ -2,6 +2,8 @@
 
 These files are similar to regular YAML files, but are encoded in binary form. They usually have the file extension `.byml` or `.byaml`.
 
+Dictionary nodes may contain cycles, i.e. they are not necessarily a tree.
+
 ## Header
 
 | Offset | Size | Description |
