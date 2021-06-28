@@ -2,6 +2,8 @@
 
 This file contains wave sound data. It is usually stored in a [wave archive](BFWAR-File-Format).
 
+This page describes version 0x101 of the file format.
+
 | Block id | Description |
 | --- | --- |
 | `0x7000` | [Info block](#info-block) |
