@@ -1,6 +1,6 @@
 ## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Wave File (FWAV)
 
-This file contains wave sound data. It is always stored in a [wave archive](BFWAR-File-Format).
+This file contains wave sound data. It is usually stored in a [wave archive](BFWAR-File-Format).
 
 | Block id | Description |
 | --- | --- |
