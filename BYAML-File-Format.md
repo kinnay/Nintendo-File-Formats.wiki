@@ -7,12 +7,14 @@ Dictionary nodes may contain cycles, i.e. they are not necessarily a tree.
 ## Header
 Offsets in the header are 0 if the table that they refer to is empty.
 
+The binary data table is only seen in Mario Kart 8. In other games, binary data is stored as a string.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Magic number / BOM (`BY`: big endian, `YB`: little endian)
 | 0x2 | 2 | Version number |
 
-Version 1:
+Old version:
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -21,7 +23,7 @@ Version 1:
 | 0xC | 4 | Offset to [binary data table](#binary-table) |
 | 0x10 | 4 | Offset to root node ([array](#array) or [dictionary](#dictionary)) |
 
-Version 2 - 5:
+New version:
 
 | Offset | Size | Description |
 | --- | --- | --- |
@@ -32,8 +34,8 @@ Version 2 - 5:
 ## Changelog
 | Version | Changes |
 | --- | --- |
-| v1 | Initial file format |
-| v2 | - Unsigned integers were added (**0xD3**)<br>- Binary data was removed (**0xA1**). Binary data is stored as a string instead (**0xA0**). |
+| v1 | Initial file format. |
+| v2 | Unsigned integers were added (**0xD3**). |
 | v3 | 64-bit values were added (**0xD4 - 0xD6**). |
 | v4 | Binary data was added again (**0xA1**), but without binary data table (**0xC3**). |
 | v5 | Type **0xA2** was added. |
@@ -42,7 +44,7 @@ Version 2 - 5:
 | ID | Type | Version |
 | --- | --- | --- |
 | 0xA0 | String | Any |
-| 0xA1 | Binary data | 1 and 4+ |
+| 0xA1 | Binary data | (1) and 4+ |
 | 0xA2 | Binary data with param | 5 |
 | 0xC0 | [Array](#array) | Any |
 | 0xC1 | [Dictionary](#dictionary) | Any |
@@ -60,14 +62,14 @@ The following node types may not be used in an array or dictionary. They are onl
 | ID | Type | Version |
 | --- | --- | --- |
 | 0xC2 | [String table](#string-table) | Any |
-| 0xC3 | [Binary table](#binary-table) | 1 |
+| 0xC3 | [Binary table](#binary-table) | (1) |
 
 Arrays and dictionaries reserve 32 bits per element. Because not all node types fit into 32 bits, they are stored as follows:
 
 | Type | Value |
 | --- | --- |
 | 0xA0 | An index into the string table (see [header](#header)). |
-| 0xA1 | v1: An index into the binary data table (see [header](#header)).<br>v4: An absolute offset to a binary blob. The blob is prefixed by a 32-bit integer that holds its size. |
+| 0xA1 | (v1): An index into the binary data table (see [header](#header)).<br>v4: An absolute offset to a binary blob. The blob is prefixed by a 32-bit integer that holds its size. |
 | 0xA2 | An absolute offset to a binary blob. The blob is prefixed by a 32-bit integer that holds its size and another 32-bit integer with unknown purpose. |
 | 0xC0 and 0xC1 | An absolute offset to the node. |
 | 0xD0 - 0xD3 | Simply the value. |
