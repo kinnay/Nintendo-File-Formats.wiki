@@ -13,6 +13,7 @@ This is a first-party audio framework that uses [nw::snd / nn::atk](#nintendowar
 This is a first-party library that mostly deals with shaders and textures.
 * [PMAA files (graphics parameters)](PMAA-File-Format)
 * [SHARCFB files (binary shader archives)](SHARCFB-File-Format)
+* SHARC files (shader archives)
 
 ## AL
 This is the engine behind Super Mario 3D World and Super Mario Odyssey. It is the first library that implemented the BYAML file format. Later, the code that implements the BYAML file format was moved into the LunchPack engine.
