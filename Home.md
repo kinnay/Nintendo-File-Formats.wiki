@@ -55,6 +55,7 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFBNK files (instrument banks)](BFBNK-File-Format)
 * [BFWAR files (wave archives)](BFWAR-File-Format)
 * [BFWAV files (wave files)](BFWAV-File-Format)
+* [BFWSD files (wave sounds)](BFWSD-File-Format)
 * [BFSEQ files (sequence sounds)](BFSEQ-File-Format)
 * [BFSTM files (stream sounds)](BFSTM-File-Format)
 
