@@ -20,7 +20,7 @@ This page describes version 0x10100 of the file format.
 | 0xC | 4 | Sample rate |
 | 0x10 | 4 | Loop start sample |
 | 0x14 | 4 | Number of samples |
-| 0x18 | 4 | Always 0 |
+| 0x18 | 4 | Unused (always 0) |
 | 0x1C | 4 | Number of channels (up to 2) |
 | 0x20 | | [References] to [channel info](#channel-info) (0x7100) |
 
