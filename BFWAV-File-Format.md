@@ -36,7 +36,7 @@ This page describes version 0x10100 of the file format.
 | --- | --- | --- |
 | 0x0 | 8 | [Reference] into [data block](#data-block) (0x1F00) |
 | 0x8 | 8 | [Reference] to [DSP ADPCM info](#dsp-adpcm-info) (0x0300) |
-| 0x10 | 4 | Unknown |
+| 0x10 | 4 | Unused (always 0) |
 
 #### DSP ADPCM Info
 | Offset | Size | Description |
