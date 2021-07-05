@@ -27,7 +27,7 @@ Contains information about the image.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Identifier (`imag`) |
-| 0x4 | 4 | Section size |
+| 0x4 | 4 | Section size (0x10) |
 | 0x8 | 2 | Width |
 | 0xA | 2 | Height |
 | 0xC | 2 | Alignment |
