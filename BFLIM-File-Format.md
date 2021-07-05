@@ -1,6 +1,6 @@
 ## [NintendoWare](Home#nintendoware) > Layout Image (FLIM)
 
-BFLIM files start with the texture data. A footer is stored behind the texture data. This probably makes it easier to align the texture data in memory.
+BFLIM files start with the texture data. A footer is stored behind the texture data. This probably makes it easier to align the texture data in memory. The footer is found by examining the last 4 bytes of the file, which contain the size of the texture data.
 
 This page describes version 3.3.0.0 of the file format.
 
@@ -15,6 +15,7 @@ This page describes version 3.3.0.0 of the file format.
 | 0x10 | 2 | Number of sections |
 | 0x12 | 2 | Padding |
 | 0x14 | | Sections. All sections are aligned to 4 bytes. |
+| | 4 | Size of texture data |
 
 ## Image Section
 Contains information about the image.
