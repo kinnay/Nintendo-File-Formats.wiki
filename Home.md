@@ -47,6 +47,9 @@ This is a middleware library for audio, ui, and model rendering.
 
 `nw::lyt` / `nn::ui2d`:
 * [BFFNT files (fonts)](BFFNT-File-Format)
+* BFLYT files (layouts)
+* BFLIM files (layout images)
+* BFLAN files (layout animations)
 
 `nw::snd` / `nn::atk`:
 * [Overview](Sound-File-Overview)
