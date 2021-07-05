@@ -9,7 +9,7 @@ This page describes version 3.3.0.0 of the file format.
 | --- | --- | --- |
 | 0x0 | 4 | Magic number (`FLIM`) |
 | 0x4 | 2 | Endianness (0xFEFF=Big, 0xFFFE=Little) |
-| 0x6 | 2 | Header size (0x14) |
+| 0x6 | 2 | Footer size (0x14) |
 | 0x8 | 4 | Version number |
 | 0xC | 4 | Filesize |
 | 0x10 | 2 | Number of sections |
