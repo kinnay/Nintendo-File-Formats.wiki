@@ -35,35 +35,35 @@ Contains information about the image.
 | 0xF | 1 | `value & 31`: Tile mode<br>`value >> 5`: Swizzle |
 
 ### Image Formats
-| ID | Type | Format |
-| --- | --- | --- |
-| 0 | `UNORM` | `R8` |
-| 1 | `UNORM` | `R8` |
-| 2 | `UNORM` | `R4` `G4` |
-| 3 | `UNORM` | `R8` `G8` |
-| 4 | `UNORM` | `R8` `G8` |
-| 5 | `UNORM` | `R5` `G6` `B5` |
-| 6 | | Invalid |
-| 7 | `UNORM` | `R5` `G5` `B5` `A1` |
-| 8 | `UNORM` | `R4` `G4` `B4` `A4` |
-| 9 | `UNORM` | `R8` `G8` `B8` `A8` |
-| 10 | | Invalid |
-| 11 | | Invalid |
-| 12 | `UNORM` | `BC1` |
-| 13 | `UNORM` | `BC2` |
-| 14 | `UNORM` | `BC3` |
-| 15 | `UNORM` | `BC4` |
-| 16 | `UNORM` | `BC4` |
-| 17 | `UNORM` | `BC5` |
-| 18 | | Invalid |
-| 19 | | Invalid |
+| ID  | Format |
+| ---  | --- |
+| 0 | `UNORM` `R8` |
+| 1 | `UNORM` `R8` |
+| 2 | `UNORM` `R4` `G4` |
+| 3 | `UNORM` `R8` `G8` |
+| 4 | `UNORM` `R8` `G8` |
+| 5 | `UNORM` `R5` `G6` `B5` |
+| 6 | Invalid |
+| 7 | `UNORM` `R5` `G5` `B5` `A1` |
+| 8 | `UNORM` `R4` `G4` `B4` `A4` |
+| 9 | `UNORM` `R8` `G8` `B8` `A8` |
+| 10 | Invalid |
+| 11 | Invalid |
+| 12 | `UNORM` `BC1` |
+| 13 | `UNORM` `BC2` |
+| 14 | `UNORM` `BC3` |
+| 15 | `UNORM` `BC4` |
+| 16 | `UNORM` `BC4` |
+| 17 | `UNORM` `BC5` |
+| 18 | Invalid |
+| 19 | Invalid |
 
 Version 3.3.0.0:
 
-| ID | Type | Format |
-| --- | --- | --- |
-| 20 | `SRGB` | `R8` `G8` `B8` `A8` |
-| 21 | `SRGB` | `BC1` |
-| 22 | `SRGB` | `BC2` |
-| 23 | `SRGB` | `BC3` |
-| 24 | `UNORM` | `R10` `G10` `B10` `A2` |
+| ID | Type |
+| --- | --- |
+| 20 | `SRGB` `R8` `G8` `B8` `A8` |
+| 21 | `SRGB` `BC1` |
+| 22 | `SRGB` `BC2` |
+| 23 | `SRGB` `BC3` |
+| 24 | `UNORM` `R10` `G10` `B10` `A2` |
