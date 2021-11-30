@@ -69,7 +69,7 @@ The offsets are absolute.
 | 0x118 | 0xD8 | [Texture res 2](#texture-res) |
 | 0x1F0 | 0xD8 | [Texture res 3](#texture-res) |
 | 0x2C8 | 4 | Pointer to [keyframe animations](#keyframe-animation-section) (filled in at runtime) |
-| 0x2CC | 4 | Offset into [keyframe animation section]](#keyframe-animation-section) |
+| 0x2CC | 4 | Offset into [keyframe animation section](#keyframe-animation-section) |
 | 0x2D0 | 4 | Size of [keyframe animation](#keyframe-animation-section) data |
 | 0x2D0 | 8 | Unknown |
 | 0x2DC | 4 | Primitive index |
