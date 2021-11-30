@@ -20,6 +20,11 @@ This is the engine behind Super Mario 3D World and Super Mario Odyssey. It is th
 
 * [BYAML files (binary yaml)](BYAML-File-Format)
 
+## ELINK / SLINK
+First-party libraries that controls particle and sound effects respectively. Later, these libraries were merged into a single library (XLINK).
+
+* [ELINK files (effect links)](ELINK-File-Format)
+
 ## GFD
 This is a tiny library that loads textures and shaders from gtx/gsh files.
 * [Gfx2 files (GX2 shaders and textures)](Gfx2-File-Format)
