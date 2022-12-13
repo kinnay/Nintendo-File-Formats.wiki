@@ -38,7 +38,7 @@ Everything is encoded with big-endian byte order.
 ## Race Info
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 12 * 28 | [Race kart info] (x12) |
+| 0x0 | 12 * 28 | [Race kart info](#race-kart-info) (x12) |
 | 0x150 | 152 | Unknown |
 
 ## Race Kart Info
