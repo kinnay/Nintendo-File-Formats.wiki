@@ -5,11 +5,11 @@ Everything is encoded with big-endian byte order.
 
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Header size (0x400) |
+| 0x0 | 4 | File header size (0x400) |
 | 0x4 | 4 | Version number: `(major << 21) \| (minor << 11) \| patch` |
-| 0x8 | 4 | Unknown |
+| 0x8 | 4 | Total file size |
 | 0xC | 28 | [Creation date](#creation-date) |
-| 0x28 | 4 | CRC32 hash |
+| 0x28 | 4 | CRC32 hash of whole file |
 | 0x2C | 488 | [Race info](#race-info)
 | 0x214 | 28 | [Race kart info](#race-kart-info) |
 | 0x230 | 256 | Unknown |
@@ -63,6 +63,7 @@ Everything is encoded with big-endian byte order.
 ## Replay Data
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 84 | Unknown |
+| 0x0 | 4 | CRC32 hash of replay header |
+| 0x4 | 4 | Replay header size |
 | 0x54 | 4 | Replay data size |
-| 0x58 | | Compressed Frames |
+| | | Yaz0 compressed replay frames |
