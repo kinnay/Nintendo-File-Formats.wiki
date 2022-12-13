@@ -81,15 +81,6 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 
 * [BSLNK / BELNK files (sound/effect links)](XLINK-File-Format)
 
-## New Super Mario Bros. U
-* [Level files](NSMBU-Levels)
-* [Tileset files](NSMBU-Tilesets)
-* [Save data (rp_savedata.dat)](NSMBU-Save-Data)
-
-## Super Mario Maker 2
-* [Level files](SMM-2-Level-Files)
-* [Ninji ghost files](SMM-2-Ninji-Ghosts)
-
 ## Donkey Kong Country: Tropical Freeze (Wii U)
 * [PAK files (archives)](PAK-File-Format)
 * [ROOM files (game areas)](ROOM-File-Format)
@@ -101,6 +92,18 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 * [MTRL files (materials)](MTRL-File-Format)
 * [LDTA files (loose data)](LDTA-File-Format)
 * [Super guide / replay files](DKCTF-Replay-Files)
+
+## Mario Kart 8 (Wii U)
+* [Replay files](MK8-Replay-Files)
+
+## New Super Mario Bros. U
+* [Level files](NSMBU-Levels)
+* [Tileset files](NSMBU-Tilesets)
+* [Save data (rp_savedata.dat)](NSMBU-Save-Data)
+
+## Super Mario Maker 2
+* [Level files](SMM-2-Level-Files)
+* [Ninji ghost files](SMM-2-Ninji-Ghosts)
 
 ## Tomorrow Corporation
 This company has developed Switch games such as Human Resource Machine and 7 Billion Humans.
