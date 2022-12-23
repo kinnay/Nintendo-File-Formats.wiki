@@ -1,4 +1,4 @@
-SNES Online > Break Files
+[SNES Online](Home#snes-nintendo-switch-online) > Break Files
 ---
 
 A break file contains the emulator state from which a game can be resumed. Everything is encoded in little-endian byte order.
