@@ -105,6 +105,10 @@ A first-party library that controls particle and sound effects. It uses [AAL](#a
 * [Level files](SMM-2-Level-Files)
 * [Ninji ghost files](SMM-2-Ninji-Ghosts)
 
+## SNES - Nintendo Switch Online
+* [ROM files](SFROM-File-Format)
+* [Break files](Break-File-Format)
+
 ## Tomorrow Corporation
 This company has developed Switch games such as Human Resource Machine and 7 Billion Humans.
 * [PAK files (archives)](PAK-File-Format-(Tomorrow-Corporation))
