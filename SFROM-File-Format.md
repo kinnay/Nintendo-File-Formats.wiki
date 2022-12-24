@@ -31,7 +31,7 @@ The following configuration types are valid:
 | --- | --- |
 | `A` | Unknown |
 | `D` | Unknown |
-| `G` | Unknown |
+| `G` | Game id |
 | `P` | Unknown |
 | `S` | Unknown |
 | `U` | Unknown |
