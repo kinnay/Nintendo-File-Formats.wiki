@@ -44,7 +44,7 @@ The following configuration types are valid:
 | `p` | Unknown |
 | `r` | Unknown |
 | `t` | Unknown |
-| `v` | Unknown |
+| `v` | Audio volume |
 
 ## Footer
 
