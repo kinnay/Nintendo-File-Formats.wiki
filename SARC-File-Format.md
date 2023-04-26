@@ -15,6 +15,8 @@ This page describes version 0x100 of the file format.
 | | | [SFNT section](#sfnt-section) |
 | | | Data section |
 
+Certain files, such as textures, have specific alignment requirements. For this reason, there may be padding between the SFNT and data section, and between individual files within the data section.
+
 ## SFAT Section
 The hash multiplier is always 101 in official files.
 
