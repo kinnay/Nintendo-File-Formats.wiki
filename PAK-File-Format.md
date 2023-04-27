@@ -43,7 +43,7 @@ Some file types have a metadata file. These are stored in this chunk with the sa
 | Uint32 | File offset |
 
 ### STRG Chunk
-This chunk contains filenames. Most files in the archive are reference by object id and don't have a filename however.
+This chunk contains filenames. Most files in the archive are referenced by object id and don't have a filename however.
 
 | Type | Description |
 | --- | --- |
