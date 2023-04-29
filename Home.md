@@ -1,4 +1,4 @@
-> :green_circle: = documented completely.<br>
+> :green_circle: = documentation is complete.<br>
 > :yellow_circle: = structure is documented, but some fields are unknown, or the explanation could be improved.<br>
 > :orange_circle: = structure is mostly documented, but some sections are missing or unknown.<br>
 > :red_circle: = no documentation yet.
