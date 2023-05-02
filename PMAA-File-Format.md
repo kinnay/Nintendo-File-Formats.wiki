@@ -1,6 +1,6 @@
 ## [AGL](Home#agl) &gt; Graphics Parameters (PMAA)
 
-A PMAA file contains parameters for various graphical effects.
+A PMAA file contains parameters for various graphical effects. This page describes version 1 of the file format.
 
 | File structure |
 | --- |
