@@ -17,8 +17,8 @@ In little endian mode, the whole header is swapped (even the magic number).
 | 0x8 | 4 | Endianness (0=big, 1=little) |
 | 0xC | 4 | Filesize |
 | 0x10 | 4 | Effect version |
-| 0x14 | 4 | Length of null-terminated effect name |
-| 0x18 | | Null-terminated effect name |
+| 0x14 | 4 | Length of null-terminated effect type |
+| 0x18 | | Null-terminated effect type |
 
 ### Effect Names
 | Name | Description |
