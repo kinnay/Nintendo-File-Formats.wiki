@@ -6,7 +6,7 @@ A BARS file is an audio resource. BARS files are referenced by [BARSLIST files](
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("BARS") |
 | 0x4 | 4 | Filesize |
-| 0x8 | 2 | Endianness (0xFFFE for little endian) |
+| 0x8 | 2 | Endianness (0xFEFF = big, 0xFFFE = little) |
 | 0xA | 2 | Version number (0x0101) |
 | 0xC | 4 | Number of assets |
 | 0x10 | | For each asset the CRC32 hash of its name. This table is used to look up the index of an asset. This table must be sorted, because a binary search is used. |
