@@ -23,7 +23,7 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 | 0x10 | 1 | Type (0=Wave, 1=Stream) |
 | 0x11 | 1 | Number of wave channels |
 | 0x12 | 1 | Number of stream tracks (up to 8) |
-| 0x13 | 1 | Flags |
+| 0x13 | 1 | Flags:<br>4 = is looped |
 | 0x14 | 4 | Duration in seconds (float) |
 | 0x18 | 4 | Sample rate |
 | 0x1C | 8 | [Loop info](#loop-info) |
