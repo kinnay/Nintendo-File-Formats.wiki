@@ -93,10 +93,13 @@ Body:
 | 0x4 | 4 | Value (float) |
 
 ## String Table Section
-Header:
+> :warning: Nintendo's tools are broken.
+>
+> Obviously, an offset into the string table should be measured in bytes. However, Nintendo's tooling counts the number of characters instead. Thus, if a string contains non-ascii characters all offsets to strings that come after it are wrong.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Identifier ("STRG") |
 | 0x4 | 4 | Body size |
+| 0x8 | | Body (null-terminated strings) |
 
-The body contains null-terminated strings.
