@@ -13,6 +13,8 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 | 0x14 | 4 | Offset to [ext section](#ext-section). *Only present in version 3.0 and 4.0* |
 | 0x14 or 0x18 | 4 | Offset to [string table section](#string-table-section) |
 
+The file is padded with null bytes at the end such that its size is a multiple of 4.
+
 ## Data Section
 Header:
 | Offset | Size | Description |
