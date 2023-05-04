@@ -95,7 +95,7 @@ Body:
 ## String Table Section
 > :warning: Nintendo's tools are broken.
 >
-> Obviously, an offset into the string table should be measured in bytes. However, Nintendo's tooling counts the number of characters instead. Thus, if a string contains non-ascii characters all offsets to strings that come after it are wrong.
+> Obviously, an offset into the string table should be measured in bytes. However, Nintendo's tooling counts the number of characters instead. Thus, if a string contains non-ascii characters, all offsets to strings that come after it are wrong.
 
 | Offset | Size | Description |
 | --- | --- | --- |
