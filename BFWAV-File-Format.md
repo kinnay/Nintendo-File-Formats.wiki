@@ -56,7 +56,9 @@ The adjusted loop start sample is always less than the real loop start sample. I
 | 0x4 | 2 | Initial hist 2 |
 
 ## Data Block
-This block contains the actual sound data. The sound data is aligned to 32 bytes.
+This block contains the actual sound data.
+
+In version 0x10100, the sound data is aligned to 32 bytes. In version 0x10200, it is aligned to 64 bytes.
 
 | Offset | Size | Description |
 | --- | --- | --- |
