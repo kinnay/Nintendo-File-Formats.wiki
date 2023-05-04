@@ -70,8 +70,8 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 ### Ext Entry
 | Offset | Size | Description |
 | --- | --- | --- |
-| 0x0 | 4 | Unknown |
-| 0x4 | 4 | Unknown |
+| 0x0 | 4 | Id |
+| 0x4 | 4 | Name (offset into string table) |
 
 ## String Table Section
 | Offset | Size | Description |
