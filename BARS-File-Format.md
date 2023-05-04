@@ -14,6 +14,8 @@ A BARS file is an audio resource. BARS files are referenced by [BARSLIST files](
 | | | Audio meta files |
 | | | Asset files (usually [bfwav](BFWAV-File-Format)) |
 
+AAL assumes that there are no hash collisions.
+
 ## File Offset Set
 These are absolute offsets.
 
