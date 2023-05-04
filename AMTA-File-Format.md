@@ -103,3 +103,4 @@ Body:
 | 0x4 | 4 | Body size |
 | 0x8 | | Body (null-terminated strings) |
 
+Duplicate strings are stored in the string table only once.
