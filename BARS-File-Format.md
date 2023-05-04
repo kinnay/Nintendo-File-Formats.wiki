@@ -12,7 +12,7 @@ A BARS file is an audio resource. BARS files are referenced by [BARSLIST files](
 | 0x10 | | For each asset the CRC32 hash of its name. This table is used to look up the index of an asset. This table must be sorted, because a binary search is used. |
 | | | For each asset a [file offset set](#file-offset-set). These entries must be ordered the same way as their hashes, because they are looked up by index, which is obtained by searching the hash table. |
 | | | Audio meta files |
-| | | Asset files (usually [bfwav](BFWAV-File-Format)) |
+| | | Asset files |
 
 AAL assumes that there are no hash collisions.
 
@@ -24,6 +24,6 @@ These are absolute offsets.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Offset to [audio meta file](AMTA-File-Format) |
-| 0x4 | 4 | Offset to asset file |
+| 0x4 | 4 | Offset to asset file ([bfwav](BFWAV-File-Format) or bfstp) |
 
 If a resource does not have an asset file, the offset to the asset file is -1.
