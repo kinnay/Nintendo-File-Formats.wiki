@@ -46,6 +46,7 @@ The adjusted loop start sample is always less than the real loop start sample. I
 | 0x0 | 16 * 2 | ADPCM coefficients |
 | 0x20 | 6 | [ADPCM context](#adpcm-context) (main) |
 | 0x26 | 6 | [ADPCM context](#adpcm-context) (loop) |
+| 0x28 | 2 | Unused (always 0) |
 
 #### ADPCM Context
 | Offset | Size | Description |
