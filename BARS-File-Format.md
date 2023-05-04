@@ -16,6 +16,8 @@ A BARS file is an audio resource. BARS files are referenced by [BARSLIST files](
 
 AAL assumes that there are no hash collisions.
 
+Asset files are aligned to a mulitple of 32 bytes.
+
 ## File Offset Set
 These are absolute offsets.
 
