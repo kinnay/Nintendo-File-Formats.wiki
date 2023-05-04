@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > Sound File Overview
+## [NW](Home#nintendoware) > Sound File Overview
 
 This page describes some general data structures seen in a [BFSAR file](BFSAR-File-Format) and its subfiles. Each sound file is divided into one or more blocks, which are all aligned to 32 bytes.
 
