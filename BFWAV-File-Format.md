@@ -2,7 +2,7 @@
 
 This file contains wave sound data. It is usually stored in a [wave archive](BFWAR-File-Format).
 
-This page describes version 0x10100 of the file format.
+This page describes version 0x10100 and 0x10200 of the file format.
 
 | Block id | Description |
 | --- | --- |
@@ -20,9 +20,11 @@ This page describes version 0x10100 of the file format.
 | 0xC | 4 | Sample rate |
 | 0x10 | 4 | Loop start sample |
 | 0x14 | 4 | Number of samples |
-| 0x18 | 4 | Unused (always 0) |
+| 0x18 | 4 | Version 0x10100: Reserved (always 0)<br>Version 0x10200: Adjusted loop start sample (see below) |
 | 0x1C | 4 | Number of channels (up to 2) |
 | 0x20 | | [References] to [channel info](#channel-info) (0x7100), relative to 'number of channels' field. |
+
+The adjusted loop start sample is always less than the real loop start sample. If the adjusted loop start sample is X less than the real loop start sample, the last X samples of the wave file are skipped when the wave file is looped.
 
 ### Sample Format
 | Value | Description |
