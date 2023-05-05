@@ -16,7 +16,7 @@ This is an audio attenuator file.
 | 0x44 | | String table (null-terminated strings) |
 
 ## DistanceParamTarget
-| Value | Name |
+| Index | Name |
 | --- | --- |
 | 0 | Volume |
 | 1 | EnvFx |
