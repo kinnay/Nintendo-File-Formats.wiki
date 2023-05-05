@@ -41,8 +41,8 @@ LunchPack is an engine that is used in many modern first-party games, such as Su
 
 * [BYAML files (binary yaml)](BYAML-File-Format) 
 
-## NintendoWare
-This is a middleware library for audio, ui, and model rendering.
+## NW
+NintendoWare is a middleware library for audio, ui, and model rendering.
 
 `nw::eft` / `nn::vfx`:
 * [PTCL files (particle effects)](PTCL-File-Format)
