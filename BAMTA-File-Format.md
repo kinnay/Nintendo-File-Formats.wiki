@@ -28,7 +28,7 @@ Body:
 | 0x0 | 4 | Asset name (offset into string table) |
 | 0x4 | 4 | Number of output samples at 48000 Hz |
 | 0x8 | 1 | Type (0=Wave, 1=Stream) |
-| 0x9 | 1 | Number of output channels |
+| 0x9 | 1 | Total number of channels |
 | 0xA | 1 | Number of stream tracks (up to 8) |
 | 0xB | 1 | Flags:<br>1 = unknown<br>2 = unknown<br>4 = is looped<br>8 = unknown<br>16 = unknown |
 | 0xC | 4 | Unknown (float) |
