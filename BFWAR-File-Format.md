@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Wave Archive (FWAR)
+## [NW](Home#nw) > [Sound Files](Sound-File-Overview) > Wave Archive (FWAR)
 
 This file contains a bunch of [wave files](BFWAV-File-Format) that can be used by wave sounds and [banks](BFBNK-File-Format).
 
