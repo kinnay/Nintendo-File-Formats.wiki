@@ -33,16 +33,11 @@ Body:
 | 0xB | 1 | Flags:<br>1 = unknown<br>2 = unknown<br>4 = is looped<br>8 = unknown<br>16 = unknown |
 | 0xC | 4 | Unknown (float) |
 | 0x10 | 4 | Sample rate |
-| 0x14 | 8 | [Loop info](#loop-info) |
+| 0x14 | 4 | Loop start sample |
+| 0x18 | 4 | Number of samples |
 | 0x1C | 4 | Volume in decibel (float). This is always negative. Calculate the real volume as follows: `10 ** (value / 20)`. |
 | 0x20 | 8 * 8 | [Stream tracks](#stream-track) |
 | 0x60 | 4 | Amplitude peak value (float). *Only present in version 4.0* |
-
-### Loop Info
-| Offset | Size | Description |
-| --- | --- | --- |
-| 0x0 | 4 | Loop start sample |
-| 0x4 | 4 | Loop end sample |
 
 ### Stream Track
 | Offset | Size | Description |
