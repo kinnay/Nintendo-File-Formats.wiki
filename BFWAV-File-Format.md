@@ -1,4 +1,4 @@
-## [NW](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Wave File (FWAV)
+## [NW](Home#nw) > [Sound Files](Sound-File-Overview) > Wave File (FWAV)
 
 This file contains wave sound data. It is usually stored in a [wave archive](BFWAR-File-Format).
 
