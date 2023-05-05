@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > Particle File
+## [NW](Home#nw) > Particle File
 
 This file contains resources for particle effects. This page describes version 0x41 of the file format.
 
