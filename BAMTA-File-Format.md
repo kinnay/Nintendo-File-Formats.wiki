@@ -26,7 +26,7 @@ Body:
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Asset name (offset into string table) |
-| 0x4 | 4 | Unknown |
+| 0x4 | 4 | Number of output samples at 48000 Hz |
 | 0x8 | 1 | Type (0=Wave, 1=Stream) |
 | 0x9 | 1 | Number of output channels |
 | 0xA | 1 | Number of stream tracks (up to 8) |
