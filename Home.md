@@ -65,7 +65,8 @@ This is a middleware library for audio, ui, and model rendering.
 * [BFWAV files (wave files)](BFWAV-File-Format) 
 * [BFWSD files (wave sounds)](BFWSD-File-Format) 
 * [BFSEQ files (sequence sounds)](BFSEQ-File-Format) 
-* [BFSTM files (stream sounds)](BFSTM-File-Format) 
+* [BFSTM files (stream sounds)](BFSTM-File-Format)
+* [BFSTP files (stream sound prefetch)](BFSTP-File-Format)
 
 `nn::bezel`:
 * [BEA files (bezel archives)](BEA-File-Format)
