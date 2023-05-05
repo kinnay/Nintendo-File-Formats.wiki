@@ -3,7 +3,7 @@ This is a first-party audio framework that uses [nw::snd / nn::atk](#nintendowar
 
 * [BARSLIST files (audio resource lists)](BARSLIST-File-Format)
 * [BARS files (audio resources)](BARS-File-Format)
-* [AMTA files (audio metadata)](AMTA-File-Format) 
+* [BAMTA files (audio metadata)](BAMTA-File-Format) 
 * [BAATN files (audio attenuators)](BAATN-File-Format)
 * [BAUDC files (unit distance curves)](BAUDC-File-Format)
 * [BAGST files (audio group settings)](BAGST-File-Format) 
