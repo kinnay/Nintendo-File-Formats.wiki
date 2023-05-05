@@ -24,6 +24,6 @@ These are absolute offsets.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Offset to [audio meta file](AMTA-File-Format) |
-| 0x4 | 4 | Offset to asset file ([bfwav](BFWAV-File-Format) or bfstp) |
+| 0x4 | 4 | Offset to asset file ([bfwav](BFWAV-File-Format) or [bfstp](BFSTP-File-Format)) |
 
 If a resource does not have an asset file, the offset to the asset file is -1.
