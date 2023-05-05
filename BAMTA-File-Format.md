@@ -5,7 +5,7 @@ This file is part of a [BARS](BARS-File-Format) file and contains metadata about
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("AMTA") |
-| 0x4 | 2 | Endianness (0xFFFE for little endian) |
+| 0x4 | 2 | BOM (always 0xFEFF) |
 | 0x6 | 2 | Version number (0x0100, 0x0300 or 0x0400) |
 | 0x8 | 4 | Filesize |
 | 0xC | 4 | Offset to [data section](#data-section) |
