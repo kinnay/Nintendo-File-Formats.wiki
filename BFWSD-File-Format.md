@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Wave Sound (FWSD)
+## [NW](Home#nw) > [Sound Files](Sound-File-Overview) > Wave Sound (FWSD)
 
 | Block id | Description |
 | --- | --- |
