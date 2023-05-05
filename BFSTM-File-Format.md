@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Stream File (FSTM)
+## [NW](Home#nw) > [Sound Files](Sound-File-Overview) > Stream File (FSTM)
 
 This file contains stream sound data. Instead of embedding them in the [BFSAR file](BFSAR-File-Format), many games store streams sounds in a separate file. This page describes file format version `0x30000`.
 
