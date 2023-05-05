@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Bank File (FBNK)
+## [NW](Home#nw) > [Sound Files](Sound-File-Overview) > Bank File (FBNK)
 
 This file contains instrument definitions. Every instrument references a [wave file](BFWAV-File-Format) in a [wave archive](BFWAR-File-Format). Bank files are used by [sequence sounds](BFSEQ-File-Format).
 
