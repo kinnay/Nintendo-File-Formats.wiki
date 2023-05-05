@@ -30,7 +30,7 @@ Body:
 | 0x8 | 1 | Type (0=Wave, 1=Stream) |
 | 0x9 | 1 | Number of output channels |
 | 0xA | 1 | Number of stream tracks (up to 8) |
-| 0xB | 1 | Flags:<br>4 = is looped |
+| 0xB | 1 | Flags:<br>1 = unknown<br>2 = unknown<br>4 = is looped<br>8 = unknown<br>16 = unknown |
 | 0xC | 4 | Unknown (float) |
 | 0x10 | 4 | Sample rate |
 | 0x14 | 8 | [Loop info](#loop-info) |
