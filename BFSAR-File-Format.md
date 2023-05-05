@@ -1,4 +1,4 @@
-## [NintendoWare](Home#nintendoware) > [Sound Files](Sound-File-Overview) > Sound Archive (FSAR)
+## [NW](Home#nw) > [Sound Files](Sound-File-Overview) > Sound Archive (FSAR)
 
 A BFSAR file is an archive with all kinds of sound-related files.
 
