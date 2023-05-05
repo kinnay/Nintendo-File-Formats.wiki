@@ -5,7 +5,7 @@ This is an audio attenuator file.
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Magic number ("AATN") |
-| 0x4 | 2 | Endianness (0xFFFE for little endian) |
+| 0x4 | 2 | BOM (always 0xFEFF) |
 | 0x6 | 2 | Version number (1) |
 | 0x8 | 4 | Offset to string table |
 | 0xC | 5 * 8 | [Curve description](#curve-description) for each [DistanceParamTarget](#distanceparamtarget) |
