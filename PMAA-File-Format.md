@@ -24,22 +24,62 @@ In little endian mode, the whole header is swapped (even the magic number).
 
 In old games, the rest of the file comes directly after the effect type, even if the effect type causes it to be misaligned. In newer games, the length of the effect type is always a multiple of 8.
 
-### Effect Names
-| Name | Description |
+The following effect types are defined by the agl library:
+
+| Type | Class |
 | --- | --- |
-| aglenv | Environment |
-| agllmap | Light map |
-| agldof | Depth of field |
-| aglfila | AA filter |
-| aglblm | Bloom |
-| aglccr | Color correction |
-| aglcube | Cube map |
-| aglatex | Auto exposure |
-| aglflr | Flare filter |
-| aglmf | Multi filter |
-| aglsdw | Depth shadow |
-| aglshpp | Shadow pre pass |
-| aglofx | Occluded effect |
+| aglNmdw | `agl::fx::NormalDrawer` |
+| aglatex | `agl::pfx::AutoExposure` |
+| aglblm | `agl::pfx::Bloom` |
+| aglcam | ? |
+| aglccr | `agl::pfx::ColorCorrection` |
+| aglclwd | `agl::fx::Cloud` |
+| aglcube | `agl::env::CubeMapMgr` |
+| agldecd | `agl::fx::DecalDrawer` |
+| agldof | `agl::env::DepthOfField` |
+| aglenv | `agl::env::EnvObMgr` |
+| aglenvset | `agl::env::EnvObjSetMgr` |
+| aglfila | `agl::pfx::FilterAA` |
+| aglflr | `agl::pfx::FlareFilter` |
+| aglglr | `agl::pfx::GlareFilter` |
+| agllmap | `agl::lght::LightMapMgr` |
+| agllref | `agl::lght::LocalReflection` |
+| aglmf | `agl::utl::MultiFilter` |
+| aglofx | `agl::fx::OccludedEffectMgr` |
+| aglprojsdw | `agl::sdw::ProjectionShadow` |
+| aglsdw | `agl::sdw::DepthShadow` |
+| aglshpp | `agl::sdw::ShadowPrePass` |
+| aglssao | `agl::sdw::SSAO` |
+| aglvolm | `agl::fx::VolumeMask` |
+| ksky | `agl::pfx::Sky` |
+| pref | `agl::lght::PlanarReflection` |
+
+The following effect types are defined by the gsys library:
+
+| Type | Class |
+| --- | --- |
+| gapkginfo | `gsys::ApplicationPackageInfo` |
+| genv | `gsys::ModelSceneEnv` |
+| glght | `gsys::ModelSceneGI` |
+| glpbd | `gsys::LightProbeMgr::ProbeVolumeMgr` |
+| glpbm | `gsys::LightProbeMgr` |
+| gmbppos | ? |
+| gmsconf | `gsys::ModelSceneConfigList` |
+| gsdw | `gsys::ModelSceneShadow` |
+| gsysdclao | `gsys::ModelDecalAoObject` |
+| ptclconf | `gsys::ParticleConfig` |
+
+The following effect types are defined by the LunchPack framework:
+
+| Type | Class |
+| --- | --- |
+| lpdcam | `Lp::Sys::DbgCamera` |
+
+The following effect types are defined by Splatoon 2:
+
+| Type | Class |
+| --- | --- |
+| sms | `Cmn::SealShadow` |
 
 ## PMAA Body
 The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list. All hashes are CRC32.
