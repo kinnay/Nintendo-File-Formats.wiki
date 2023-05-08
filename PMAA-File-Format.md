@@ -7,6 +7,8 @@ A PMAA file contains parameters for various graphical effects. This page describ
 | [PMAA Header](#pmaa-header) |
 | [PMAA Body](#pmaa-body) |
 
+> Note: A PMAA file contains null-terminated strings with a fixed size. It is possible that the size is larger than the length of the string. In newer games, the remaining space is simply filled with null bytes. However, in old games, it is filled with `0xCD` bytes, except for the last byte, which is set to 0. This is presumably uninitialized memory in the tool that generated the PMAA files.
+
 ## PMAA Header
 In little endian mode, the whole header is swapped (even the magic number).
 
@@ -19,6 +21,8 @@ In little endian mode, the whole header is swapped (even the magic number).
 | 0x10 | 4 | Effect type version |
 | 0x14 | 4 | Length of effect type (including null terminator) |
 | 0x18 | | Null terminated effect type |
+
+In old games, the rest of the file comes directly after the effect type, even if the effect type causes it to be misaligned. In newer games, the length of the effect type is always a multiple of 8.
 
 ### Effect Names
 | Name | Description |
@@ -38,7 +42,9 @@ In little endian mode, the whole header is swapped (even the magic number).
 | aglofx | Occluded effect |
 
 ## PMAA Body
-The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list.
+The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list. All hashes are CRC32.
+
+The structure of this depends on the effect type and version that are specified in the [header](#pmaa-header).
 
 ### Parameter List
 | Offset | Size | Description |
