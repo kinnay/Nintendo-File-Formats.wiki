@@ -1,13 +1,13 @@
 ## [AGL](Home#agl) &gt; Graphics Parameters (PMAA)
 
-A PMAA file contains parameters for various graphical effects. This page describes version 1 of the file format.
+A PMAA file contain a parameter tree for various graphical effects. This page describes version 1 of the file format.
 
-* [PMAA header](#pmaa-header)
-* [PMAA body](#pmaa-body)
+* [Header](#header)
+* [Parameter tree](#parameter-tree)
 * [Known effect types](#known-effect-types)
 * [Notes](#notes)
 
-## PMAA Header
+## Header
 In little endian mode, the whole header is swapped (even the magic number).
 
 | Offset | Size | Description |
@@ -20,12 +20,10 @@ In little endian mode, the whole header is swapped (even the magic number).
 | 0x14 | 4 | Length of effect type (including null terminator) |
 | 0x18 | | Null terminated effect type |
 
-In old games, the rest of the file comes directly after the effect type, even if the effect type causes it to be misaligned. In newer games, the length of the effect type is always a multiple of 8.
+In some games, the parameter tree comes directly after the effect type, even if the effect type causes it to be misaligned. In other games, the length of the effect type is always a multiple of 8.
 
-## PMAA Body
-The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list. All hashes are CRC32.
-
-The structure of this depends on the effect type and version that are specified in the [header](#pmaa-header).
+## Parameter Tree
+The parameter tree starts with a [list](#parameter-list) whose name is `param_root`. Its children depend on the effect type and version that are specified in the [header](#header).
 
 ### Parameter List
 | Offset | Size | Description |
@@ -33,20 +31,22 @@ The structure of this depends on the effect type and version that are specified 
 | 0x0 | 4 | Size (including child lists and objects) |
 | 0x4 | 4 | Name hash |
 | 0x8 | 4 | Number of child lists |
-| 0xC | 4 | Number of parameter objects |
+| 0xC | 4 | Number of child objects |
 | 0x10 | | Child lists |
-| | | Parameter objects |
+| | | Child objects |
 
 ### Parameter Object
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Size (including entries) |
-| 0x4 | 4 | Number of entries |
+| 0x4 | 4 | Number of parameters |
 | 0x8 | 4 | Name hash |
 | 0xC | 4 | Type name hash |
-| 0x10 | | Entries |
+| 0x10 | | Parameters |
 
-### Parameter Entry
+### Parameter
+The size includes both the header and data, so it is the size of the data plus 12.
+
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 4 | Size |
@@ -55,7 +55,7 @@ The structure of this depends on the effect type and version that are specified 
 | 0xC | | Data |
 
 #### Parameter Types
-| ID | Size | Name | Native type |
+| ID | Size | Name | Description |
 | --- | --- | --- | --- |
 | 0 | 1 | bool | bool |
 | 1 | 4 | f32 | float |
@@ -64,20 +64,42 @@ The structure of this depends on the effect type and version that are specified 
 | 4 | 12 | vec3 | sead::Vector3&lt;float&gt; |
 | 5 | 16 | vec4 | sead::Vector4&lt;float&gt; |
 | 6 | 16 | color | sead::Color4f |
-| 7 | 32 | string32 | sead::FixedSafeString&lt;32&gt; |
-| 8 | 64 | string64 | sead::FixedSafeString&lt;64&gt; |
+| 7 | | [string32](#string-types) | sead::FixedSafeString&lt;32&gt; |
+| 8 | | [string64](#string-types) | sead::FixedSafeString&lt;64&gt; |
 | 9 | 128 | curve1 | |
 | 10 | 256 | curve2 | |
 | 11 | 384 | curve3 | |
 | 12 | 512 | curve4 | |
 | 13 | | buffer_int | |
 | 14 | | buffer_float | |
-| 15 | 256 | string256 | sead::FixedSafeString&lt;256&gt; |
+| 15 | | [string256](#string-types) | sead::FixedSafeString&lt;256&gt; |
 | 16 | 16 | quat | sead::Quat&lt;float&gt; |
 | 17 | 4 | u32 | unsigned int |
 | 18 | | buffer_u32 |
 | 19 | | buffer_binary |
-| 20 | 8 | stringRef | sead::SafeStringBase<char> |
+| 20 | | stringRef | sead::SafeStringBase<char> |
+
+#### String Types
+These are null-terminated strings with a given maximum length. In some games, all strings use the maximum number of bytes (see [notes](#notes)). In other games, the strings use only the necessary number of bytes, even if this causes the rest of the file to be misaligned.
+
+#### Curve Types
+A curve contains two 32-bit integers, followed by 30 floats. The first integer specifies the number of data points in the curve (at most 30). The second integer specifies the curve type (see below).
+
+The types curve2, curve3 and curve4 are the same as curve1, except that they store multiple independent curves behind each other.
+
+| ID | Type |
+| --- | --- |
+| 0 | Linear |
+| 1 | Hermit |
+| 2 | Step |
+| 3 | Sin |
+| 4 | Cos |
+| 5 | SinPow2 |
+| 6 | Linear2D |
+| 7 | Hermit2D |
+| 8 | Step2D |
+| 9 | NonuniformSpline |
+| 10 | Hermit2DSmooth |
 
 ## Known Effect Types
 Most effect types are defined by the agl library itself, but games and libraries can also define custom effect types.
