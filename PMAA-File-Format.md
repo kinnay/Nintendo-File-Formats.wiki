@@ -102,7 +102,7 @@ The structure of this depends on the effect type and version that are specified 
 | 0x0 | 4 | Size (including entries) |
 | 0x4 | 4 | Number of entries |
 | 0x8 | 4 | Name hash |
-| 0xC | 4 | Group name hash |
+| 0xC | 4 | Type name hash |
 | 0x10 | | Entries |
 
 ### Parameter Entry
