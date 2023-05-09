@@ -1,20 +1,20 @@
 * [[Home]]
-* aal
-  * [barslist](BARSLIST-File-Format)
-  * [bars](BARS-File-Format)
-  * [bamta](BAMTA-File-Format)
-  * [baatn](BAATN-File-Format)
-  * [baroc](BAROC-File-Format)
-  * bactc
-  * [baudc](BAUDC-File-Format)
-  * [bagst](BAGST-File-Format)
-  * [blal](BLAL-File-Format)
-* agl
-  * [pmaa](PMAA-File-Format)
-  * [sharcfb](SHARCFB-File-Format)
-  * sharc
-* al
-  * [byml](BYAML-File-Format)
+* AAL
+  * [BARSLIST](BARSLIST-File-Format)
+  * [BARS](BARS-File-Format)
+  * [BAMTA](BAMTA-File-Format)
+  * [BAATN](BAATN-File-Format)
+  * [BAROC](BAROC-File-Format)
+  * BACTC
+  * [BAUDC](BAUDC-File-Format)
+  * [BAGST](BAGST-File-Format)
+  * [BLAL](BLAL-File-Format)
+* AGL
+  * [PMAA](PMAA-File-Format)
+  * [SHARCFB](SHARCFB-File-Format)
+  * SHARC
+* AL
+  * [BYML](BYAML-File-Format)
 * elink
   * [elink](ELINK-File-Format)
 * gfd
