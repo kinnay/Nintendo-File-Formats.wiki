@@ -6,7 +6,7 @@ This is a first-party audio framework that uses [nw::snd / nn::atk](#nintendowar
 * [BAMTA files (audio metadata)](BAMTA-File-Format) 
 * [BAATN files (audio attenuators)](BAATN-File-Format)
 * [BAROC files (roll off curves)](BAROC-File-Format)
-* BACTC files (custom curves)
+* [BACTC files (custom curves)](BACTC-File-Format)
 * [BAUDC files (unit distance curves)](BAUDC-File-Format)
 * [BAGST files (audio group settings)](BAGST-File-Format) 
 * [BLAL files (loop asset list)](BLAL-File-Format)
