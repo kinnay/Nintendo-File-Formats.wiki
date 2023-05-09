@@ -20,7 +20,7 @@ In little endian mode, the whole header is swapped (even the magic number).
 | 0x14 | 4 | Length of effect type (including null terminator) |
 | 0x18 | | Null terminated effect type |
 
-In some games, the parameter tree comes directly after the effect type, even if the effect type causes it to be misaligned. In other games, the length of the effect type is always a multiple of 8.
+In some games, the parameter tree comes directly after the effect type, even if the effect type causes it to be misaligned. In other games, the length of the effect type is always a multiple of 4.
 
 ## Parameter Tree
 The parameter tree starts with a [list](#parameter-list) whose name is `param_root`. Its children depend on the effect type and version that are specified in the [header](#header).
