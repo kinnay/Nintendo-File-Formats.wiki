@@ -14,17 +14,41 @@
   * [SHARCFB](SHARCFB-File-Format)
   * SHARC
 * AL
-  * [BYML](BYAML-File-Format)
-* elink
-  * [elink](ELINK-File-Format)
-* gfd
-  * [gtx / gsh](Gfx2-File-Format)
-* lms
-  * [msbt](MSBT-File-Format)
-  * [msbp](MSBP-File-Format)
-  * [msbf](MSBF-File-Format)
-* lp
-  * [byml](BYAML-File-Format)
-* nw
-  * eft / vfx
-    * [ptcl](PTCL-File-Format)
+  * [BYAML](BYAML-File-Format)
+* ELINK
+  * [ELINK](ELINK-File-Format)
+* GFD
+  * [GTX / GSH](Gfx2-File-Format)
+* LMS
+  * [MSBT](MSBT-File-Format)
+  * [MSBP](MSBP-File-Format)
+  * [MSBF](MSBF-File-Format)
+* LP
+  * [BYAML](BYAML-File-Format)
+* NW
+  * EFT / VFX
+    * [PTCL](PTCL-File-Format)
+  * G3D
+    * BFRES
+  * LYT / UI2D
+    * [BFFNT](BFFNT-File-Format)
+    * BFLYT
+    * [BFLIM](BFLIM-File-Format)
+    * BFLAN
+  * SND / ATK
+    * [BFSAR](BFSAR-File-Format)
+    * [BFGRP](BFGRP-File-Format)
+    * [BFBNK](BFBNK-File-Format)
+    * [BFWAR](BFWAR-File-Format)
+    * [BFWAV](BFWAV-File-Format)
+    * [BFWSD](BFWSD-File-Format)
+    * [BFSEQ](BFSEQ-File-Format)
+    * [BFSTM](BFSTM-File-Format)
+    * [BFSTP](BFSTP-File-Format)
+  * BEZEL
+    * [BEA](BEA-File-Format)
+* SEAD
+  * [SARC](SARC-File-Format)
+  * [SZS](SZS-File-Format)
+* XLINK2
+  * [BSLNK / BELNK](XLINK-File-Format)
