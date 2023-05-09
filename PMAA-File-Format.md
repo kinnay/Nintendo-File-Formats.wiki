@@ -2,12 +2,9 @@
 
 A PMAA file contains parameters for various graphical effects. This page describes version 1 of the file format.
 
-| File structure |
-| --- |
-| [PMAA Header](#pmaa-header) |
-| [PMAA Body](#pmaa-body) |
-
-> Note: A PMAA file contains null-terminated strings with a fixed size. It is possible that the size is larger than the length of the string. In newer games, the remaining space is simply filled with null bytes. However, in old games, it is filled with `0xCD` bytes, except for the last byte, which is set to 0. This is presumably uninitialized memory in the tool that generated the PMAA files.
+* [PMAA header](#pmaa-header)
+* [PMAA body](#pmaa-body)
+* [Notes](#notes)
 
 ## PMAA Header
 In little endian mode, the whole header is swapped (even the magic number).
@@ -31,7 +28,7 @@ The following effect types are defined by the agl library:
 | aglNmdw | `agl::fx::NormalDrawer` |
 | aglatex | `agl::pfx::AutoExposure` |
 | aglblm | `agl::pfx::Bloom` |
-| aglcam | ? |
+| aglcam | `Camera` |
 | aglccr | `agl::pfx::ColorCorrection` |
 | aglclwd | `agl::fx::Cloud` |
 | aglcube | `agl::env::CubeMapMgr` |
@@ -63,7 +60,6 @@ The following effect types are defined by the gsys library:
 | glght | `gsys::ModelSceneGI` |
 | glpbd | `gsys::LightProbeMgr::ProbeVolumeMgr` |
 | glpbm | `gsys::LightProbeMgr` |
-| gmbppos | ? |
 | gmsconf | `gsys::ModelSceneConfigList` |
 | gsdw | `gsys::ModelSceneShadow` |
 | gsysdclao | `gsys::ModelDecalAoObject` |
@@ -137,3 +133,6 @@ The structure of this depends on the effect type and version that are specified 
 | 18 | | buffer_u32 |
 | 19 | | buffer_binary |
 | 20 | 8 | stringRef | sead::SafeStringBase<char> |
+
+## Notes
+A PMAA file contains null-terminated strings with a fixed size. It is possible that the size is larger than the length of the string. In newer games, the remaining space is simply filled with null bytes. However, in old games, it is filled with `0xCD` bytes, except for the last byte, which is set to 0. This is presumably uninitialized memory in the tool that generated the PMAA files.
