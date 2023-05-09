@@ -1,6 +1,6 @@
 ## [AGL](Home#agl) > Binary Shader Archive (SHARCFB)
 
-A SHARCFB file contains compiled shaders.
+A SHARCFB file contains compiled shaders. This page describes version 8 of the file format.
 
 | File structure |
 | --- |
