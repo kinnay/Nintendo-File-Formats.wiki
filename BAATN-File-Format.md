@@ -33,6 +33,6 @@ This is an audio attenuator file.
 ### Curve Type
 | Value | Name | Extension |
 | --- | --- | --- |
-| 0 | RollOff | .baroc |
+| 0 | RollOff | [.baroc](BAROC-File-Format) |
 | 1 | Custom | .bactc |
 | 2 | UnitDistance | [.baudc](BAUDC-File-Format) |
