@@ -83,7 +83,7 @@ The size includes both the header and data, so it is the size of the data plus 1
 These are null-terminated strings with a given maximum length. In some games, all strings use the maximum number of bytes (see [notes](#notes)). In other games, the strings use only the necessary number of bytes, even if this causes the rest of the file to be misaligned.
 
 #### Curve Types
-A curve contains two 32-bit integers, followed by 30 floats. The first integer specifies the number of data points in the curve (at most 30). The second integer specifies the curve type (see below).
+A curve contains two 32-bit integers, followed by 30 floats. The first integer specifies the number of data points of the curve (at most 30). The second integer specifies the curve type (see below).
 
 The types curve2, curve3 and curve4 are the same as curve1, except that they store multiple independent curves behind each other.
 
