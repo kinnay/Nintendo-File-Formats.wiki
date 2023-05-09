@@ -4,6 +4,7 @@ A PMAA file contains parameters for various graphical effects. This page describ
 
 * [PMAA header](#pmaa-header)
 * [PMAA body](#pmaa-body)
+* [Known effect types](#known-effect-types)
 * [Notes](#notes)
 
 ## PMAA Header
@@ -20,62 +21,6 @@ In little endian mode, the whole header is swapped (even the magic number).
 | 0x18 | | Null terminated effect type |
 
 In old games, the rest of the file comes directly after the effect type, even if the effect type causes it to be misaligned. In newer games, the length of the effect type is always a multiple of 8.
-
-The following effect types are defined by the agl library:
-
-| Type | Class |
-| --- | --- |
-| aglNmdw | `agl::fx::NormalDrawer` |
-| aglatex | `agl::pfx::AutoExposure` |
-| aglblm | `agl::pfx::Bloom` |
-| aglcam | `Camera` |
-| aglccr | `agl::pfx::ColorCorrection` |
-| aglclwd | `agl::fx::Cloud` |
-| aglcube | `agl::env::CubeMapMgr` |
-| agldecd | `agl::fx::DecalDrawer` |
-| agldof | `agl::env::DepthOfField` |
-| aglenv | `agl::env::EnvObMgr` |
-| aglenvset | `agl::env::EnvObjSetMgr` |
-| aglfila | `agl::pfx::FilterAA` |
-| aglflr | `agl::pfx::FlareFilter` |
-| aglglr | `agl::pfx::GlareFilter` |
-| agllmap | `agl::lght::LightMapMgr` |
-| agllref | `agl::lght::LocalReflection` |
-| aglmf | `agl::utl::MultiFilter` |
-| aglofx | `agl::fx::OccludedEffectMgr` |
-| aglprojsdw | `agl::sdw::ProjectionShadow` |
-| aglsdw | `agl::sdw::DepthShadow` |
-| aglshpp | `agl::sdw::ShadowPrePass` |
-| aglssao | `agl::sdw::SSAO` |
-| aglvolm | `agl::fx::VolumeMask` |
-| ksky | `agl::pfx::Sky` |
-| pref | `agl::lght::PlanarReflection` |
-
-The following effect types are defined by the gsys library:
-
-| Type | Class |
-| --- | --- |
-| gapkginfo | `gsys::ApplicationPackageInfo` |
-| genv | `gsys::ModelSceneEnv` |
-| glght | `gsys::ModelSceneGI` |
-| glpbd | `gsys::LightProbeMgr::ProbeVolumeMgr` |
-| glpbm | `gsys::LightProbeMgr` |
-| gmsconf | `gsys::ModelSceneConfigList` |
-| gsdw | `gsys::ModelSceneShadow` |
-| gsysdclao | `gsys::ModelDecalAoObject` |
-| ptclconf | `gsys::ParticleConfig` |
-
-The following effect types are defined by the LunchPack framework:
-
-| Type | Class |
-| --- | --- |
-| lpdcam | `Lp::Sys::DbgCamera` |
-
-The following effect types are defined by Splatoon 2:
-
-| Type | Class |
-| --- | --- |
-| sms | `Cmn::SealShadow` |
 
 ## PMAA Body
 The rest of the file comes directly after the header, even if the effect name causes it to be unaligned. It starts with a root list. All hashes are CRC32.
@@ -133,6 +78,65 @@ The structure of this depends on the effect type and version that are specified 
 | 18 | | buffer_u32 |
 | 19 | | buffer_binary |
 | 20 | 8 | stringRef | sead::SafeStringBase<char> |
+
+## Known Effect Types
+Most effect types are defined by the agl library itself, but games and libraries can also define custom effect types.
+
+The following effect types are defined by the agl library:
+
+| Type | Class |
+| --- | --- |
+| aglNmdw | `agl::fx::NormalDrawer` |
+| aglatex | `agl::pfx::AutoExposure` |
+| aglblm | `agl::pfx::Bloom` |
+| aglcam | `Camera` |
+| aglccr | `agl::pfx::ColorCorrection` |
+| aglclwd | `agl::fx::Cloud` |
+| aglcube | `agl::env::CubeMapMgr` |
+| agldecd | `agl::fx::DecalDrawer` |
+| agldof | `agl::env::DepthOfField` |
+| aglenv | `agl::env::EnvObMgr` |
+| aglenvset | `agl::env::EnvObjSetMgr` |
+| aglfila | `agl::pfx::FilterAA` |
+| aglflr | `agl::pfx::FlareFilter` |
+| aglglr | `agl::pfx::GlareFilter` |
+| agllmap | `agl::lght::LightMapMgr` |
+| agllref | `agl::lght::LocalReflection` |
+| aglmf | `agl::utl::MultiFilter` |
+| aglofx | `agl::fx::OccludedEffectMgr` |
+| aglprojsdw | `agl::sdw::ProjectionShadow` |
+| aglsdw | `agl::sdw::DepthShadow` |
+| aglshpp | `agl::sdw::ShadowPrePass` |
+| aglssao | `agl::sdw::SSAO` |
+| aglvolm | `agl::fx::VolumeMask` |
+| ksky | `agl::pfx::Sky` |
+| pref | `agl::lght::PlanarReflection` |
+
+The following effect types are defined by the gsys library:
+
+| Type | Class |
+| --- | --- |
+| gapkginfo | `gsys::ApplicationPackageInfo` |
+| genv | `gsys::ModelSceneEnv` |
+| glght | `gsys::ModelSceneGI` |
+| glpbd | `gsys::LightProbeMgr::ProbeVolumeMgr` |
+| glpbm | `gsys::LightProbeMgr` |
+| gmsconf | `gsys::ModelSceneConfigList` |
+| gsdw | `gsys::ModelSceneShadow` |
+| gsysdclao | `gsys::ModelDecalAoObject` |
+| ptclconf | `gsys::ParticleConfig` |
+
+The following effect types are defined by the LunchPack framework:
+
+| Type | Class |
+| --- | --- |
+| lpdcam | `Lp::Sys::DbgCamera` |
+
+The following effect types are defined by Splatoon 2:
+
+| Type | Class |
+| --- | --- |
+| sms | `Cmn::SealShadow` |
 
 ## Notes
 A PMAA file contains null-terminated strings with a fixed size. It is possible that the size is larger than the length of the string. In newer games, the remaining space is simply filled with null bytes. However, in old games, it is filled with `0xCD` bytes, except for the last byte, which is set to 0. This is presumably uninitialized memory in the tool that generated the PMAA files.
