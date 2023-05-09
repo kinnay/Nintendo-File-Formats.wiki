@@ -3,5 +3,28 @@
   * [barslist](BARSLIST-File-Format)
   * [bars](BARS-File-Format)
   * [bamta](BAMTA-File-Format)
+  * [baatn](BAATN-File-Format)
+  * [baroc](BAROC-File-Format)
+  * bactc
+  * [baudc](BAUDC-File-Format)
+  * [bagst](BAGST-File-Format)
+  * [blal](BLAL-File-Format)
 * agl
+  * [pmaa](PMAA-File-Format)
+  * [sharcfb](SHARCFB-File-Format)
+  * sharc
+* al
+  * [byml](BYAML-File-Format)
+* elink
+  * [elink](ELINK-File-Format)
+* gfd
+  * [gtx / gsh](Gfx2-File-Format)
+* lms
+  * [msbt](MSBT-File-Format)
+  * [msbp](MSBP-File-Format)
+  * [msbf](MSBF-File-Format)
+* lp
+  * [byml](BYAML-File-Format)
 * nw
+  * eft / vfx
+    * [ptcl](PTCL-File-Format)
