@@ -34,5 +34,5 @@ This is an audio attenuator file.
 | Value | Name | Extension |
 | --- | --- | --- |
 | 0 | RollOff | [.baroc](BAROC-File-Format) |
-| 1 | Custom | .bactc |
+| 1 | Custom | [.bactc](BACTC-File-Format) |
 | 2 | UnitDistance | [.baudc](BAUDC-File-Format) |
