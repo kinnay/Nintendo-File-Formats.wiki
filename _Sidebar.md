@@ -5,7 +5,7 @@
   * [BAMTA](BAMTA-File-Format)
   * [BAATN](BAATN-File-Format)
   * [BAROC](BAROC-File-Format)
-  * BACTC
+  * [BACTC](BACTC-File-Format)
   * [BAUDC](BAUDC-File-Format)
   * [BAGST](BAGST-File-Format)
   * [BLAL](BLAL-File-Format)
