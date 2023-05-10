@@ -66,10 +66,10 @@ The size includes both the header and data, so it is the size of the data plus 1
 | 6 | 16 | color | sead::Color4f |
 | 7 | | [string32](#string-types) | sead::FixedSafeString&lt;32&gt; |
 | 8 | | [string64](#string-types) | sead::FixedSafeString&lt;64&gt; |
-| 9 | 128 | curve1 | |
-| 10 | 256 | curve2 | |
-| 11 | 384 | curve3 | |
-| 12 | 512 | curve4 | |
+| 9 | 128 | [curve1](#curve-types) | |
+| 10 | 256 | [curve2](#curve-types) | |
+| 11 | 384 | [curve3](#curve-types) | |
+| 12 | 512 | [curve4](#curve-types) | |
 | 13 | | buffer_int | |
 | 14 | | buffer_float | |
 | 15 | | [string256](#string-types) | sead::FixedSafeString&lt;256&gt; |
