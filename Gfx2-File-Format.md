@@ -75,7 +75,7 @@ The relocation info is always stored at the end of the shader header block and m
 | 0x4 | 4 | Size (always 0x28) |
 | 0x8 | 4 | Always 0 |
 | 0xC | 4 | Total size of shader structures and string table |
-| 0x10 | 4 | Data pointer to shader structures and string table (always 0) |
+| 0x10 | 4 | Data pointer to shader structures and string table |
 | 0x14 | 4 | Size of string table |
 | 0x18 | 4 | Data pointer to string table |
 | 0x1C | 4 | Must be 0 (updated at runtime) |
