@@ -39,6 +39,8 @@ New version:
 | v3 | 64-bit values were added (**0xD4 - 0xD6**). |
 | v4 | Binary data was added again (**0xA1**), but without binary data table (**0xC3**). |
 | v5 | Type **0xA2** was added. |
+| v6 | Unknown |
+| v7 | Unknown |
 
 ## Node Types
 | ID | Type | Version |
