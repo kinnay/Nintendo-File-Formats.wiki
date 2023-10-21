@@ -12,7 +12,7 @@ The binary data table is only seen in Mario Kart 8. In other games, binary data 
 | Offset | Size | Description |
 | --- | --- | --- |
 | 0x0 | 2 | Magic number / BOM (`BY`: big endian, `YB`: little endian)
-| 0x2 | 2 | Version number |
+| 0x2 | 2 | [Version number](#changelog) |
 
 Old version:
 
