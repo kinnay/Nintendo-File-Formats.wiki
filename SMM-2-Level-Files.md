@@ -58,6 +58,13 @@ The header is not encrypted.
 ## File Body
 | Offset | Size | Description |
 | --- | --- | --- |
+| 0x0 | 0x200 | [Course metadata](#course-metadata) |
+| 0x200 | 0x2DEE0 | Unknown |
+| 0x2E0E0 | 0x2DEE0 | Unknown |
+
+### Course Metadata
+| Offset | Size | Description |
+| --- | --- | --- |
 | 0x0 | 4 | Unknown |
 | 0x4 | 2 | Time limit |
 | 0x6 | 2 | Unknown |
@@ -67,8 +74,13 @@ The header is not encrypted.
 | 0xC | 1 | Creation hour |
 | 0xD | 1 | Creation minute |
 | 0xE | 2 | Unknown |
-| 0x10 | 0x14 | Unknown |
+| 0x10 | 4 | Unknown |
+| 0x14 | 4 | Unknown |
+| 0x18 | 8 | Unknown |
+| 0x20 | 4 | Unknown |
 | 0x24 | 4 | Random number seed |
-| 0x28 | 0xCC | Unknown |
+| 0x28 | 0xC0 | Unknown |
+| 0xF0 | 1 | Unknown |
+| 0xF1 | 3 | Unknown |
 | 0xF4 | 0x20 | Level name (utf16) |
-| 0x104 | 0x5BEBC | Unknown |
+| 0x114 | 0xEC | Unknown |
